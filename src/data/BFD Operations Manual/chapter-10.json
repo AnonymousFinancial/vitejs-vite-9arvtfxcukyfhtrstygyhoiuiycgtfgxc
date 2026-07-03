@@ -1,0 +1,288 @@
+{
+  "id": "bfd-operations-manual-chapter-10",
+  "title": "Chapter 10 - High Rise Structures",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 10 - High Rise Structures",
+  "cards": [
+    {
+      "id": "bfd-om-c10-001",
+      "front": "What buildings are generally considered high-rise structures under this guideline?",
+      "back": "High-rise structures are generally defined as buildings that are five stories or greater and require the use of stairwells and standpipe systems for effective fire suppression and occupant evacuation."
+    },
+    {
+      "id": "bfd-om-c10-002",
+      "front": "Why do high-rise structures create unique operational challenges?",
+      "back": "High-rise structures have limited vertical access, complex egress systems, and often require extensive use of stairwells, standpipes, elevators, and building systems."
+    },
+    {
+      "id": "bfd-om-c10-003",
+      "front": "What are the four strategic objectives for high-rise incidents?",
+      "back": "Life Safety, Fire Control and Confinement, Exposure and Flow Path Control, and Access, Egress and System Control."
+    },
+    {
+      "id": "bfd-om-c10-004",
+      "front": "What is the Life Safety objective in a high-rise incident?",
+      "back": "To protect and remove occupants from immediate danger through rescue, controlled evacuation, or relocation to areas of refuge."
+    },
+    {
+      "id": "bfd-om-c10-005",
+      "front": "What is the Fire Control and Confinement objective?",
+      "back": "To confine the fire to the floor of origin and achieve coordinated extinguishment to prevent vertical and horizontal extension."
+    },
+    {
+      "id": "bfd-om-c10-006",
+      "front": "What is the Exposure and Flow Path Control objective?",
+      "back": "To protect interior exposures above, below, and adjacent to the fire floor while maintaining stairwell integrity and controlling smoke and fire movement."
+    },
+    {
+      "id": "bfd-om-c10-007",
+      "front": "What is the Access, Egress and System Control objective?",
+      "back": "To establish and maintain safe access and egress for firefighters and occupants while controlling critical building systems."
+    },
+    {
+      "id": "bfd-om-c10-008",
+      "front": "Which building systems may need to be controlled during a high-rise incident?",
+      "back": "The lobby, elevators, HVAC systems, fire pumps, alarms, and communications systems."
+    },
+    {
+      "id": "bfd-om-c10-009",
+      "front": "What should Command do upon arrival at a high-rise incident?",
+      "back": "Establish Command, provide an initial radio report, and conduct reconnaissance focused on fire location, life hazards, and building features."
+    },
+    {
+      "id": "bfd-om-c10-010",
+      "front": "Why is interior reconnaissance prioritized in high-rise incidents?",
+      "back": "Because identifying the fire floor, life hazards, and building conditions is critical to strategy development."
+    },
+    {
+      "id": "bfd-om-c10-011",
+      "front": "What responsibilities are included in stairwell and access control?",
+      "back": "Securing the lobby, controlling elevator operations, designating stairwells, and managing personnel movement and accountability."
+    },
+    {
+      "id": "bfd-om-c10-012",
+      "front": "What assignments should Command coordinate in a high-rise incident?",
+      "back": "Fire attack, search, stairwell support, On-Deck crews, ventilation, and exposure protection."
+    },
+    {
+      "id": "bfd-om-c10-013",
+      "front": "What water supply responsibilities exist at high-rise incidents?",
+      "back": "Ensure sustained water supply to the FDC and confirm standpipe and sprinkler functionality."
+    },
+    {
+      "id": "bfd-om-c10-014",
+      "front": "Why should Command anticipate incident expansion?",
+      "back": "High-rise incidents often require relief crews, logistics support, and expansion of the Incident Command System."
+    },
+    {
+      "id": "bfd-om-c10-015",
+      "front": "What is the purpose of the 3-4 Floor Check Rule?",
+      "back": "To continuously evaluate elevator safety while ascending in a high-rise structure."
+    },
+    {
+      "id": "bfd-om-c10-016",
+      "front": "How is the 3-4 Floor Check Rule performed?",
+      "back": "Elevator cars are stopped every three to four floors to assess smoke and heat conditions, observe smoke migration, and verify elevator responsiveness."
+    },
+    {
+      "id": "bfd-om-c10-017",
+      "front": "What should crews do if unsafe elevator conditions are identified?",
+      "back": "Immediately exit the elevator and continue operations using the stairwell."
+    },
+    {
+      "id": "bfd-om-c10-018",
+      "front": "When should a dedicated elevator operator be assigned?",
+      "back": "When conditions allow and elevator operations are being utilized."
+    },
+    {
+      "id": "bfd-om-c10-019",
+      "front": "Who typically serves as the elevator operator?",
+      "back": "The fourth engine company operator."
+    },
+    {
+      "id": "bfd-om-c10-020",
+      "front": "What is the elevator operator's primary responsibility?",
+      "back": "To remain with the elevator at all times and manage elevator operations."
+    },
+    {
+      "id": "bfd-om-c10-021",
+      "front": "What key control responsibility does the elevator operator have?",
+      "back": "Maintaining Phase II key control."
+    },
+    {
+      "id": "bfd-om-c10-022",
+      "front": "What accountability function does the elevator operator perform?",
+      "back": "Tracking companies assigned to the elevator."
+    },
+    {
+      "id": "bfd-om-c10-023",
+      "front": "Who must the elevator operator communicate with?",
+      "back": "Lobby Control, Interior Staging, and Command."
+    },
+    {
+      "id": "bfd-om-c10-024",
+      "front": "Can the elevator operator leave the elevator car?",
+      "back": "No. The elevator operator should never leave the car."
+    },
+    {
+      "id": "bfd-om-c10-025",
+      "front": "Why should water never be applied toward elevator shafts?",
+      "back": "Water can compromise elevator operations and create additional hazards."
+    },
+    {
+      "id": "bfd-om-c10-026",
+      "front": "What should occur if water threatens an elevator shaft?",
+      "back": "Elevator use should be stopped immediately and Command notified."
+    },
+    {
+      "id": "bfd-om-c10-027",
+      "front": "When should search and rescue operations begin in a high-rise?",
+      "back": "As early as conditions permit and in coordination with fire attack."
+    },
+    {
+      "id": "bfd-om-c10-028",
+      "front": "Why do search and fire attack often occur simultaneously in high-rise fires?",
+      "back": "Because of vertical fire spread, stack effect, and complex egress systems."
+    },
+    {
+      "id": "bfd-om-c10-029",
+      "front": "Where should search efforts initially focus?",
+      "back": "The fire floor."
+    },
+    {
+      "id": "bfd-om-c10-030",
+      "front": "What floors should be searched after the fire floor?",
+      "back": "The two to three floors above the fire floor and upper occupied floors."
+    },
+    {
+      "id": "bfd-om-c10-031",
+      "front": "Why are upper floors a search priority?",
+      "back": "Smoke and fire gases often accumulate on upper floors."
+    },
+    {
+      "id": "bfd-om-c10-032",
+      "front": "What egress areas should be searched promptly?",
+      "back": "Evacuation stairwells, refuge areas, and corridors above the fire floor."
+    },
+    {
+      "id": "bfd-om-c10-033",
+      "front": "What factors may require targeted or progressive searches?",
+      "back": "Smoke conditions, HVAC influence, and searchability profiling."
+    },
+    {
+      "id": "bfd-om-c10-034",
+      "front": "Why are multiple search crews often necessary?",
+      "back": "Because of large floor plans, multiple floors, and long travel distances."
+    },
+    {
+      "id": "bfd-om-c10-035",
+      "front": "How should thermal imaging cameras be used in high-rise operations?",
+      "back": "To assist with victim location, heat tracking, and identifying smoke migration pathways."
+    },
+    {
+      "id": "bfd-om-c10-036",
+      "front": "What factors influence evacuation strategy decisions?",
+      "back": "Fire conditions, smoke movement, building systems, and occupant capability."
+    },
+    {
+      "id": "bfd-om-c10-037",
+      "front": "Why is total evacuation usually the least desirable option?",
+      "back": "It is resource-intensive and time-consuming except under extreme conditions."
+    },
+    {
+      "id": "bfd-om-c10-038",
+      "front": "What is partial evacuation?",
+      "back": "Evacuating the fire floor and selected floors above or below."
+    },
+    {
+      "id": "bfd-om-c10-039",
+      "front": "When is shelter-in-place appropriate?",
+      "back": "When compartmentation and life safety systems remain effective."
+    },
+    {
+      "id": "bfd-om-c10-040",
+      "front": "What is an area of refuge?",
+      "back": "A protected area where occupants may remain temporarily until evacuation can occur."
+    },
+    {
+      "id": "bfd-om-c10-041",
+      "front": "Where should the Interior Division be established?",
+      "back": "One floor below the fire floor."
+    },
+    {
+      "id": "bfd-om-c10-042",
+      "front": "What is the purpose of the Interior Division?",
+      "back": "To serve as the tactical coordination point for interior high-rise operations."
+    },
+    {
+      "id": "bfd-om-c10-043",
+      "front": "How does the Interior Division support operations?",
+      "back": "By providing accountability, resource management, and support for advancing crews."
+    },
+    {
+      "id": "bfd-om-c10-044",
+      "front": "Who may serve as the Interior Division Supervisor?",
+      "back": "Ideally EMS2 or the Safety Supervisor."
+    },
+    {
+      "id": "bfd-om-c10-045",
+      "front": "How is the Interior Division designated?",
+      "back": "By the numerical designation of the fire floor."
+    },
+    {
+      "id": "bfd-om-c10-046",
+      "front": "How would a fire on the seventh floor be designated?",
+      "back": "Division Seven."
+    },
+    {
+      "id": "bfd-om-c10-047",
+      "front": "Where should the initial interior On-Deck position be established?",
+      "back": "Within the Interior Division."
+    },
+    {
+      "id": "bfd-om-c10-048",
+      "front": "Which company should ideally fill the initial interior On-Deck position?",
+      "back": "The third engine company from the first alarm assignment."
+    },
+    {
+      "id": "bfd-om-c10-049",
+      "front": "Who does the On-Deck crew report to?",
+      "back": "The Interior Division Supervisor."
+    },
+    {
+      "id": "bfd-om-c10-050",
+      "front": "What is the purpose of the Interior Staging Floor?",
+      "back": "To serve as the assembly point where personnel and equipment are held ready for assignment."
+    },
+    {
+      "id": "bfd-om-c10-051",
+      "front": "Where is Interior Staging typically established?",
+      "back": "Two floors below the lowest fire floor when conditions are safe."
+    },
+    {
+      "id": "bfd-om-c10-052",
+      "front": "Who should ideally serve as the Staging Officer?",
+      "back": "The officer of the fifth engine company."
+    },
+    {
+      "id": "bfd-om-c10-053",
+      "front": "What responsibilities does the Staging Officer have?",
+      "back": "Assess access routes for incoming companies and identify additional equipment needs."
+    },
+    {
+      "id": "bfd-om-c10-054",
+      "front": "Why is standpipe functionality critical in high-rise incidents?",
+      "back": "Because standpipes provide the primary water supply system for interior fire attack."
+    },
+    {
+      "id": "bfd-om-c10-055",
+      "front": "Why is stairwell integrity important during high-rise operations?",
+      "back": "Stairwells provide critical access, egress, evacuation routes, and firefighter safety."
+    },
+    {
+      "id": "bfd-om-c10-056",
+      "front": "What overall operational principle governs high-rise incidents?",
+      "back": "Coordinated control of fire, occupants, resources, and building systems while maintaining firefighter safety."
+    }
+  ]
+}

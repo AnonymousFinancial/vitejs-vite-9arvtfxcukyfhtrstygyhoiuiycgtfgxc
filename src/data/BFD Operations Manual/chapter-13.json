@@ -1,0 +1,288 @@
+{
+  "id": "bfd-operations-manual-chapter-13",
+  "title": "Chapter 13 - Search and Rescue",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 13 - Search and Rescue",
+  "cards": [
+    {
+      "id": "bfd-om-c13-001",
+      "front": "What is the purpose of the Search and Rescue guideline?",
+      "back": "The purpose of the guideline is to establish clear procedures for prioritizing life safety by locating and occupying all searchable areas during structure fires. Search is a fundamental fireground priority that includes both locating victims and identifying the location of the fire."
+    },
+    {
+      "id": "bfd-om-c13-002",
+      "front": "What is the highest tactical priority on the fireground?",
+      "back": "Life safety is the highest tactical priority on the fireground and in all other hazard zones."
+    },
+    {
+      "id": "bfd-om-c13-003",
+      "front": "What should effective operations begin with?",
+      "back": "Effective operations should begin with a thorough size-up of conditions to assess the presence or likelihood of savable lives."
+    },
+    {
+      "id": "bfd-om-c13-004",
+      "front": "What must Command and Company Officers do after assessing life hazards?",
+      "back": "They must develop and implement a plan that places victim rescue at the forefront of tactical decision-making."
+    },
+    {
+      "id": "bfd-om-c13-005",
+      "front": "What factors influence successful rescue operations?",
+      "back": "Successful rescue operations depend on conditions, available resources, and the risk-versus-benefit profile of the incident."
+    },
+    {
+      "id": "bfd-om-c13-006",
+      "front": "How should searches be conducted?",
+      "back": "Searches must be deliberate, coordinated, and aggressive when conditions allow while maintaining firefighter safety."
+    },
+    {
+      "id": "bfd-om-c13-007",
+      "front": "How do search tactics support life safety?",
+      "back": "When integrated with fire attack and ventilation, search tactics increase victim survivability, reduce fire growth, and improve conditions for occupants and firefighters."
+    },
+    {
+      "id": "bfd-om-c13-008",
+      "front": "Why is search considered a major strategic objective?",
+      "back": "Because protecting victims exposed to incident hazards is one of the primary goals of fireground operations."
+    },
+    {
+      "id": "bfd-om-c13-009",
+      "front": "How should search operations fit into the Incident Action Plan?",
+      "back": "Search operations must always be coordinated as part of the overall Incident Action Plan."
+    },
+    {
+      "id": "bfd-om-c13-010",
+      "front": "What is the most urgent reason for requesting additional alarms?",
+      "back": "To ensure enough resources are available to manage life safety operations."
+    },
+    {
+      "id": "bfd-om-c13-011",
+      "front": "How should Command approach rescue size-up?",
+      "back": "Command should develop a realistic, and often pessimistic, rescue size-up as early as possible."
+    },
+    {
+      "id": "bfd-om-c13-012",
+      "front": "What resources should Command request early?",
+      "back": "Resources needed to support search, fire attack, and rescue operations."
+    },
+    {
+      "id": "bfd-om-c13-013",
+      "front": "What is the first priority in the rescue order?",
+      "back": "The most endangered victims, meaning victims in immediate danger and closest to the fire."
+    },
+    {
+      "id": "bfd-om-c13-014",
+      "front": "What is the second priority in the rescue order?",
+      "back": "The largest group, meaning areas with the highest probability of multiple occupants."
+    },
+    {
+      "id": "bfd-om-c13-015",
+      "front": "What is the third priority in the rescue order?",
+      "back": "The remainder of the fire area or structure through systematic search."
+    },
+    {
+      "id": "bfd-om-c13-016",
+      "front": "What is the fourth priority in the rescue order?",
+      "back": "The exposures, meaning adjacent areas or structures threatened by fire spread."
+    },
+    {
+      "id": "bfd-om-c13-017",
+      "front": "How does occupancy type affect search priorities?",
+      "back": "Residential occupancies require the highest life-safety focus, while commercial and larger structures generally have a lower life-safety emphasis."
+    },
+    {
+      "id": "bfd-om-c13-018",
+      "front": "What should crews avoid in large non-residential occupancies?",
+      "back": "Primary searches that are likely to exceed available air supply."
+    },
+    {
+      "id": "bfd-om-c13-019",
+      "front": "What should be emphasized in large non-residential structures when searches are impractical?",
+      "back": "Ventilation and fire extinguishment efforts."
+    },
+    {
+      "id": "bfd-om-c13-020",
+      "front": "What should Command do when victims are located and removed?",
+      "back": "Assign additional crews to continue search operations and fill any vacated interior positions."
+    },
+    {
+      "id": "bfd-om-c13-021",
+      "front": "What medical responsibility does Command have when victims are found?",
+      "back": "Command must request and provide the necessary medical resources for treatment and transport."
+    },
+    {
+      "id": "bfd-om-c13-022",
+      "front": "Can any company be assigned to conduct a search?",
+      "back": "Yes. Any company may be designated and assigned to conduct a search."
+    },
+    {
+      "id": "bfd-om-c13-023",
+      "front": "Who is responsible for coordinating a search crew's actions?",
+      "back": "The company officer assigned to the search."
+    },
+    {
+      "id": "bfd-om-c13-024",
+      "front": "What responsibilities does the search company officer have?",
+      "back": "The officer must coordinate the crew, request resources, provide progress reports, and communicate search outcomes to Command."
+    },
+    {
+      "id": "bfd-om-c13-025",
+      "front": "When is the All-Clear benchmark announced?",
+      "back": "After both the primary and secondary searches have been completed."
+    },
+    {
+      "id": "bfd-om-c13-026",
+      "front": "Who ensures the All-Clear benchmark is transmitted to Dispatch?",
+      "back": "The Incident Commander."
+    },
+    {
+      "id": "bfd-om-c13-027",
+      "front": "What is the overall priority of search operations?",
+      "back": "To locate both life and fire."
+    },
+    {
+      "id": "bfd-om-c13-028",
+      "front": "What should a search crew do before beginning a search?",
+      "back": "Conduct a rapid size-up to determine priority search areas."
+    },
+    {
+      "id": "bfd-om-c13-029",
+      "front": "What is the first step in determining search priorities?",
+      "back": "Locating the fire."
+    },
+    {
+      "id": "bfd-om-c13-030",
+      "front": "What factors help identify priority search areas?",
+      "back": "Conditions, likelihood of occupancy, and probable victim locations such as bedrooms."
+    },
+    {
+      "id": "bfd-om-c13-031",
+      "front": "What determines the search technique selected by a crew?",
+      "back": "Conditions, crew experience, and incident objectives."
+    },
+    {
+      "id": "bfd-om-c13-032",
+      "front": "What must a search team do when operating ahead of a hose line?",
+      "back": "Locate the fire, communicate its location, and isolate or extinguish it if possible."
+    },
+    {
+      "id": "bfd-om-c13-033",
+      "front": "Why is locating the fire important during search operations?",
+      "back": "It improves situational awareness and may help mitigate the incident."
+    },
+    {
+      "id": "bfd-om-c13-034",
+      "front": "What information must search crews communicate to Command?",
+      "back": "Which rooms, areas, or sections of the structure have completed primary or secondary searches."
+    },
+    {
+      "id": "bfd-om-c13-035",
+      "front": "How should a completed search be reported?",
+      "back": "With a benchmark such as 'Primary Complete on the First Floor.'"
+    },
+    {
+      "id": "bfd-om-c13-036",
+      "front": "What is expected when a company splits into two search teams?",
+      "back": "Each team should work independently, maximize search efficiency, and communicate directly with Command."
+    },
+    {
+      "id": "bfd-om-c13-037",
+      "front": "What staffing requirements still apply when a company splits?",
+      "back": "The minimum company staffing requirements established by BFD."
+    },
+    {
+      "id": "bfd-om-c13-038",
+      "front": "What is a primary search?",
+      "back": "A rapid, systematic search conducted by first-arriving companies to quickly locate victims."
+    },
+    {
+      "id": "bfd-om-c13-039",
+      "front": "What is the most important factor during a primary search?",
+      "back": "Time."
+    },
+    {
+      "id": "bfd-om-c13-040",
+      "front": "How should a primary search be conducted?",
+      "back": "It should be fast, efficient, effective, and focused on likely victim locations."
+    },
+    {
+      "id": "bfd-om-c13-041",
+      "front": "What is a secondary search?",
+      "back": "A complete and thorough search conducted after the primary search has been completed."
+    },
+    {
+      "id": "bfd-om-c13-042",
+      "front": "Who should ideally conduct the secondary search?",
+      "back": "Companies that did not perform the primary search."
+    },
+    {
+      "id": "bfd-om-c13-043",
+      "front": "Why should different companies conduct the secondary search?",
+      "back": "To ensure objectivity and improve accuracy."
+    },
+    {
+      "id": "bfd-om-c13-044",
+      "front": "What is the primary emphasis of a secondary search?",
+      "back": "Thoroughness rather than speed."
+    },
+    {
+      "id": "bfd-om-c13-045",
+      "front": "What areas are included in a secondary search?",
+      "back": "All areas searched during the primary search plus areas such as shafts, elevators, roofs, void spaces, and exterior perimeters."
+    },
+    {
+      "id": "bfd-om-c13-046",
+      "front": "What visibility requirement exists for secondary searches?",
+      "back": "Visibility must be adequate to ensure all possible life hazards can be accessed and searched."
+    },
+    {
+      "id": "bfd-om-c13-047",
+      "front": "What is the goal of the secondary search?",
+      "back": "To confirm that no victims remain inside the structure."
+    },
+    {
+      "id": "bfd-om-c13-048",
+      "front": "What is an anchored or oriented search?",
+      "back": "A search method in which one firefighter maintains contact with a fixed landmark while others search outward."
+    },
+    {
+      "id": "bfd-om-c13-049",
+      "front": "Why is the anchored/oriented search method effective?",
+      "back": "It helps maintain crew integrity and orientation in limited visibility conditions."
+    },
+    {
+      "id": "bfd-om-c13-050",
+      "front": "What landmarks may be used as anchor points during an oriented search?",
+      "back": "Walls, doorways, or other fixed reference points."
+    },
+    {
+      "id": "bfd-om-c13-051",
+      "front": "How is an oriented search typically conducted through a structure?",
+      "back": "Using a systematic left-hand or right-hand search pattern."
+    },
+    {
+      "id": "bfd-om-c13-052",
+      "front": "What is a targeted search?",
+      "back": "A rapid, focused search of high-probability victim areas."
+    },
+    {
+      "id": "bfd-om-c13-053",
+      "front": "What locations are considered high-probability victim areas?",
+      "back": "Bedrooms, communal living areas, and hallways."
+    },
+    {
+      "id": "bfd-om-c13-054",
+      "front": "What does VEIS stand for?",
+      "back": "Vent-Enter-Isolate-Search."
+    },
+    {
+      "id": "bfd-om-c13-055",
+      "front": "Why is VEIS considered a valuable search technique?",
+      "back": "It allows crews to quickly access and isolate specific rooms for life-safety operations."
+    },
+    {
+      "id": "bfd-om-c13-056",
+      "front": "What is the ultimate objective of all search operations?",
+      "back": "To maximize victim survivability while maintaining firefighter safety."
+    }
+  ]
+}

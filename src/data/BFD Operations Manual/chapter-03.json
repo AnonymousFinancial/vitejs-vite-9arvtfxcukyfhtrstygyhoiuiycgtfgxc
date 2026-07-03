@@ -1,0 +1,253 @@
+{
+  "id": "bfd-operations-manual-chapter-3",
+  "title": "Chapter 3: Standard Dispatch Packages",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 3 Standard Dispatch Packages",
+  "cards": [
+    {
+      "id": "bfd-om-c03-001",
+      "front": "What is the purpose of the Standard Dispatch Packages guideline?",
+      "back": "To establish predetermined dispatched resource packages based on incident type and occupancy."
+    },
+    {
+      "id": "bfd-om-c03-002",
+      "front": "Why are dispatch packages used?",
+      "back": "To provide an appropriate initial allocation of resources and support initial action plans."
+    },
+    {
+      "id": "bfd-om-c03-003",
+      "front": "Do dispatch packages serve as default response configurations?",
+      "back": "Yes, for dispatch purposes only."
+    },
+    {
+      "id": "bfd-om-c03-004",
+      "front": "Who can modify, expand, or reduce resource assignments?",
+      "back": "The Incident Commander."
+    },
+    {
+      "id": "bfd-om-c03-005",
+      "front": "What factors may cause Command to modify assignments?",
+      "back": "Size-up, risk assessment, and incident conditions."
+    },
+    {
+      "id": "bfd-om-c03-006",
+      "front": "What is a Still Alarm?",
+      "back": "A single-unit response to a reported emergency."
+    },
+    {
+      "id": "bfd-om-c03-007",
+      "front": "How many units respond on a Still Alarm?",
+      "back": "One unit."
+    },
+    {
+      "id": "bfd-om-c03-008",
+      "front": "What incidents commonly receive a Still Alarm?",
+      "back": "Fire alarms, medical calls, public assists, auto-crash notifications, and similar incidents."
+    },
+    {
+      "id": "bfd-om-c03-009",
+      "front": "What is a Box Alarm?",
+      "back": "A multi-unit response for a reported residential fire or incident controllable by one full attack team."
+    },
+    {
+      "id": "bfd-om-c03-010",
+      "front": "How many engine companies are assigned to a Box Alarm?",
+      "back": "4"
+    },
+    {
+      "id": "bfd-om-c03-011",
+      "front": "How many truck companies are assigned to a Box Alarm?",
+      "back": "1"
+    },
+    {
+      "id": "bfd-om-c03-012",
+      "front": "How many ambulances are assigned to a Box Alarm?",
+      "back": "1"
+    },
+    {
+      "id": "bfd-om-c03-013",
+      "front": "How many Battalion Chiefs are assigned to a Box Alarm?",
+      "back": "1"
+    },
+    {
+      "id": "bfd-om-c03-014",
+      "front": "How many Safety Officer/EMS2 positions are assigned to a Box Alarm?",
+      "back": "1"
+    },
+    {
+      "id": "bfd-om-c03-015",
+      "front": "What is the complete Box Alarm assignment?",
+      "back": "4 Engines, 1 Truck/Ladder, 1 Ambulance, 1 Battalion Chief, 1 Safety Officer/EMS2."
+    },
+    {
+      "id": "bfd-om-c03-016",
+      "front": "What is a Heavy Box Alarm?",
+      "back": "A full multi-unit response for higher-risk or larger occupancy types."
+    },
+    {
+      "id": "bfd-om-c03-017",
+      "front": "What occupancies commonly receive a Heavy Box Alarm?",
+      "back": "Apartments, apartment complexes, commercial structures, strip malls, and other high-risk occupancies."
+    },
+    {
+      "id": "bfd-om-c03-018",
+      "front": "What three categories may be dispatched as a Heavy Box Alarm?",
+      "back": "Commercial, High Life Hazard, and High-Rise."
+    },
+    {
+      "id": "bfd-om-c03-019",
+      "front": "How many engine companies are assigned to a Heavy Box Alarm?",
+      "back": "4"
+    },
+    {
+      "id": "bfd-om-c03-020",
+      "front": "How many truck companies are assigned to a Heavy Box Alarm?",
+      "back": "2"
+    },
+    {
+      "id": "bfd-om-c03-021",
+      "front": "How many ambulances are assigned to a Heavy Box Alarm?",
+      "back": "2"
+    },
+    {
+      "id": "bfd-om-c03-022",
+      "front": "How many Battalion Chiefs are assigned to a Heavy Box Alarm?",
+      "back": "1"
+    },
+    {
+      "id": "bfd-om-c03-023",
+      "front": "How many Safety Officer/EMS2 positions are assigned to a Heavy Box Alarm?",
+      "back": "1"
+    },
+    {
+      "id": "bfd-om-c03-024",
+      "front": "What is the complete Heavy Box Alarm assignment?",
+      "back": "4 Engines, 2 Trucks/Ladders, 2 Ambulances, 1 Battalion Chief, 1 Safety Officer/EMS2."
+    },
+    {
+      "id": "bfd-om-c03-025",
+      "front": "When is a Second Alarm utilized?",
+      "back": "When a Box Alarm or Heavy Box Alarm is insufficient to mitigate the incident."
+    },
+    {
+      "id": "bfd-om-c03-026",
+      "front": "Why is a Second Alarm requested?",
+      "back": "To support extended operations, reinforce exhausted crews, or address greater complexity."
+    },
+    {
+      "id": "bfd-om-c03-027",
+      "front": "How many engine companies are assigned to a Second Alarm?",
+      "back": "2"
+    },
+    {
+      "id": "bfd-om-c03-028",
+      "front": "How many truck companies are assigned to a Second Alarm?",
+      "back": "1"
+    },
+    {
+      "id": "bfd-om-c03-029",
+      "front": "How many ambulances are assigned to a Second Alarm?",
+      "back": "1"
+    },
+    {
+      "id": "bfd-om-c03-030",
+      "front": "How many Battalion Chiefs are assigned to a Second Alarm?",
+      "back": "1"
+    },
+    {
+      "id": "bfd-om-c03-031",
+      "front": "How many Safety Officers are assigned to a Second Alarm?",
+      "back": "1"
+    },
+    {
+      "id": "bfd-om-c03-032",
+      "front": "What administrative action occurs on a Second Alarm?",
+      "back": "Recall of predetermined BFD administrative staff."
+    },
+    {
+      "id": "bfd-om-c03-033",
+      "front": "Where do recalled administrative staff report?",
+      "back": "The Command Post."
+    },
+    {
+      "id": "bfd-om-c03-034",
+      "front": "Why are administrative staff recalled on a Second Alarm?",
+      "back": "To support the Incident Commander and expanded incident management functions."
+    },
+    {
+      "id": "bfd-om-c03-035",
+      "front": "What is the complete Second Alarm assignment?",
+      "back": "2 Engines, 1 Truck/Ladder, 1 Ambulance, 1 Battalion Chief, 1 Safety Officer, Admin Recall."
+    },
+    {
+      "id": "bfd-om-c03-036",
+      "front": "After a Second Alarm, what positions are NOT automatically added on additional alarms?",
+      "back": "Battalion Chief and Safety Officer."
+    },
+    {
+      "id": "bfd-om-c03-037",
+      "front": "What resources are included in each Additional Alarm?",
+      "back": "1 Engine, 1 Truck/Ladder, and 1 Ambulance."
+    },
+    {
+      "id": "bfd-om-c03-038",
+      "front": "Why must Command be cautious when requesting multiple alarms?",
+      "back": "City resources can become exhausted quickly."
+    },
+    {
+      "id": "bfd-om-c03-039",
+      "front": "Which agencies may provide supplemental resources?",
+      "back": "College Station Fire Department and/or County departments."
+    },
+    {
+      "id": "bfd-om-c03-040",
+      "front": "What staffing concern may exist with mutual-aid resources?",
+      "back": "Limited staffing and varying qualification levels."
+    },
+    {
+      "id": "bfd-om-c03-041",
+      "front": "What must Command consider when assigning mutual-aid resources?",
+      "back": "Staffing limitations, qualifications, and impact on the IAP."
+    },
+    {
+      "id": "bfd-om-c03-042",
+      "front": "What declaration triggers Working Fire procedures?",
+      "back": "A Working Fire declaration by Command."
+    },
+    {
+      "id": "bfd-om-c03-043",
+      "front": "At what alarm levels can a Working Fire be declared?",
+      "back": "Box Alarm or Heavy Box Alarm."
+    },
+    {
+      "id": "bfd-om-c03-044",
+      "front": "What additional engine assignment occurs with a Working Fire?",
+      "back": "One additional Engine Company."
+    },
+    {
+      "id": "bfd-om-c03-045",
+      "front": "What MIH resource is assigned on a Working Fire?",
+      "back": "MIH2."
+    },
+    {
+      "id": "bfd-om-c03-046",
+      "front": "What administrative notification occurs on a Working Fire?",
+      "back": "An Administrative Page (information only)."
+    },
+    {
+      "id": "bfd-om-c03-047",
+      "front": "Which investigative agency is notified on a Working Fire?",
+      "back": "The Fire Marshal."
+    },
+    {
+      "id": "bfd-om-c03-048",
+      "front": "Which utility companies are notified on a Working Fire?",
+      "back": "ATMOS Energy and Bryan Texas Utilities (BTU)."
+    },
+    {
+      "id": "bfd-om-c03-049",
+      "front": "List all Working Fire actions.",
+      "back": "Additional Engine, MIH2, Administrative Page, Fire Marshal notification, ATMOS notification, BTU notification."
+    }
+  ]
+}

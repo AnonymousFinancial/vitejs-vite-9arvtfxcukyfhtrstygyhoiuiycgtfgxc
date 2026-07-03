@@ -1,0 +1,268 @@
+{
+  "id": "bfd-operations-manual-chapters-25-27",
+  "title": "Chapters 25-27 Combined Flashcard Deck",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapters 25-27 Combined Flashcard Deck",
+  "cards": [
+    {
+      "id": "bfd-om-chapters-25-27-001",
+      "front": "What is the purpose of the Strategic Shifts guideline?",
+      "back": "The purpose of the Strategic Shifts guideline is to establish procedures for transitioning from an offensive strategy to a defensive strategy when conditions deteriorate and continued interior operations are no longer safe."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-002",
+      "front": "What is the primary objective of a strategic shift?",
+      "back": "The primary objective is to ensure the safety and protection of all personnel operating on the scene."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-003",
+      "front": "What does 'Exit the Structure' mean?",
+      "back": "Exit the Structure is an orderly withdrawal of personnel from the interior of the structure with hose lines and equipment withdrawn and repositioned to support continued operations."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-004",
+      "front": "What does 'Abandon the Structure' mean?",
+      "back": "Abandon the Structure is an emergency retreat order requiring all personnel to exit immediately due to a life-threatening hazard, leaving tools, equipment, and hose lines in place."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-005",
+      "front": "What guideline is followed when initiating a strategic shift?",
+      "back": "Command shall follow the Emergency Traffic/Emergency Alert Tones guideline."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-006",
+      "front": "What accompanies Emergency Alert Tones during a strategic shift?",
+      "back": "Three air-horn blasts from Battalion 1 or the initial attack engine accompany the Emergency Alert Tones."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-007",
+      "front": "What announcement follows a switch to a defensive strategy?",
+      "back": "Command shall announce either 'All Units Exit the Structure' or 'All Units Abandon the Structure.'"
+    },
+    {
+      "id": "bfd-om-chapters-25-27-008",
+      "front": "What accountability action is required after a strategic shift?",
+      "back": "A Personnel Accountability Report (PAR) shall be obtained for all units exiting the hot zone."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-009",
+      "front": "What is Command's highest priority during a strategic shift?",
+      "back": "The safe exit of all units operating in the hot zone."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-010",
+      "front": "What radio discipline is required during a strategic shift?",
+      "back": "Units outside the hot zone shall maintain radio silence until all PARs have been obtained unless they have priority traffic."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-011",
+      "front": "What is the purpose of the Air Management guideline?",
+      "back": "The purpose of the Air Management guideline is to improve firefighter safety by describing how to manage air in SCBA cylinders while operating in an IDLH atmosphere."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-012",
+      "front": "What NFPA standard drives the Air Management guideline?",
+      "back": "NFPA 1400, Standard for Fire Service Training."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-013",
+      "front": "What is the goal of Air Management?",
+      "back": "The goal is for firefighters to exit the IDLH environment before their low-air alarm activates."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-014",
+      "front": "What does ROAM stand for?",
+      "back": "Rule Of Air Management."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-015",
+      "front": "What is the Rule Of Air Management?",
+      "back": "Know how much air you have in your SCBA and manage that air so you can leave the hazardous environment before the low-air alarm activates."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-016",
+      "front": "What should personnel do when the HUD begins flashing amber?",
+      "back": "Personnel should begin exiting the IDLH atmosphere."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-017",
+      "front": "When should firefighters be outside the IDLH atmosphere?",
+      "back": "They should be outside the IDLH atmosphere before the Vibralert low-air alarm activates."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-018",
+      "front": "How should Company Officers determine crew exit times?",
+      "back": "Company Officers should base exit times on the crew member with the greatest assumed air consumption rate."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-019",
+      "front": "What does activation of the low-air alarm require?",
+      "back": "Immediate action by the individual and crew."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-020",
+      "front": "What actions are required when a low-air alarm activates?",
+      "back": "Notify Command, immediately exit the IDLH atmosphere as a crew, and provide a PAR when outside."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-021",
+      "front": "What must occur if a crew member cannot exit after a low-air alarm activation?",
+      "back": "An immediate Mayday shall be declared."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-022",
+      "front": "What is the purpose of the Emergency Operations at Roadway Incidents guideline?",
+      "back": "The purpose is to establish safe operating practices for personnel working in or around moving traffic."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-023",
+      "front": "What is the intent of the roadway incidents guideline?",
+      "back": "To maximize protection for firefighters, patients, and bystanders while operating near moving traffic."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-024",
+      "front": "What is the standard dispatch response for highway incidents?",
+      "back": "Two engines, with the second-arriving unit functioning as the blocking apparatus."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-025",
+      "front": "Where should the blocking apparatus be positioned?",
+      "back": "Approximately 150 feet prior to the incident scene."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-026",
+      "front": "What is the first rule of roadway safety awareness?",
+      "back": "Never trust traffic and always assume motorists may not see or react appropriately to the scene."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-027",
+      "front": "When must high-visibility reflective vests be worn?",
+      "back": "Anytime personnel are exposed to vehicle traffic except during active firefighting."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-028",
+      "front": "How should emergency lighting be used at roadway incidents?",
+      "back": "Only the lighting necessary to provide warning should be used to avoid impairing motorists' vision."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-029",
+      "front": "How should crews exit apparatus at roadway incidents?",
+      "back": "They should exit on the curbside or non-traffic side whenever possible."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-030",
+      "front": "How should firefighters walk near traffic?",
+      "back": "They should stay close to apparatus and remain alert."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-031",
+      "front": "What is the purpose of apparatus positioning at roadway incidents?",
+      "back": "To create a shielded work zone that protects crews, patients, and operating areas from moving traffic."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-032",
+      "front": "At what angle should apparatus generally be positioned?",
+      "back": "Approximately 30 to 45 degrees away from the curb."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-033",
+      "front": "Why is apparatus angled at roadway incidents?",
+      "back": "To deflect traffic and provide a visual taper for motorists."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-034",
+      "front": "Why should spacing be maintained between apparatus?",
+      "back": "To prevent a struck vehicle from pushing one apparatus into the protected work area."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-035",
+      "front": "How should incidents at intersections be protected?",
+      "back": "Apparatus should be placed to block all exposed sides of the incident whenever possible."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-036",
+      "front": "When resources are limited, how should blocking priorities be determined?",
+      "back": "Start with the highest traffic volume and greatest hazard side first."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-037",
+      "front": "Who should apparatus placement be coordinated with?",
+      "back": "Law enforcement."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-038",
+      "front": "What is the purpose of traffic cones?",
+      "back": "To establish a safe work zone and direct approaching motorists around the incident."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-039",
+      "front": "When should cone deployment begin?",
+      "back": "With the first-arriving company."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-040",
+      "front": "How should cones be placed and retrieved?",
+      "back": "While facing oncoming traffic."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-041",
+      "front": "What should cones create upstream of the incident?",
+      "back": "A visible taper providing advance warning and channelization."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-042",
+      "front": "What is the recommended cone distance for speeds of 30 mph or less?",
+      "back": "Approximately 65 feet upstream."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-043",
+      "front": "What is the recommended cone distance for speeds around 40 mph?",
+      "back": "Approximately 105 feet upstream."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-044",
+      "front": "What is the recommended cone distance for speeds of 55 mph or greater?",
+      "back": "At least 150 feet upstream."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-045",
+      "front": "What should be used in addition to traffic cones?",
+      "back": "Directional arrow lights on the rear of apparatus."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-046",
+      "front": "When may Command request law enforcement?",
+      "back": "For major intersections, high-volume roadways, and highway incidents."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-047",
+      "front": "What traffic-control information should Command provide law enforcement?",
+      "back": "Specific directions regarding lane closures, traffic control needs, and apparatus placement."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-048",
+      "front": "Who has authority to request a full lane or highway closure?",
+      "back": "Command."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-049",
+      "front": "How should law enforcement vehicles be positioned?",
+      "back": "To protect both officers and the incident scene."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-050",
+      "front": "When should involved vehicles be moved from the roadway?",
+      "back": "When safe and practical to restore traffic flow and reduce hazards."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-051",
+      "front": "How should the termination phase be managed?",
+      "back": "With the same urgency as initial operations."
+    },
+    {
+      "id": "bfd-om-chapters-25-27-052",
+      "front": "What should happen during roadway incident termination?",
+      "back": "Crews, apparatus, and equipment should be removed from the roadway as quickly and safely as possible."
+    }
+  ]
+}

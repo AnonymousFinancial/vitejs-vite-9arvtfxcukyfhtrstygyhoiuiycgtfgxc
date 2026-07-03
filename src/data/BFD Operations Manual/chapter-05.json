@@ -1,0 +1,228 @@
+{
+  "id": "bfd-operations-manual-chapter-5",
+  "title": "Chapter 5 - Standard Company Functions",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 5 - Standard Company Functions",
+  "cards": [
+    {
+      "id": "bfd-om-c05-001",
+      "front": "What is the purpose of the Standard Company Functions guideline?",
+      "back": "To organize fundamental fireground functions by assigning tasks to companies based on capabilities and operational characteristics."
+    },
+    {
+      "id": "bfd-om-c05-002",
+      "front": "Why does the guideline reduce the need for detailed orders?",
+      "back": "Because companies can initiate operations based on clearly defined responsibilities."
+    },
+    {
+      "id": "bfd-om-c05-003",
+      "front": "What is the standard company size?",
+      "back": "Four personnel."
+    },
+    {
+      "id": "bfd-om-c05-004",
+      "front": "How many personnel are assigned to active fireground operations?",
+      "back": "Three members in full PPE."
+    },
+    {
+      "id": "bfd-om-c05-005",
+      "front": "What is the role of the apparatus operator?",
+      "back": "Support functions such as pump, aerial device, and apparatus-based tasks."
+    },
+    {
+      "id": "bfd-om-c05-006",
+      "front": "Can crews split to facilitate fireground functions?",
+      "back": "Yes, at the discretion of Command and company officers."
+    },
+    {
+      "id": "bfd-om-c05-007",
+      "front": "How may truck companies split?",
+      "back": "Into two teams of two personnel (2+2)."
+    },
+    {
+      "id": "bfd-om-c05-008",
+      "front": "What are examples of objectives accomplished by a split truck company?",
+      "back": "Utilities control and primary search."
+    },
+    {
+      "id": "bfd-om-c05-009",
+      "front": "What is the minimum staffing for a split company?",
+      "back": "Two personnel, one of whom must be an officer or acting officer."
+    },
+    {
+      "id": "bfd-om-c05-010",
+      "front": "What must split companies maintain?",
+      "back": "Accountability and air management."
+    },
+    {
+      "id": "bfd-om-c05-011",
+      "front": "Where should apparatus operators normally remain?",
+      "back": "With their apparatus unless directed otherwise."
+    },
+    {
+      "id": "bfd-om-c05-012",
+      "front": "What must be communicated to Command regarding apparatus operators?",
+      "back": "Any deviation from remaining with the apparatus."
+    },
+    {
+      "id": "bfd-om-c05-013",
+      "front": "Who must carry a thermal imager during fireground operations?",
+      "back": "The company officer or acting officer."
+    },
+    {
+      "id": "bfd-om-c05-014",
+      "front": "What if a seat assignment is equipped with a thermal imager?",
+      "back": "The assigned member must carry it throughout fireground operations."
+    },
+    {
+      "id": "bfd-om-c05-015",
+      "front": "Who determines company priorities based on conditions?",
+      "back": "Company officers."
+    },
+    {
+      "id": "bfd-om-c05-016",
+      "front": "What assessment helps determine company priorities?",
+      "back": "Risk Management Assessment."
+    },
+    {
+      "id": "bfd-om-c05-017",
+      "front": "Are companies limited only to their listed functions?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-c05-018",
+      "front": "What is expected of every company?",
+      "back": "To perform all basic functions safely within their capabilities."
+    },
+    {
+      "id": "bfd-om-c05-019",
+      "front": "Who is responsible for integrating tasks and functions among units?",
+      "back": "Command."
+    },
+    {
+      "id": "bfd-om-c05-020",
+      "front": "What should Command do if a truck company is absent or delayed?",
+      "back": "Assign truck company functions to an engine company."
+    },
+    {
+      "id": "bfd-om-c05-021",
+      "front": "Why are standard company functions assigned?",
+      "back": "To improve effectiveness and safety of units working together."
+    },
+    {
+      "id": "bfd-om-c05-022",
+      "front": "What should engine companies leave room for at the front of the structure?",
+      "back": "Truck company operations."
+    },
+    {
+      "id": "bfd-om-c05-023",
+      "front": "What should engine company placement avoid blocking?",
+      "back": "Truck company operating space."
+    },
+    {
+      "id": "bfd-om-c05-024",
+      "front": "What are the standard functional responsibilities of engine companies?",
+      "back": "Initial radio report, command, rescue/search, extinguishment, confinement, exposure protection, evacuation, salvage, overhaul, and decontamination."
+    },
+    {
+      "id": "bfd-om-c05-025",
+      "front": "What is the first standard responsibility of an engine company?",
+      "back": "Initial radio report and 360 size-up."
+    },
+    {
+      "id": "bfd-om-c05-026",
+      "front": "What command-related responsibility do engine companies have?",
+      "back": "Establish Command when appropriate."
+    },
+    {
+      "id": "bfd-om-c05-027",
+      "front": "What rescue responsibility do engine companies have?",
+      "back": "Rescue and search."
+    },
+    {
+      "id": "bfd-om-c05-028",
+      "front": "What fire control responsibility do engine companies have?",
+      "back": "Extinguishment."
+    },
+    {
+      "id": "bfd-om-c05-029",
+      "front": "What exposure responsibility do engine companies have?",
+      "back": "Protect exposures."
+    },
+    {
+      "id": "bfd-om-c05-030",
+      "front": "What post-fire responsibilities do engine companies have?",
+      "back": "Salvage, overhaul, and decontamination."
+    },
+    {
+      "id": "bfd-om-c05-031",
+      "front": "What are the tactical objectives of engine companies?",
+      "back": "Water supply, attack lines, backup lines, exposure lines, pump pressure, nozzle operations, and victim rescue."
+    },
+    {
+      "id": "bfd-om-c05-032",
+      "front": "What is the first tactical objective of an engine company?",
+      "back": "Establish a water supply."
+    },
+    {
+      "id": "bfd-om-c05-033",
+      "front": "What hose line objectives do engine companies have?",
+      "back": "Attack lines, backup lines, and exposure lines."
+    },
+    {
+      "id": "bfd-om-c05-034",
+      "front": "What pump-related objective do engine companies have?",
+      "back": "Provide proper pump pressure."
+    },
+    {
+      "id": "bfd-om-c05-035",
+      "front": "What rescue objective do engine companies have?",
+      "back": "Victim rescue."
+    },
+    {
+      "id": "bfd-om-c05-036",
+      "front": "What are the standard functional responsibilities of truck companies?",
+      "back": "Initial radio report, command, rescue/search, roof report, evacuation, ventilation, salvage, and decontamination."
+    },
+    {
+      "id": "bfd-om-c05-037",
+      "front": "What special report is commonly assigned to truck companies?",
+      "back": "Roof report."
+    },
+    {
+      "id": "bfd-om-c05-038",
+      "front": "What are the tactical objectives of truck companies?",
+      "back": "Forcible entry, ladders, rescue, ventilation, access, utility control, lighting, water towers, salvage, and overhaul."
+    },
+    {
+      "id": "bfd-om-c05-039",
+      "front": "What access-related objective do truck companies have?",
+      "back": "Provide access and check fire extension."
+    },
+    {
+      "id": "bfd-om-c05-040",
+      "front": "What utility-related objective do truck companies have?",
+      "back": "Secure utilities."
+    },
+    {
+      "id": "bfd-om-c05-041",
+      "front": "What lighting responsibility may truck companies perform?",
+      "back": "Provide scene lighting."
+    },
+    {
+      "id": "bfd-om-c05-042",
+      "front": "What elevated stream responsibility may truck companies perform?",
+      "back": "Establish water towers."
+    },
+    {
+      "id": "bfd-om-c05-043",
+      "front": "What are the primary responsibilities of medic companies?",
+      "back": "Triage, treatment, and transport of victims."
+    },
+    {
+      "id": "bfd-om-c05-044",
+      "front": "Besides EMS duties, what support role may medic companies perform on the fireground?",
+      "back": "Support fireground operations as assigned by Command."
+    }
+  ]
+}

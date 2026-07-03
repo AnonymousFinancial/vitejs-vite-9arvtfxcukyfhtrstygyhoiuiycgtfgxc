@@ -1,0 +1,703 @@
+{
+  "id": "building-construction-chapter-3",
+  "title": "Chapter 3",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 3 – Structural Design Features of Buildings",
+  "cards": [
+    {
+      "id": "building-construction-chapter-3-card-1",
+      "front": "What do loads create in structural systems?",
+      "back": "Forces."
+    },
+    {
+      "id": "building-construction-chapter-3-card-2",
+      "front": "Why are loads categorized and calculated?",
+      "back": "To determine the structural supports needed to allow a building to withstand common forces."
+    },
+    {
+      "id": "building-construction-chapter-3-card-3",
+      "front": "What are reactions in a structural system?",
+      "back": "The reaction of forces from loads acting on the interior structural members."
+    },
+    {
+      "id": "building-construction-chapter-3-card-4",
+      "front": "What are the forces within a structural support system that resist applied loads referred to as?",
+      "back": "Reactions."
+    },
+    {
+      "id": "building-construction-chapter-3-card-5",
+      "front": "What occurs when a structural support system can support a load equal to or greater than the applied loads?",
+      "back": "Equilibrium."
+    },
+    {
+      "id": "building-construction-chapter-3-card-6",
+      "front": "What is the most common load imposed on a structure?",
+      "back": "The force of gravity (G)."
+    },
+    {
+      "id": "building-construction-chapter-3-card-7",
+      "front": "How does gravity impose loads on a structure?",
+      "back": "Through the weight of the structure’s components, contents, and occupancy-related activity."
+    },
+    {
+      "id": "building-construction-chapter-3-card-8",
+      "front": "How can changes in how forces interact with a structure affect the building?",
+      "back": "They can increase the load supported by the building’s supports and soil beneath the structure."
+    },
+    {
+      "id": "building-construction-chapter-3-card-9",
+      "front": "What are natural sources of vibration that affect structures?",
+      "back": "Wind and seismic activity."
+    },
+    {
+      "id": "building-construction-chapter-3-card-10",
+      "front": "What are building-related sources of vibration?",
+      "back": "Ventilation system motors and occupants."
+    },
+    {
+      "id": "building-construction-chapter-3-card-11",
+      "front": "What are external sources of vibration that affect structures?",
+      "back": "Vehicular traffic and trains."
+    },
+    {
+      "id": "building-construction-chapter-3-card-12",
+      "front": "How can temperature changes affect a building?",
+      "back": "They can cause peripheral structural members to expand and contract at different rates than internal members."
+    },
+    {
+      "id": "building-construction-chapter-3-card-13",
+      "front": "Why can temperature changes alter the direction of forces within structural elements?",
+      "back": "Because internal structural members are held at a more constant temperature than peripheral members."
+    },
+    {
+      "id": "building-construction-chapter-3-card-14",
+      "front": "What is shrinkage in structural materials?",
+      "back": "The reduction in dimensions of wooden structural components as lumber dries over time."
+    },
+    {
+      "id": "building-construction-chapter-3-card-15",
+      "front": "How can shrinkage affect structural components?",
+      "back": "It can affect the direction of forces within structural components."
+    },
+    {
+      "id": "building-construction-chapter-3-card-23",
+      "front": "How can firefighting operations affect the load on a building?",
+      "back": "Water from firefighting operations can add a live load to a building."
+    },
+    {
+      "id": "building-construction-chapter-3-card-24",
+      "front": "Why is water load from firefighting operations considered dangerous?",
+      "back": "Because the load may be dynamic like fire movement or static like accumulated water weight."
+    },
+    {
+      "id": "building-construction-chapter-3-card-25",
+      "front": "How much does water weigh?",
+      "back": "62.4 pounds per cubic foot (1 g/cm³), or 8.33 lbs per gallon (1 kg/L)."
+    },
+    {
+      "id": "building-construction-chapter-3-card-26",
+      "front": "What is the dynamic load of a stream discharging 250 gallons per minute?",
+      "back": "2,082 pounds per minute (944.3 kg/min)."
+    },
+    {
+      "id": "building-construction-chapter-3-card-27",
+      "front": "What is a dead load?",
+      "back": "A fixed load in location and quantifiable."
+    },
+    {
+      "id": "building-construction-chapter-3-card-28",
+      "front": "What is an example of a dead load?",
+      "back": "A building’s permanent structural elements."
+    },
+    {
+      "id": "building-construction-chapter-3-card-29",
+      "front": "Can dead loads increase or decrease over time?",
+      "back": "Yes."
+    },
+    {
+      "id": "building-construction-chapter-3-card-30",
+      "front": "Why is an air conditioning unit considered a dead load?",
+      "back": "Because it is installed on the roof of a building."
+    },
+    {
+      "id": "building-construction-chapter-3-card-31",
+      "front": "What can changes in dead load size, weight, and placement create in a structure?",
+      "back": "New stresses on the existing supports."
+    },
+    {
+      "id": "building-construction-chapter-3-card-32",
+      "front": "What is a live load?",
+      "back": "A load that is not fixed or permanent."
+    },
+    {
+      "id": "building-construction-chapter-3-card-33",
+      "front": "Why are live loads difficult to predict precisely?",
+      "back": "Because the actual weight and distribution of live loads are often not precisely quantifiable."
+    },
+    {
+      "id": "building-construction-chapter-3-card-34",
+      "front": "What do building codes specify regarding live loads?",
+      "back": "Minimum live loads based on historic experience for occupancy types."
+    },
+    {
+      "id": "building-construction-chapter-3-card-35",
+      "front": "When must the actual live load be used in design calculations?",
+      "back": "When the actual live load for a given occupancy exceeds the code values."
+    },
+    {
+      "id": "building-construction-chapter-3-card-36",
+      "front": "When is an axial load considered a concentric load?",
+      "back": "When the axial load is applied through the center of gravity of the member."
+    },
+    {
+      "id": "building-construction-chapter-3-card-37",
+      "front": "What type of stress results when a concentric load is applied through the center of gravity?",
+      "back": "Uniform stress within the structural member."
+    },
+    {
+      "id": "building-construction-chapter-3-card-38",
+      "front": "What type of loads are rain and snow loads classified as?",
+      "back": "Transient loads."
+    },
+    {
+      "id": "building-construction-chapter-3-card-39",
+      "front": "What is ponding?",
+      "back": "Water accumulation that can occur on large flat roofs that are not uniformly level."
+    },
+    {
+      "id": "building-construction-chapter-3-card-40",
+      "front": "What is direct pressure from wind?",
+      "back": "Straight-line winds applying force to a surface."
+    },
+    {
+      "id": "building-construction-chapter-3-card-41",
+      "front": "What is drag in relation to wind forces?",
+      "back": "Wind flowing around an object may catch (drag) along a building’s surface."
+    },
+    {
+      "id": "building-construction-chapter-3-card-42",
+      "front": "What is negative pressure caused by wind?",
+      "back": "Wind may produce a suction effect on the downwind or leeward sides of a building and on uplift pressure on roofs or horizontal surfaces, resulting in outward and upward negative pressures."
+    },
+    {
+      "id": "building-construction-chapter-3-card-43",
+      "front": "What is clean-off in relation to wind forces?",
+      "back": "Wind may dislodge or move objects from a building’s surface."
+    },
+    {
+      "id": "building-construction-chapter-3-card-44",
+      "front": "What are the primary considerations when designing buildings to withstand wind forces?",
+      "back": "Direct and negative pressures."
+    },
+    {
+      "id": "building-construction-chapter-3-card-45",
+      "front": "What are lateral loads?",
+      "back": "Loads that create horizontal motion."
+    },
+    {
+      "id": "building-construction-chapter-3-card-46",
+      "front": "What is the most significant force generated by an earthquake?",
+      "back": "Lateral loads."
+    },
+    {
+      "id": "building-construction-chapter-3-card-47",
+      "front": "Why do shear forces develop between the upper and lower portions of a building during seismic waves?",
+      "back": "Because seismic waves may cause the lower portion of a building to move while the upper portion remains in place initially, creating shear forces between the sections."
+    },
+    {
+      "id": "building-construction-chapter-3-card-48",
+      "front": "What do damping mechanisms absorb during structural movement?",
+      "back": "Resonant energy."
+    },
+    {
+      "id": "building-construction-chapter-3-card-49",
+      "front": "Where are damping mechanisms typically installed in a structure?",
+      "back": "At the connections between columns and beams."
+    },
+    {
+      "id": "building-construction-chapter-3-card-50",
+      "front": "What is base isolation?",
+      "back": "A building foundation movement control method."
+    },
+    {
+      "id": "building-construction-chapter-3-card-51",
+      "front": "What is the most common base isolation method?",
+      "back": "A shear system that places elastomeric bearings between the building and the foundation."
+    },
+    {
+      "id": "building-construction-chapter-3-card-52",
+      "front": "How do elastomeric bearings help protect buildings during seismic activity?",
+      "back": "By changing the fundamental resonance of the building."
+    },
+    {
+      "id": "building-construction-chapter-3-card-53",
+      "front": "What is the sliding system method of base isolation?",
+      "back": "A system that uses special plates that slide on each other to isolate the building from horizontal shear force."
+    },
+    {
+      "id": "building-construction-chapter-3-card-54",
+      "front": "What is structural stiffening?",
+      "back": "A strategy used to harden a structure against expected loads."
+    },
+    {
+      "id": "building-construction-chapter-3-card-55",
+      "front": "Why is structural stiffening particularly effective?",
+      "back": "Against seismic loads."
+    },
+    {
+      "id": "building-construction-chapter-3-card-56",
+      "front": "What methods provide structural stiffening accommodations?",
+      "back": "Shear walls, cross bracing (or braced frames), and redundancy of structural supports."
+    },
+    {
+      "id": "building-construction-chapter-3-card-57",
+      "front": "Why is sand content in soil particularly relevant in areas with high seismic activity?",
+      "back": "Because seismic activity may lead to soil liquefaction."
+    },
+    {
+      "id": "building-construction-chapter-3-card-58",
+      "front": "What is soil liquefaction?",
+      "back": "A condition in which loose saturated sandy soil tries to quickly consolidate due to seismic vibrations, reducing the soil’s ability to support a structure."
+    },
+    {
+      "id": "building-construction-chapter-3-card-59",
+      "front": "Why is soil liquefaction important in confined space and trench rescue operations?",
+      "back": "Because it can reduce soil stability and structural support."
+    },
+    {
+      "id": "building-construction-chapter-3-card-60",
+      "front": "What part of a beam typically carries compressive stresses?",
+      "back": "The top flange of the beam."
+    },
+    {
+      "id": "building-construction-chapter-3-card-61",
+      "front": "What part of a beam typically carries tensile stresses?",
+      "back": "The bottom flange of the beam."
+    },
+    {
+      "id": "building-construction-chapter-3-card-62",
+      "front": "What is the center horizontal line of the web called?",
+      "back": "The neutral axis."
+    },
+    {
+      "id": "building-construction-chapter-3-card-63",
+      "front": "Where are tension and compression stresses zero in a beam?",
+      "back": "At the neutral axis."
+    },
+    {
+      "id": "building-construction-chapter-3-card-64",
+      "front": "What type of shear stress occurs at the neutral axis?",
+      "back": "Maximum shear stress."
+    },
+    {
+      "id": "building-construction-chapter-3-card-65",
+      "front": "What is a simply supported beam?",
+      "back": "A beam supported beneath both ends and free to rotate."
+    },
+    {
+      "id": "building-construction-chapter-3-card-66",
+      "front": "What is a restrained beam?",
+      "back": "A beam rigidly supported at each end."
+    },
+    {
+      "id": "building-construction-chapter-3-card-67",
+      "front": "How does the load-bearing ability of a restrained beam compare to a simply supported beam?",
+      "back": "A restrained beam may retain its load-bearing ability longer."
+    },
+    {
+      "id": "building-construction-chapter-3-card-68",
+      "front": "What is a cantilever beam?",
+      "back": "A beam supported at one end that must resist uplift and rotation to support a vertical or bending load."
+    },
+    {
+      "id": "building-construction-chapter-3-card-69",
+      "front": "What do cantilever beams often support?",
+      "back": "Balconies."
+    },
+    {
+      "id": "building-construction-chapter-3-card-70",
+      "front": "What is an overhanging beam?",
+      "back": "A beam similar to a cantilever beam but with additional support."
+    },
+    {
+      "id": "building-construction-chapter-3-card-71",
+      "front": "What is a continuous beam?",
+      "back": "A beam that may span several supports."
+    },
+    {
+      "id": "building-construction-chapter-3-card-72",
+      "front": "Why may beams be shaped differently in structural design?",
+      "back": "To maximize their ability to carry the expected load while minimizing the material needed."
+    },
+    {
+      "id": "building-construction-chapter-3-card-73",
+      "front": "Why does shaping a beam increase efficiency?",
+      "back": "Because it increases the efficient use of material and reduces the weight of the beam."
+    },
+    {
+      "id": "building-construction-chapter-3-card-74",
+      "front": "Why can some thickness be removed from the web of a beam?",
+      "back": "Because it can be removed without greatly affecting the strength of the beam."
+    },
+    {
+      "id": "building-construction-chapter-3-card-75",
+      "front": "What beam shape results from the engineering principle of removing material from the web?",
+      "back": "Many beams are constructed in the shape of the capital letter “L.”"
+    },
+    {
+      "id": "building-construction-chapter-3-card-76",
+      "front": "Why is the “L” beam construction effective?",
+      "back": "Because the top and bottom flanges of the beam carry most of the stresses."
+    },
+    {
+      "id": "building-construction-chapter-3-card-77",
+      "front": "What is an arch in structural design?",
+      "back": "A curved structural member with primarily interior compressive stresses."
+    },
+    {
+      "id": "building-construction-chapter-3-card-78",
+      "front": "How do arches produce forces at their supports?",
+      "back": "By producing inclined forces at the supports."
+    },
+    {
+      "id": "building-construction-chapter-3-card-79",
+      "front": "What must the supports of an arch resist?",
+      "back": "The inclined forces produced by the arch."
+    },
+    {
+      "id": "building-construction-chapter-3-card-80",
+      "front": "What are arches used for in construction?",
+      "back": "To carry loads across a distance."
+    },
+    {
+      "id": "building-construction-chapter-3-card-81",
+      "front": "Where are arches often used in buildings?",
+      "back": "As supports for roofs and entrances in masonry buildings."
+    },
+    {
+      "id": "building-construction-chapter-3-card-82",
+      "front": "Why may trusses collapse?",
+      "back": "Due to the failure of a single element."
+    },
+    {
+      "id": "building-construction-chapter-3-card-83",
+      "front": "Why are trusses typically refined to increase efficiency?",
+      "back": "To reduce redundancy and reduce costs."
+    },
+    {
+      "id": "building-construction-chapter-3-card-84",
+      "front": "What does the lack of redundancy in trusses mean?",
+      "back": "There is no alternate load path in most cases."
+    },
+    {
+      "id": "building-construction-chapter-3-card-85",
+      "front": "Why are connectors in truss assemblies critical?",
+      "back": "Because the connectors are critical to the strength of the truss."
+    },
+    {
+      "id": "building-construction-chapter-3-card-86",
+      "front": "How can minimal or localized fire exposure affect trusses?",
+      "back": "It may result in the early collapse of trusses due to connection or member failure."
+    },
+    {
+      "id": "building-construction-chapter-3-card-89",
+      "front": "What do surface systems consist primarily of?",
+      "back": "An enclosing, waterproof surface."
+    },
+    {
+      "id": "building-construction-chapter-3-card-90",
+      "front": "Where do the stresses resulting from applied loads occur in surface systems?",
+      "back": "Within the bearing wall structures."
+    },
+    {
+      "id": "building-construction-chapter-3-card-91",
+      "front": "What are the two common types of surface systems?",
+      "back": "Membrane structures and shell structures."
+    },
+    {
+      "id": "building-construction-chapter-3-card-92",
+      "front": "How are membrane structures similar to fabric tents?",
+      "back": "They are similar in design but are intended to be permanent structures."
+    },
+    {
+      "id": "building-construction-chapter-3-card-93",
+      "front": "How long do building codes typically classify membrane structures for use?",
+      "back": "A life of 180 days or more."
+    },
+    {
+      "id": "building-construction-chapter-3-card-94",
+      "front": "What do fire codes address regarding membrane structures?",
+      "back": "Their use for less than 180 days (temporary)."
+    },
+    {
+      "id": "building-construction-chapter-3-card-95",
+      "front": "What is one design advantage of membrane structures over traditional construction?",
+      "back": "Fabrics weigh less than other roof systems, about 2 pounds per square foot (0.1 kPa)."
+    },
+    {
+      "id": "building-construction-chapter-3-card-96",
+      "front": "How quickly can membrane structures usually be erected?",
+      "back": "In less time than a rigid structural system."
+    },
+    {
+      "id": "building-construction-chapter-3-card-97",
+      "front": "How do fabrics in membrane structures help resist forces?",
+      "back": "They can flex and absorb some stresses caused by seismic and wind forces."
+    },
+    {
+      "id": "building-construction-chapter-3-card-98",
+      "front": "What does it mean when a structural support system is in equilibrium?",
+      "back": "The system can support a load equal to or greater than the applied loads."
+    },
+    {
+      "id": "building-construction-chapter-3-card-99",
+      "front": "What forces are imposed on structures?",
+      "back": "Forces such as gravity, vibration, temperature changes, shrinkage, wind, seismic activity, rain, snow, dead loads, and live loads."
+    },
+    {
+      "id": "building-construction-chapter-3-card-100",
+      "front": "What creates stresses on structural members?",
+      "back": "Loads applied to the exterior of structural members."
+    },
+    {
+      "id": "building-construction-chapter-3-card-101",
+      "front": "What are the classifications of stresses?",
+      "back": "Tensile, compressive, shear, flexure, and torsional stresses."
+    },
+    {
+      "id": "building-construction-chapter-3-card-102",
+      "front": "What is the difference between dead and live loads?",
+      "back": "Dead loads are fixed and permanent, while live loads are not fixed or permanent."
+    },
+    {
+      "id": "building-construction-chapter-3-card-103",
+      "front": "What is the difference between static loads and dynamic loads?",
+      "back": "Static loads remain relatively constant, while dynamic loads involve movement or changing forces."
+    },
+    {
+      "id": "building-construction-chapter-3-card-104",
+      "front": "What are some effects of wind on buildings?",
+      "back": "Direct pressure, drag, negative pressure, and clean-off."
+    },
+    {
+      "id": "building-construction-chapter-3-card-105",
+      "front": "How can buildings be designed to account for greater seismic loads?",
+      "back": "Through structural stiffening, shear walls, cross bracing, redundancy, damping mechanisms, and base isolation systems."
+    },
+    {
+      "id": "building-construction-chapter-3-card-106",
+      "front": "What are some common load bearing structural components?",
+      "back": "Beams, columns, arches, trusses, and bearing walls."
+    },
+    {
+      "id": "building-construction-chapter-3-card-107",
+      "front": "What are some common support systems for beams?",
+      "back": "Simply supported, restrained, cantilever, overhanging, and continuous beams."
+    },
+    {
+      "id": "building-construction-chapter-3-card-108",
+      "front": "What type of loads do bearing walls carry?",
+      "back": "Structural loads from floors, roofs, and other building components."
+    },
+    {
+      "id": "building-construction-chapter-3-card-109",
+      "front": "What are some types of structural frame construction?",
+      "back": "Steel stud walls, frame structural systems, membrane structures, and shell structures."
+    },
+    {
+      "id": "building-construction-chapter-3-card-110",
+      "front": "What are some design advantages of membrane structures?",
+      "back": "Lightweight materials, faster erection, and flexibility that absorbs seismic and wind stresses."
+    },
+    {
+      "id": "building-construction-chapter-3-card-111",
+      "front": "What are shell structures?",
+      "back": "Surface systems in which stresses from applied loads occur within the structure’s surface or shell."
+    },
+    {
+      "id": "building-construction-chapter-3-card-112",
+      "front": "What is bar joist construction?",
+      "back": "Open web truss construction made entirely of steel, with steel bars used as web members."
+    },
+    {
+      "id": "building-construction-chapter-3-card-113",
+      "front": "What is bending moment?",
+      "back": "A reaction within a structural component that opposes a vertical load."
+    },
+    {
+      "id": "building-construction-chapter-3-card-114",
+      "front": "What are bending stresses?",
+      "back": "Compressive and tensile stresses in a beam."
+    },
+    {
+      "id": "building-construction-chapter-3-card-115",
+      "front": "What is bowstring truss?",
+      "back": "A lightweight truss design noted by the bow shape or curve of the top chord."
+    },
+    {
+      "id": "building-construction-chapter-3-card-116",
+      "front": "What is a capital in structural design?",
+      "back": "The broad top surface of a column or pilaster designed to spread the load."
+    },
+    {
+      "id": "building-construction-chapter-3-card-117",
+      "front": "What is a chord in a truss?",
+      "back": "The top or bottom longitudinal member of a truss."
+    },
+    {
+      "id": "building-construction-chapter-3-card-118",
+      "front": "What is a concentrated load?",
+      "back": "A load applied at one point or over a small area."
+    },
+    {
+      "id": "building-construction-chapter-3-card-119",
+      "front": "What is a cross section?",
+      "back": "A theoretical slice of a three-dimensional structural component used to enable area and stress calculations."
+    },
+    {
+      "id": "building-construction-chapter-3-card-120",
+      "front": "What is dewatering?",
+      "back": "The process of removing water from a building."
+    },
+    {
+      "id": "building-construction-chapter-3-card-121",
+      "front": "What is a distributed load?",
+      "back": "A load applied evenly over a large area."
+    },
+    {
+      "id": "building-construction-chapter-3-card-122",
+      "front": "What is a drop panel?",
+      "back": "A type of concrete floor construction in which the portion of the floor above each column is dropped below the bottom level of the rest of the slab."
+    },
+    {
+      "id": "building-construction-chapter-3-card-123",
+      "front": "What is an elastomer?",
+      "back": "A generic term for rubber-like materials including natural rubber, butyl rubber, neoprene, and silicone rubber."
+    },
+    {
+      "id": "building-construction-chapter-3-card-124",
+      "front": "What are expansion joints?",
+      "back": "Structural accommodations that allow building sections to move independently of each other."
+    },
+    {
+      "id": "building-construction-chapter-3-card-125",
+      "front": "What is factor of safety?",
+      "back": "The ratio of the failure point of a material to the maximum design stress."
+    },
+    {
+      "id": "building-construction-chapter-3-card-126",
+      "front": "What is a failure point?",
+      "back": "The point at which material ceases to perform satisfactorily."
+    },
+    {
+      "id": "building-construction-chapter-3-card-127",
+      "front": "What is a fault?",
+      "back": "An area of discontinuity in the earth’s crust associated with movement by tectonic plates."
+    },
+    {
+      "id": "building-construction-chapter-3-card-128",
+      "front": "What is a flange?",
+      "back": "A single or paired external ridge or rim on a beam that supports a load."
+    },
+    {
+      "id": "building-construction-chapter-3-card-129",
+      "front": "What is force in structural physics?",
+      "back": "Any interaction that may change the motion of an object."
+    },
+    {
+      "id": "building-construction-chapter-3-card-130",
+      "front": "What is a frame in structural systems?",
+      "back": "The internal system of structural supports within a building."
+    },
+    {
+      "id": "building-construction-chapter-3-card-131",
+      "front": "What are joists?",
+      "back": "Horizontal structural members used to support a ceiling or floor."
+    },
+    {
+      "id": "building-construction-chapter-3-card-132",
+      "front": "What is kinetic energy?",
+      "back": "Energy possessed by a moving object because of its motion."
+    },
+    {
+      "id": "building-construction-chapter-3-card-133",
+      "front": "What is a load?",
+      "back": "Any effect a structure must be designed to resist."
+    },
+    {
+      "id": "building-construction-chapter-3-card-134",
+      "front": "What is negative pressure?",
+      "back": "Air pressure less than that of the surrounding atmosphere."
+    },
+    {
+      "id": "building-construction-chapter-3-card-135",
+      "front": "What is post and beam construction?",
+      "back": "Construction using vertical supports and horizontal members assembled with heavy beams and columns."
+    },
+    {
+      "id": "building-construction-chapter-3-card-136",
+      "front": "What is resonance?",
+      "back": "Relatively large amplitude movement resulting from a small force applied at the natural frequency of a structure."
+    },
+    {
+      "id": "building-construction-chapter-3-card-137",
+      "front": "What is a rigid frame?",
+      "back": "A load-bearing system constructed with a skeletal frame and reinforcement between beam and column."
+    },
+    {
+      "id": "building-construction-chapter-3-card-138",
+      "front": "What is seismic effect?",
+      "back": "Movement of a shock wave through the ground or structure after a large detonation."
+    },
+    {
+      "id": "building-construction-chapter-3-card-139",
+      "front": "What is seismic load?",
+      "back": "Application of forces caused by earthquakes."
+    },
+    {
+      "id": "building-construction-chapter-3-card-140",
+      "front": "What is a shell structure?",
+      "back": "A rigid, three-dimensional structure with an outer “skin” thickness small compared to other dimensions."
+    },
+    {
+      "id": "building-construction-chapter-3-card-141",
+      "front": "What is slab and beam frame construction?",
+      "back": "A construction technique using concrete slabs supported by concrete beams."
+    },
+    {
+      "id": "building-construction-chapter-3-card-142",
+      "front": "What are space frames?",
+      "back": "Three-dimensional truss structures made of various materials."
+    },
+    {
+      "id": "building-construction-chapter-3-card-143",
+      "front": "What is a static load?",
+      "back": "A steady, motionless, constant, or applied load."
+    },
+    {
+      "id": "building-construction-chapter-3-card-144",
+      "front": "What is stress?",
+      "back": "Factors that work against the strength of a piece of apparatus, equipment, or structural support."
+    },
+    {
+      "id": "building-construction-chapter-3-card-145",
+      "front": "What is a stud?",
+      "back": "A vertical structural member within a wall in frame buildings."
+    },
+    {
+      "id": "building-construction-chapter-3-card-146",
+      "front": "What is torsional load?",
+      "back": "A load applied off-center from the cross-section of a structural component creating a twisting effect."
+    },
+    {
+      "id": "building-construction-chapter-3-card-147",
+      "front": "What is a transient load?",
+      "back": "A structural load that exerts force temporarily, such as rain or snow accumulation."
+    },
+    {
+      "id": "building-construction-chapter-3-card-148",
+      "front": "What is a transverse load?",
+      "back": "A structural load exerting force perpendicular to structural members."
+    }
+  ]
+}

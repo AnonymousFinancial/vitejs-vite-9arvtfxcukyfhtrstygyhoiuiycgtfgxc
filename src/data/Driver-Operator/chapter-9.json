@@ -1,0 +1,543 @@
+{
+  "id": "chapter-9",
+  "title": "Chapter 9 - Pump Operations from Pressurized Sources",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 9 - Pump Operations from Pressurized Sources",
+  "cards": [
+    {
+      "id": "c9-001",
+      "front": "According to NFPA 1900, what safety feature is required when operating a fire pump?",
+      "back": "The pump must have a feature that prevents it from throttling up unless the parking brake is set."
+    },
+    {
+      "id": "c9-002",
+      "front": "How should a D/O verify that the pump is in gear, and which types will not show this indication?",
+      "back": "By checking the vehicle’s indicator lights and observing speedometer movement on midship transfer case pumps; however, four-wheel-drive, transmission, and rear engine-driven PTO pumps will not show speedometer movement."
+    },
+    {
+      "id": "c9-003",
+      "front": "According to NFPA 1900, what must be included on fire apparatus for pump operations?",
+      "back": "Wheel chocks must be included in the onboard equipment."
+    },
+    {
+      "id": "c9-004",
+      "front": "According to NFPA 1900, what must a water tank be capable of supplying?",
+      "back": "The tank must be able to supply the rated capacity of the pump for at least 80% of its volume."
+    },
+    {
+      "id": "c9-005",
+      "front": "What is overpumping (or suction cavitation)?",
+      "back": "A condition where more water is discharged than enters the pump, creating a low-pressure condition on the intake side."
+    },
+    {
+      "id": "c9-006",
+      "front": "What happens to water inside the pump during cavitation?",
+      "back": "Some of the water turns into vapor at the impeller eye, then the vapor bubbles implode, creating shock waves."
+    },
+    {
+      "id": "c9-007",
+      "front": "What damage can cavitation cause to a fire pump?",
+      "back": "It can cause pitting, impeller erosion, vibration, and premature weakening of pump components."
+    },
+    {
+      "id": "c9-008",
+      "front": "What are common signs of cavitation in a fire pump?",
+      "back": "Below zero intake pressure readings, rocking discharge pressure readings, a gravel-like sound in the pump, hot discharge and intake valves, and collapsing intake lines."
+    },
+    {
+      "id": "c9-009",
+      "front": "When checking pump operation, what should the D/O initially look for on the master discharge gauge at idle?",
+      "back": "The D/O should verify that the master discharge gauge reads approximately 50 psi (350 kPa) at idle."
+    },
+    {
+      "id": "c9-010",
+      "front": "What should a D/O do if the engaged pump fails to develop pressure?",
+      "back": "Check for issues such as a closed tank-to-pump valve, pump not fully engaged, lack of water, air lock, empty water tank, or a failed electronic pressure governor."
+    },
+    {
+      "id": "c9-011",
+      "front": "What is the purpose of using a primer when operating a fire pump?",
+      "back": "To clear air lock and remove air from the pump so it can develop pressure."
+    },
+    {
+      "id": "c9-012",
+      "front": "At approximately what speed should the engine be run when using a primer?",
+      "back": "About 1,000 rpm."
+    },
+    {
+      "id": "c9-013",
+      "front": "Why do some apparatus have automatic primers?",
+      "back": "To automatically remove air and correct air lock conditions when necessary."
+    },
+    {
+      "id": "c9-014",
+      "front": "Why should pump discharge pressure (PDP) be kept only at the level needed by the highest individual discharge?",
+      "back": "To avoid supplying excess pressure to other lines and ensure safe, efficient operation."
+    },
+    {
+      "id": "c9-015",
+      "front": "What type of lines do preset pressure buttons commonly work for?",
+      "back": "Preconnected lines with known hose diameter, length, nozzle pressure, and flow."
+    },
+    {
+      "id": "c9-016",
+      "front": "What should a D/O do if hose couplings are loose?",
+      "back": "Shut down the line and bleed off pressure before tightening them."
+    },
+    {
+      "id": "c9-017",
+      "front": "How does a pump cooling system work?",
+      "back": "It circulates water through the pump and back to the tank using a bypass or circulator valve."
+    },
+    {
+      "id": "c9-018",
+      "front": "What minimum residual pressure should be maintained on the master intake gauge during pumping operations?",
+      "back": "At least 20 psi (140 kPa)."
+    },
+    {
+      "id": "c9-019",
+      "front": "Why must a water supply system maintain a residual pressure of at least 20 psi?",
+      "back": "To maintain buffer zone pressure, supply additional pumpers, avoid water main collapse, and prevent damage from contamination or encrustation."
+    },
+    {
+      "id": "c9-020",
+      "front": "What can happen if intake pressure drops too low during drafting or hydrant operations?",
+      "back": "Cavitation, vibration, debris entering the pump, and possible vacuum conditions."
+    },
+    {
+      "id": "c9-021",
+      "front": "What can happen when the tank fill valve is opened during pump operations?",
+      "back": "It may close the discharge relief valve, requiring the throttle to be reduced to reset the system."
+    },
+    {
+      "id": "c9-022",
+      "front": "According to NFPA 1900, what is the most common way to prevent water from backflowing into the tank too quickly?",
+      "back": "Using a check valve in the tank-to-pump line."
+    },
+    {
+      "id": "c9-023",
+      "front": "Why might older pumpers be at risk when water enters the tank under pressure?",
+      "back": "Because their venting may be inadequate to handle the pressure."
+    },
+    {
+      "id": "c9-024",
+      "front": "According to NFPA 291, what hydrant classification provides 1,500 gpm or greater?",
+      "back": "Class AA."
+    },
+    {
+      "id": "c9-025",
+      "front": "What color indicates a Class AA hydrant?",
+      "back": "Light blue."
+    },
+    {
+      "id": "c9-026",
+      "front": "What flow range defines a Class A hydrant?",
+      "back": "1,000–1,499 gpm."
+    },
+    {
+      "id": "c9-027",
+      "front": "What color indicates a Class A hydrant?",
+      "back": "Green."
+    },
+    {
+      "id": "c9-028",
+      "front": "What flow range defines a Class B hydrant?",
+      "back": "500–999 gpm."
+    },
+    {
+      "id": "c9-029",
+      "front": "What color indicates a Class B hydrant?",
+      "back": "Orange."
+    },
+    {
+      "id": "c9-030",
+      "front": "What flow defines a Class C hydrant?",
+      "back": "500 gpm or less."
+    },
+    {
+      "id": "c9-031",
+      "front": "What color indicates a Class C hydrant?",
+      "back": "Red."
+    },
+    {
+      "id": "c9-032",
+      "front": "What color is typically used for the barrel of municipal fire hydrants regardless of classification?",
+      "back": "Chrome yellow."
+    },
+    {
+      "id": "c9-033",
+      "front": "What do hydrant top and nozzle cap colors indicate?",
+      "back": "The available fire flow classification of the hydrant."
+    },
+    {
+      "id": "c9-034",
+      "front": "What is the standard rated pressure for hydrant classifications shown in NFPA 291?",
+      "back": "20 psi (140 kPa)."
+    },
+    {
+      "id": "c9-035",
+      "front": "What is the common spacing for hydrants in residential areas?",
+      "back": "About every 500 feet (150 m)."
+    },
+    {
+      "id": "c9-036",
+      "front": "What is the common spacing for hydrants in high-value commercial and industrial areas?",
+      "back": "About every 300 feet (90 m)."
+    },
+    {
+      "id": "c9-037",
+      "front": "What materials are fire hydrant bonnets, barrels, and foot pieces typically made of?",
+      "back": "Cast iron."
+    },
+    {
+      "id": "c9-038",
+      "front": "What materials are commonly used for internal hydrant valve facings?",
+      "back": "Rubber, leather, or composite materials."
+    },
+    {
+      "id": "c9-039",
+      "front": "What are the two common hydrant barrel designs in North America?",
+      "back": "Dry-barrel and wet-barrel."
+    },
+    {
+      "id": "c9-040",
+      "front": "What determines whether a hydrant discharge outlet is classified as standard?",
+      "back": "It must have the required outlet components."
+    },
+    {
+      "id": "c9-041",
+      "front": "What are the required outlet components for a standard hydrant?",
+      "back": "One large pumper outlet (4–4½ inches) and two 2½ inch hose outlets."
+    },
+    {
+      "id": "c9-042",
+      "front": "What valve opening size is required for standard three-way hydrants?",
+      "back": "5 inches (125 mm)."
+    },
+    {
+      "id": "c9-043",
+      "front": "What size connection is required for the water main on standard hydrants?",
+      "back": "6 inches (150 mm)."
+    },
+    {
+      "id": "c9-044",
+      "front": "What must hydrant discharge outlet threads match?",
+      "back": "The female hose couplings used by the local fire department."
+    },
+    {
+      "id": "c9-045",
+      "front": "According to NFPA 1960, what does the standard regulate for fire hose connections?",
+      "back": "The number of threads per inch and the outside diameter of the male thread."
+    },
+    {
+      "id": "c9-046",
+      "front": "In what type of climate are dry-barrel hydrants designed to operate?",
+      "back": "Climates with freezing temperatures."
+    },
+    {
+      "id": "c9-047",
+      "front": "How do dry-barrel hydrants prevent freezing?",
+      "back": "The main valve is located below the frost line, keeping water out of the barrel until needed."
+    },
+    {
+      "id": "c9-048",
+      "front": "What happens when a dry-barrel hydrant is shut down?",
+      "back": "A drain valve opens and allows water in the barrel to drain out."
+    },
+    {
+      "id": "c9-049",
+      "front": "How do wet-barrel hydrants differ from dry-barrel hydrants?",
+      "back": "Wet-barrel hydrants always contain water in the barrel and are used in areas without freezing temperatures."
+    },
+    {
+      "id": "c9-050",
+      "front": "What are common uses of hose clamps?",
+      "back": "Prevent charging during a forward lay, replace burst sections, and extend charged hoselines without shutting down water."
+    },
+    {
+      "id": "c9-051",
+      "front": "What are the main types of hose clamps?",
+      "back": "Screw-down, press-down, hydraulic press, and wildland."
+    },
+    {
+      "id": "c9-052",
+      "front": "Where should a hose clamp be applied on a hoseline?",
+      "back": "At least 20 feet (6 m) behind the apparatus and about 5 feet (1.5 m) from the coupling on the supply side."
+    },
+    {
+      "id": "c9-053",
+      "front": "Why should hose clamps be opened and closed slowly?",
+      "back": "To avoid water hammer."
+    },
+    {
+      "id": "c9-054",
+      "front": "How are gate valves used during forward lay operations?",
+      "back": "They are attached to the hydrant outlet to control water flow, allowing lines to be added or adjusted without shutting down the hydrant."
+    },
+    {
+      "id": "c9-055",
+      "front": "Why should dry-barrel hydrants be opened fully during operation?",
+      "back": "To prevent water from flowing around the hydrant base, which can cause erosion, leaks, and potential failure of the hydrant."
+    },
+    {
+      "id": "c9-056",
+      "front": "What size hoselines are typically used for soft intake connections from hydrants?",
+      "back": "Two 2½ inch (65 mm) hoselines or one 3 inch (77 mm) hoseline."
+    },
+    {
+      "id": "c9-057",
+      "front": "What is the minimum intake hose size that can connect directly to a pump?",
+      "back": "2½ inches (65 mm)."
+    },
+    {
+      "id": "c9-058",
+      "front": "How can a D/O increase efficiency when a hydrant only has 2½ inch outlets?",
+      "back": "By connecting a 4 inch (102 mm) or larger intake hose using an appropriate reducer coupling."
+    },
+    {
+      "id": "c9-059",
+      "front": "How should hose be loaded for a reverse lay using threaded couplings?",
+      "back": "With a male coupling coming out of the bed first."
+    },
+    {
+      "id": "c9-060",
+      "front": "When might a reverse lay be used during pump operations?",
+      "back": "When drafting or when an increase in hydrant pressure is needed."
+    },
+    {
+      "id": "c9-061",
+      "front": "Where are hose adapters typically stored for reverse lay operations?",
+      "back": "In the hose bed when using hose with threaded couplings."
+    },
+    {
+      "id": "c9-062",
+      "front": "What adapters are used at the hydrant during a reverse lay with threaded hose?",
+      "back": "Double female adapters."
+    },
+    {
+      "id": "c9-063",
+      "front": "What adapters are used at the pump panel during a reverse lay with threaded hose?",
+      "back": "Double male adapters."
+    },
+    {
+      "id": "c9-064",
+      "front": "What does the percentage method calculate when evaluating hydrant performance?",
+      "back": "The drop in pressure as a percentage."
+    },
+    {
+      "id": "c9-065",
+      "front": "What formula is used to calculate percent drop in the percentage method?",
+      "back": "Percent Drop = ((Static − Residual) × 100) / Static"
+    },
+    {
+      "id": "c9-066",
+      "front": "What does the intake gauge display when a pumper is discharging water?",
+      "back": "Residual pressure."
+    },
+    {
+      "id": "c9-067",
+      "front": "What does the difference between static and residual pressure indicate?",
+      "back": "How much more water the hydrant can supply."
+    },
+    {
+      "id": "c9-068",
+      "front": "What are the three common methods used to determine hydrant capability?",
+      "back": "The percentage method, the first-digit method, and the squaring-the-lines method."
+    },
+    {
+      "id": "c9-069",
+      "front": "According to the percentage method, how much additional water is available with a 0–10% pressure drop?",
+      "back": "Three times the amount being delivered."
+    },
+    {
+      "id": "c9-070",
+      "front": "How many additional lines can be added if the percentage drop is 10% or less?",
+      "back": "Three additional lines of the same flow."
+    },
+    {
+      "id": "c9-071",
+      "front": "How many additional lines can be added if the percentage drop is 11–15%?",
+      "back": "Two additional lines."
+    },
+    {
+      "id": "c9-072",
+      "front": "What does a 16–25% pressure drop indicate about additional water availability?",
+      "back": "The same amount as currently being delivered may be available."
+    },
+    {
+      "id": "c9-073",
+      "front": "What does a pressure drop greater than 25% indicate?",
+      "back": "More water may be available, but less than the amount currently flowing."
+    },
+    {
+      "id": "c9-074",
+      "front": "In Example 9.1, what is the percent drop when static pressure is 70 psi and residual pressure is 63 psi?",
+      "back": "Percent Drop = ((70 − 63) × 100) / 70 = 10%"
+    },
+    {
+      "id": "c9-075",
+      "front": "Based on a 10% pressure drop, how many additional lines can be added?",
+      "back": "Three additional lines of the same flow rate (250 gpm each)."
+    },
+    {
+      "id": "c9-076",
+      "front": "What does the first-digit method use to estimate available water?",
+      "back": "The difference between static and residual pressure in psi."
+    },
+    {
+      "id": "c9-077",
+      "front": "What is the first step in the first-digit method?",
+      "back": "Find the difference between static and residual pressures."
+    },
+    {
+      "id": "c9-078",
+      "front": "What is the second step in the first-digit method?",
+      "back": "Multiply the first digit of the static pressure by 1, 2, or 3."
+    },
+    {
+      "id": "c9-079",
+      "front": "How many additional lines can be added if the psi drop matches the first digit of the static pressure?",
+      "back": "Three lines of equal flow."
+    },
+    {
+      "id": "c9-080",
+      "front": "How many additional lines can be added if the psi drop matches the first digit of the static pressure multiplied by two?",
+      "back": "Two lines of equal flow."
+    },
+    {
+      "id": "c9-081",
+      "front": "How many additional lines can be added if the psi drop matches the first digit of the static pressure multiplied by three?",
+      "back": "One line of equal flow."
+    },
+    {
+      "id": "c9-082",
+      "front": "In Example 9.2, what is the psi drop when static pressure is 65 psi and residual pressure is 58 psi?",
+      "back": "65 − 58 = 7 psi."
+    },
+    {
+      "id": "c9-083",
+      "front": "Based on the first-digit method in Example 9.2, how many additional lines can be added?",
+      "back": "Two additional lines may be added."
+    },
+    {
+      "id": "c9-084",
+      "front": "What is the first step in the squaring-the-lines method?",
+      "back": "Determine the static pressure of the water system before opening discharges."
+    },
+    {
+      "id": "c9-085",
+      "front": "In the squaring-the-lines method, what should the D/O determine after establishing figures?",
+      "back": "The number of lines initially flowed by the pumper."
+    },
+    {
+      "id": "c9-086",
+      "front": "How is additional water availability calculated in the squaring-the-lines method?",
+      "back": "Square the number of lines flowing and multiply by the original pressure drop."
+    },
+    {
+      "id": "c9-087",
+      "front": "According to Table 9.3, what is the typical flow rate for a 1¾ inch hose line?",
+      "back": "175 gpm (700 L/min)."
+    },
+    {
+      "id": "c9-088",
+      "front": "According to Table 9.3, what is the typical flow rate for a 2½ inch hose line?",
+      "back": "250 gpm (1,000 L/min)."
+    },
+    {
+      "id": "c9-089",
+      "front": "In Example 9.3, how many 250 gpm handlines can operate without dropping residual pressure below 20 psi?",
+      "back": "Four handlines."
+    },
+    {
+      "id": "c9-090",
+      "front": "In Example 9.3, what is the initial pressure drop when static pressure is 60 psi and residual pressure is 52 psi?",
+      "back": "60 − 52 = 8 psi."
+    },
+    {
+      "id": "c9-091",
+      "front": "What is the multiplication factor when doubling the number of lines in the squaring-the-lines method?",
+      "back": "2² = 4."
+    },
+    {
+      "id": "c9-092",
+      "front": "What is the new pressure drop when the multiplication factor is applied in Example 9.3?",
+      "back": "4 × 8 = 32 psi."
+    },
+    {
+      "id": "c9-093",
+      "front": "Why would adding another hoseline not be advisable in Example 9.3?",
+      "back": "Because the residual pressure would drop too low (to 28 psi), approaching unsafe levels."
+    },
+    {
+      "id": "c9-094",
+      "front": "How does pressure drop change as flow increases in the squaring-the-lines method?",
+      "back": "Each time flow rate doubles, the pressure drop quadruples."
+    },
+    {
+      "id": "c9-095",
+      "front": "What types of actuators are used to engage a fire pump?",
+      "back": "Electric, air, or hydraulic actuators."
+    },
+    {
+      "id": "c9-096",
+      "front": "How should a D/O chock apparatus wheels?",
+      "back": "By placing wheel chocks securely against the tires to prevent movement."
+    },
+    {
+      "id": "c9-097",
+      "front": "In all cases, what should the master discharge gauge read before flowing water?",
+      "back": "Approximately 50 psi (350 kPa) at idle."
+    },
+    {
+      "id": "c9-098",
+      "front": "What should a D/O do to prevent pump overheating?",
+      "back": "Ensure water is circulating through the pump (use a pump cooling or bypass valve)."
+    },
+    {
+      "id": "c9-099",
+      "front": "What are the two basic pressurized water supply sources a D/O will encounter?",
+      "back": "Municipal water systems and static water sources with pressurized supply (e.g., hydrants)."
+    },
+    {
+      "id": "c9-100",
+      "front": "What can cause pressure fluctuations in a water system?",
+      "back": "Industrial processes or other system demands."
+    },
+    {
+      "id": "c9-101",
+      "front": "What tools are commonly used when making fire hydrant connections?",
+      "back": "Hydrant wrench, spanner wrenches, hose, adapters, and gate valves."
+    },
+    {
+      "id": "c9-102",
+      "front": "What is a blitz attack?",
+      "back": "An aggressive fire attack using a large-diameter hose (2½ inch or larger) to deliver high water flow."
+    },
+    {
+      "id": "c9-103",
+      "front": "What is a dead-end main?",
+      "back": "A water main that is not looped and in which water can flow in only one direction."
+    },
+    {
+      "id": "c9-104",
+      "front": "What is a nonthreaded (storz) coupling?",
+      "back": "A coupling with no distinct male or female ends, also known as a sexless coupling."
+    },
+    {
+      "id": "c9-105",
+      "front": "What is a pumper outlet nozzle?",
+      "back": "A large hydrant outlet, typically 4 inches (100 mm) or larger."
+    },
+    {
+      "id": "c9-106",
+      "front": "What is a steamer connection?",
+      "back": "A large-diameter hydrant outlet, usually 4½ inches (115 mm) or larger."
+    },
+    {
+      "id": "c9-107",
+      "front": "What is a water supply pumper?",
+      "back": "A pumper that takes water from a source and supplies it to attack pumpers."
+    }
+  ]
+}

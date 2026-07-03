@@ -1,0 +1,813 @@
+{
+  "id": "building-construction-chapter-7",
+  "title": "Chapter 7",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 7 – Wood Construction",
+  "cards": [
+    {
+      "id": "building-construction-chapter-7-card-1",
+      "front": "What types of wood are typically used in construction?",
+      "back": "Softwoods including pine, fir, and spruce."
+    },
+    {
+      "id": "building-construction-chapter-7-card-2",
+      "front": "What does solid lumber include?",
+      "back": "Dimensional lumber, boards, and timbers."
+    },
+    {
+      "id": "building-construction-chapter-7-card-3",
+      "front": "In wood construction, how is member size typically given?",
+      "back": "In nominal dimensions."
+    },
+    {
+      "id": "building-construction-chapter-7-card-4",
+      "front": "How does the actual or dressed size of lumber compare to its nominal size?",
+      "back": "The actual or dressed size is smaller than the nominal size."
+    },
+    {
+      "id": "building-construction-chapter-7-card-5",
+      "front": "Why is the actual size of lumber smaller than the nominal size?",
+      "back": "Because of shrinkage and planing during manufacturing."
+    },
+    {
+      "id": "building-construction-chapter-7-card-6",
+      "front": "What lengths is dimensional lumber typically available in?",
+      "back": "Lengths from 8 to 24 feet (2.5 to 7 m) in 2-foot (600 mm) increments."
+    },
+    {
+      "id": "building-construction-chapter-7-card-7",
+      "front": "What moisture content does most structural lumber have?",
+      "back": "A moisture content of 19 percent or less."
+    },
+    {
+      "id": "building-construction-chapter-7-card-8",
+      "front": "How does wood grain direction affect wood strength?",
+      "back": "Wood is stronger parallel to the grain than perpendicular or against the grain."
+    },
+    {
+      "id": "building-construction-chapter-7-card-9",
+      "front": "What are two disadvantages of engineered wood products?",
+      "back": "They are subject to accelerated and unpredictable failure in fire conditions when exposed to heat and/or flame."
+    },
+    {
+      "id": "building-construction-chapter-7-card-10",
+      "front": "Where are engineered wood members typically created and where are they shipped?",
+      "back": "They are typically created in a factory and shipped to the construction site."
+    },
+    {
+      "id": "building-construction-chapter-7-card-11",
+      "front": "What are examples of engineered wood members?",
+      "back": "Laminated members, cross laminated timber, and panel products."
+    },
+    {
+      "id": "building-construction-chapter-7-card-12",
+      "front": "What are disadvantages of engineered wood products in fire conditions?",
+      "back": "They are subject to accelerated and unpredictable failure when exposed to heat and/or flame."
+    },
+    {
+      "id": "building-construction-chapter-7-card-13",
+      "front": "What types of joints are used to secure standard lumber or laminated members end to end?",
+      "back": "Butt joints, scarf joints, and finger joints."
+    },
+    {
+      "id": "building-construction-chapter-7-card-14",
+      "front": "Why are butt joints not commonly used where tensile stresses will be transmitted?",
+      "back": "Because they cannot resist tension along the length of the beam."
+    },
+    {
+      "id": "building-construction-chapter-7-card-15",
+      "front": "What types of joints can be used to transmit tensile stresses?",
+      "back": "Scarf joints and finger joints."
+    },
+    {
+      "id": "building-construction-chapter-7-card-16",
+      "front": "What is the most common type of joint used to transmit tensile stresses?",
+      "back": "Finger joints."
+    },
+    {
+      "id": "building-construction-chapter-7-card-17",
+      "front": "What effect does the heat of fire have on the adhesives used in contemporary glulam beams?",
+      "back": "Essentially no effect."
+    },
+    {
+      "id": "building-construction-chapter-7-card-18",
+      "front": "How do I-joists compare to solid-sawn members in strength and weight?",
+      "back": "They provide increased strength and stiffness with significantly reduced weight."
+    },
+    {
+      "id": "building-construction-chapter-7-card-19",
+      "front": "What products are used to create the flanges and web of I-joists?",
+      "back": "Uniform and straight products from engineered wood framing systems."
+    },
+    {
+      "id": "building-construction-chapter-7-card-20",
+      "front": "What hazard do I-joists present under fire conditions?",
+      "back": "They are susceptible to being quickly consumed during fire conditions."
+    },
+    {
+      "id": "building-construction-chapter-7-card-21",
+      "front": "How can fire protection be provided to I-joists?",
+      "back": "By applying gypsum board or another fire-resistant coating."
+    },
+    {
+      "id": "building-construction-chapter-7-card-22",
+      "front": "What happens to unprotected I-joists under fire conditions?",
+      "back": "They fail very quickly."
+    },
+    {
+      "id": "building-construction-chapter-7-card-23",
+      "front": "What is I-joist failure directly linked to?",
+      "back": "Failure of the web or some fire-resistant coating system."
+    },
+    {
+      "id": "building-construction-chapter-7-card-24",
+      "front": "What are structural composite lumber (SCL) products made from?",
+      "back": "Previously wasted wood fibers and traditionally unused inner portions of logs."
+    },
+    {
+      "id": "building-construction-chapter-7-card-25",
+      "front": "What does laminated veneer lumber (LVL) use to create slabs?",
+      "back": "Veneer sheets laminated in parallel grain alignment with staggered joints."
+    },
+    {
+      "id": "building-construction-chapter-7-card-26",
+      "front": "What are LVL sections typically used for?",
+      "back": "Beams and headers."
+    },
+    {
+      "id": "building-construction-chapter-7-card-27",
+      "front": "How is parallel strand lumber (PSL) fabricated?",
+      "back": "From 1-inch (25-mm) wide veneers coated with adhesive, placed to minimize joint locations, and cured under pressure."
+    },
+    {
+      "id": "building-construction-chapter-7-card-28",
+      "front": "What are some characteristics of PSL products?",
+      "back": "They can be produced in standard lengths, are among the strongest SCL products, and are used for heavily loaded columns and long spans."
+    },
+    {
+      "id": "building-construction-chapter-7-card-29",
+      "front": "What is laminated strand lumber (LSL) made from?",
+      "back": "Long narrow strands of wood with a length-to-width ratio of approximately 150:1."
+    },
+    {
+      "id": "building-construction-chapter-7-card-30",
+      "front": "What are common uses for LSL?",
+      "back": "Short-span beams/headers, rim boards, wall studs, and columns."
+    },
+    {
+      "id": "building-construction-chapter-7-card-31",
+      "front": "What is oriented strand lumber (OSL)?",
+      "back": "An engineered wood product made from wood strands with a length-to-width ratio of 75:1."
+    },
+    {
+      "id": "building-construction-chapter-7-card-32",
+      "front": "What is OSL typically used for?",
+      "back": "Building studs."
+    },
+    {
+      "id": "building-construction-chapter-7-card-33",
+      "front": "What is thermoplastic composite lumber made from?",
+      "back": "Wood fiber and polyethylene or polyvinyl chloride (PVC)."
+    },
+    {
+      "id": "building-construction-chapter-7-card-34",
+      "front": "Why was thermoplastic composite lumber developed?",
+      "back": "As an alternative to preservative-treated lumber."
+    },
+    {
+      "id": "building-construction-chapter-7-card-35",
+      "front": "What are common uses for thermoplastic composite lumber?",
+      "back": "Construction of decks and railings."
+    },
+    {
+      "id": "building-construction-chapter-7-card-36",
+      "front": "What are characteristics of thermoplastic composite lumber?",
+      "back": "It is resistant to weathering, melts like plastic, looks like wood under nonfire conditions, and burns black and sooty."
+    },
+    {
+      "id": "building-construction-chapter-7-card-37",
+      "front": "What are common examples of wood panel products?",
+      "back": "Plywood and non-veneered panels such as OSB."
+    },
+    {
+      "id": "building-construction-chapter-7-card-38",
+      "front": "What are common uses for wood panel products?",
+      "back": "Roofs, subflooring, and siding."
+    },
+    {
+      "id": "building-construction-chapter-7-card-39",
+      "front": "Why are wood panel products widely used from a construction standpoint?",
+      "back": "Because they provide several advantages."
+    },
+    {
+      "id": "building-construction-chapter-7-card-40",
+      "front": "Why are panel products stronger than solid wood in two major axes?",
+      "back": "Because panel products are made of layers with varying grain directions."
+    },
+    {
+      "id": "building-construction-chapter-7-card-41",
+      "front": "What does a grade stamp on the back of a structural panel indicate?",
+      "back": "Its intended structural application and suitability for water exposure."
+    },
+    {
+      "id": "building-construction-chapter-7-card-42",
+      "front": "What is a structural insulated panel (SIP)?",
+      "back": "A composite panel consisting of outer wood panels with a plastic foam core between them."
+    },
+    {
+      "id": "building-construction-chapter-7-card-43",
+      "front": "What material is commonly used as the foam core in SIPs?",
+      "back": "Expanded polystyrene."
+    },
+    {
+      "id": "building-construction-chapter-7-card-44",
+      "front": "What foam material may be used in SIPs to increase fire resistance?",
+      "back": "Expanded polyurethane."
+    },
+    {
+      "id": "building-construction-chapter-7-card-45",
+      "front": "Under what conditions are SIPs manufactured?",
+      "back": "Factory-controlled conditions."
+    },
+    {
+      "id": "building-construction-chapter-7-card-46",
+      "front": "What design advantage do SIPs provide?",
+      "back": "They can be fabricated to fit nearly any building design."
+    },
+    {
+      "id": "building-construction-chapter-7-card-47",
+      "front": "How can SIPs increase energy efficiency?",
+      "back": "The inner core can provide up to 1 foot (300 mm) thick insulation capability, or R-values."
+    },
+    {
+      "id": "building-construction-chapter-7-card-48",
+      "front": "What special construction features can SIPs include?",
+      "back": "Precut holes for electrical and plumbing risers and preinstalled electrical outlets and conduits."
+    },
+    {
+      "id": "building-construction-chapter-7-card-49",
+      "front": "Why is fire spread within SIPs difficult to identify?",
+      "back": "Because the outer surface of the wall or roof hides covered void spaces."
+    },
+    {
+      "id": "building-construction-chapter-7-card-50",
+      "front": "Why can SIP structures remain stable during fires?",
+      "back": "Because the SIPs are bonded directly together and the glue holds the assemblies together."
+    },
+    {
+      "id": "building-construction-chapter-7-card-51",
+      "front": "How do SIP systems resist fire spread more effectively?",
+      "back": "By using fire-resistive sheeting and/or foam cores."
+    },
+    {
+      "id": "building-construction-chapter-7-card-52",
+      "front": "Why do buildings require fire stops?",
+      "back": "Because they prevent rapid fire spread through concealed spaces within combustible construction."
+    },
+    {
+      "id": "building-construction-chapter-7-card-53",
+      "front": "In platform-frame construction, what provides a fire stop that blocks fire spread within walls or floors?",
+      "back": "The plate installed on top of studs."
+    },
+    {
+      "id": "building-construction-chapter-7-card-54",
+      "front": "In balloon-frame construction, where must firestopping be provided?",
+      "back": "In addition to structural members."
+    },
+    {
+      "id": "building-construction-chapter-7-card-55",
+      "front": "Why do buildings require draftstopping in attic spaces with combustible construction?",
+      "back": "To construct attic material boundaries."
+    },
+    {
+      "id": "building-construction-chapter-7-card-56",
+      "front": "What materials are commonly used for draftstopping?",
+      "back": "Gypsum board, wood structural panels, 1-inch (25 mm) nominal lumber, or cement fiberboard."
+    },
+    {
+      "id": "building-construction-chapter-7-card-57",
+      "front": "What is the usual maximum attic area permitted before draftstopping is required?",
+      "back": "3,000 square feet (280 m²)."
+    },
+    {
+      "id": "building-construction-chapter-7-card-58",
+      "front": "What does exterior insulation and finish systems (EIFS) provide?",
+      "back": "A flexible, pleasing architectural appearance while increasing a building’s insulation properties."
+    },
+    {
+      "id": "building-construction-chapter-7-card-59",
+      "front": "Why is foam insulation in EIFS difficult to use in combustible construction?",
+      "back": "Because flames spread rapidly over its surface."
+    },
+    {
+      "id": "building-construction-chapter-7-card-60",
+      "front": "What do building codes usually require to protect foam insulation in EIFS?",
+      "back": "A thermal barrier, such as gypsum wallboard."
+    },
+    {
+      "id": "building-construction-chapter-7-card-61",
+      "front": "What does the extent of fire spread within a wood-framed wall containing foam insulation depend on?",
+      "back": "The existence of air space between the foam and the wall surface."
+    },
+    {
+      "id": "building-construction-chapter-7-card-62",
+      "front": "What is solid-fill foam insulation commonly referred to as because of its appearance?",
+      "back": "“Building icing.”"
+    },
+    {
+      "id": "building-construction-chapter-7-card-63",
+      "front": "Why is solid-fill foam insulation gaining popularity?",
+      "back": "Because of its appearance."
+    },
+    {
+      "id": "building-construction-chapter-7-card-64",
+      "front": "What are two types of solid-fill foam insulations?",
+      "back": "Urea formaldehyde foam and polyurethane foam."
+    },
+    {
+      "id": "building-construction-chapter-7-card-65",
+      "front": "What NFPA standard covers the selection, care, and maintenance of protective ensembles that may be contaminated after firefighting near asbestos-containing materials?",
+      "back": "NFPA 1851."
+    },
+    {
+      "id": "building-construction-chapter-7-card-66",
+      "front": "Why might a wood-frame building use brick or stone veneer?",
+      "back": "To provide the architectural appearance of brick or stone at a lower cost."
+    },
+    {
+      "id": "building-construction-chapter-7-card-67",
+      "front": "Why can brick or stone veneer make structural assessment difficult for firefighters?",
+      "back": "Because it can be difficult to visually determine whether the brickwork is structural or decorative."
+    },
+    {
+      "id": "building-construction-chapter-7-card-68",
+      "front": "What can happen to the wood frame wall behind brick or stone veneer over time?",
+      "back": "The metal ties may corrode."
+    },
+    {
+      "id": "building-construction-chapter-7-card-69",
+      "front": "Does brick or stone veneer significantly affect fire behavior in a wood-frame building?",
+      "back": "No, but it does add to the wall’s thermal insulating value."
+    },
+    {
+      "id": "building-construction-chapter-7-card-70",
+      "front": "What type of construction are small wood frame buildings without interior finishes typically classified as?",
+      "back": "Type V-B construction."
+    },
+    {
+      "id": "building-construction-chapter-7-card-71",
+      "front": "What may a wood frame building with interior finish and ceilings be classified as?",
+      "back": "Type V-A construction."
+    },
+    {
+      "id": "building-construction-chapter-7-card-72",
+      "front": "What can automatic sprinkler systems permit in wood frame buildings?",
+      "back": "Elimination of the one-hour structural fire resistance requirement."
+    },
+    {
+      "id": "building-construction-chapter-7-card-73",
+      "front": "What additional code allowance may apply to roof members in sprinklered wood frame buildings?",
+      "back": "Elimination of structural fire resistance for roof members located more than 20 feet (6 m) above the floor level."
+    },
+    {
+      "id": "building-construction-chapter-7-card-74",
+      "front": "How does impact-resistant gypsum board compare to ordinary gypsum board?",
+      "back": "It is distinguishable from ordinary gypsum board but is more difficult to penetrate with hand tools."
+    },
+    {
+      "id": "building-construction-chapter-7-card-75",
+      "front": "What is required for ignition of wood to occur?",
+      "back": "An ignition source of sufficient intensity."
+    },
+    {
+      "id": "building-construction-chapter-7-card-76",
+      "front": "What is the ignition source for wood?",
+      "back": "A flame."
+    },
+    {
+      "id": "building-construction-chapter-7-card-77",
+      "front": "At what temperature does pyrolysis begin in wood?",
+      "back": "Approximately 392°F (200°C)."
+    },
+    {
+      "id": "building-construction-chapter-7-card-78",
+      "front": "What is pyrolysis?",
+      "back": "The thermal decomposition of a material."
+    },
+    {
+      "id": "building-construction-chapter-7-card-79",
+      "front": "What products are initially produced during pyrolysis of wood?",
+      "back": "Freeable gases of water retained in the wood and carbon dioxide."
+    },
+    {
+      "id": "building-construction-chapter-7-card-80",
+      "front": "Why is the ignition process reversible if the ignition source is removed?",
+      "back": "Because water and carbon dioxide are noncombustible products."
+    },
+    {
+      "id": "building-construction-chapter-7-card-81",
+      "front": "What happens as wood’s temperature increases during pyrolysis?",
+      "back": "Additional products are released, combustible gases increase in quantity, and eventually flaming combustion occurs."
+    },
+    {
+      "id": "building-construction-chapter-7-card-82",
+      "front": "What is the heat of combustion?",
+      "back": "The total amount of thermal energy that can be released if fuel is completely burned."
+    },
+    {
+      "id": "building-construction-chapter-7-card-83",
+      "front": "How is heat of combustion measured?",
+      "back": "In British thermal units (Btu) per pound or kilojoules per gram (kJ/g)."
+    },
+    {
+      "id": "building-construction-chapter-7-card-84",
+      "front": "Can ignition occur without direct flame impingement?",
+      "back": "Yes."
+    },
+    {
+      "id": "building-construction-chapter-7-card-85",
+      "front": "How can wood ignite without direct flame impingement in residential construction?",
+      "back": "Heat transferred through lining materials such as gypsum board or drywall can ignite insulation or framing hidden within an assembly."
+    },
+    {
+      "id": "building-construction-chapter-7-card-86",
+      "front": "In what types of construction do building codes permit fire-retardant-treated wood for certain applications?",
+      "back": "Type I and Type II construction."
+    },
+    {
+      "id": "building-construction-chapter-7-card-87",
+      "front": "When is fire-retardant-treated wood permitted in non-load-bearing partitions where the required fire resistance is two hours or less?",
+      "back": "In Type III structures."
+    },
+    {
+      "id": "building-construction-chapter-7-card-88",
+      "front": "What does the IBC allow fire-retardant-treated wood to be used for in Type III structures?",
+      "back": "Sheathing and framing within exterior wall assemblies of a 2-hour rating or less."
+    },
+    {
+      "id": "building-construction-chapter-7-card-89",
+      "front": "How does increasing the surface-to-mass ratio of a fuel affect ignition energy requirements?",
+      "back": "As the surface-to-mass ratio increases, the energy required for ignition decreases."
+    },
+    {
+      "id": "building-construction-chapter-7-card-90",
+      "front": "Which ignites more easily: fine sawdust or a log?",
+      "back": "Fine sawdust."
+    },
+    {
+      "id": "building-construction-chapter-7-card-91",
+      "front": "What are the two main methods of fire-retardant treatment for wood?",
+      "back": "Surface coating and pressure impregnation."
+    },
+    {
+      "id": "building-construction-chapter-7-card-92",
+      "front": "How does surface coating protect wood?",
+      "back": "By preventing rapid ignition."
+    },
+    {
+      "id": "building-construction-chapter-7-card-93",
+      "front": "Why is pressure impregnation more effective than surface coating?",
+      "back": "Because it affects the whole component and is permanent when used under proper conditions."
+    },
+    {
+      "id": "building-construction-chapter-7-card-94",
+      "front": "Which fire-retardant treatment process must be used for wood to qualify as fire-retardant-treated wood under the IBC?",
+      "back": "Pressure impregnation."
+    },
+    {
+      "id": "building-construction-chapter-7-card-95",
+      "front": "How do fire retardant chemicals reduce flaming combustion in wood?",
+      "back": "By accelerating charring and reducing the formation of volatile gases."
+    },
+    {
+      "id": "building-construction-chapter-7-card-96",
+      "front": "What is the purpose of the chemical reaction caused by fire retardants in wood?",
+      "back": "To occur at lower temperatures than in fire conditions."
+    },
+    {
+      "id": "building-construction-chapter-7-card-97",
+      "front": "Why are water-soluble fire retardant chemicals not approved for some applications?",
+      "back": "Because they may be exposed to uncontrolled or high humidity."
+    },
+    {
+      "id": "building-construction-chapter-7-card-98",
+      "front": "What is a limitation regarding approved usage compliance of fire-retardant-treated wood?",
+      "back": "Compliance cannot be proven after application."
+    },
+    {
+      "id": "building-construction-chapter-7-card-99",
+      "front": "How does fire-retardant treatment affect wood strength?",
+      "back": "It reduces wood strength, so allowable stresses must match the treatment process used."
+    },
+    {
+      "id": "building-construction-chapter-7-card-100",
+      "front": "What types of compounds are most fire-retardant treatments combinations of?",
+      "back": "Inorganic or organic salts."
+    },
+    {
+      "id": "building-construction-chapter-7-card-101",
+      "front": "What chemicals may be used in fire-retardant treatments?",
+      "back": "Ammonium phosphate, boric acid, sodium dichromate, ammonium sulfate, zinc chloride, and borax."
+    },
+    {
+      "id": "building-construction-chapter-7-card-102",
+      "front": "What type of construction may jurisdictions require in wildfire-prone areas?",
+      "back": "Ignition-resistant construction."
+    },
+    {
+      "id": "building-construction-chapter-7-card-103",
+      "front": "How does ignition-resistant construction differ from fire-resistive construction?",
+      "back": "Ignition-resistant construction slows ignition of exposed components but is not fire resistant."
+    },
+    {
+      "id": "building-construction-chapter-7-card-104",
+      "front": "What model code contains ignition-resistant requirements published by the International Code Council (ICC)?",
+      "back": "The International Wildland-Urban Interface Code (IWUIC)."
+    },
+    {
+      "id": "building-construction-chapter-7-card-105",
+      "front": "What is an example of ignition-resistant construction required by the IWUIC?",
+      "back": "Fire-resistive roof coverings that protect against flaming embers."
+    },
+    {
+      "id": "building-construction-chapter-7-card-106",
+      "front": "What has been tested with the standard ASTM E119 fire resistance test?",
+      "back": "The fire resistance of most wood columns and beams."
+    },
+    {
+      "id": "building-construction-chapter-7-card-107",
+      "front": "What are the two most common wood framing systems?",
+      "back": "Lightweight wood framing and mass timber framing."
+    },
+    {
+      "id": "building-construction-chapter-7-card-108",
+      "front": "What types of components does lightweight wood framing use?",
+      "back": "Beams or trusses."
+    },
+    {
+      "id": "building-construction-chapter-7-card-109",
+      "front": "What are examples of other wood construction types?",
+      "back": "Pole, log, and prefabricated panel construction."
+    },
+    {
+      "id": "building-construction-chapter-7-card-110",
+      "front": "In balloon-frame construction, where do exterior wall studs run?",
+      "back": "From the foundation to the roof."
+    },
+    {
+      "id": "building-construction-chapter-7-card-111",
+      "front": "How are floor boards connected to vertical studs in balloon-frame construction?",
+      "back": "They are recessed into the vertical studs."
+    },
+    {
+      "id": "building-construction-chapter-7-card-112",
+      "front": "What fire hazard exists within balloon-frame wall cavities?",
+      "back": "Vertical combustible concealed spaces that allow rapid fire travel between levels."
+    },
+    {
+      "id": "building-construction-chapter-7-card-113",
+      "front": "Why can fire spread rapidly in balloon-frame construction despite interior wall coverings?",
+      "back": "Because fire may penetrate interior finish through openings for electrical fixtures, plumbing, or heating."
+    },
+    {
+      "id": "building-construction-chapter-7-card-114",
+      "front": "Why can fire spread quickly to the attic in balloon-frame construction?",
+      "back": "Because the vertical cavity into the attic space allows rapid fire travel from lower levels."
+    },
+    {
+      "id": "building-construction-chapter-7-card-117",
+      "front": "Why is platform framing more prone to shrinkage than balloon framing?",
+      "back": "Because platform framing makes use of more horizontal members."
+    },
+    {
+      "id": "building-construction-chapter-7-card-118",
+      "front": "What can happen as horizontal members dry in platform framing?",
+      "back": "They can produce greater vertical movement and differential movement."
+    },
+    {
+      "id": "building-construction-chapter-7-card-119",
+      "front": "What problems can vertical movement in platform framing cause?",
+      "back": "Cracked plaster and misaligned doors and window openings."
+    },
+    {
+      "id": "building-construction-chapter-7-card-120",
+      "front": "What minimizes shrinkage effects in modern platform framing?",
+      "back": "Kiln-dried lumber."
+    },
+    {
+      "id": "building-construction-chapter-7-card-121",
+      "front": "What are two primary differences between Type IV and Type III construction?",
+      "back": "Type IV has thicker wood structural members, and Type IV does not allow combustible concealed spaces."
+    },
+    {
+      "id": "building-construction-chapter-7-card-122",
+      "front": "How do the wood structural members in Type IV construction compare to those in Type III construction?",
+      "back": "They are thicker."
+    },
+    {
+      "id": "building-construction-chapter-7-card-123",
+      "front": "What size members do mass timber trusses use?",
+      "back": "Members up to 8 or 10 inches (200 to 250 mm)."
+    },
+    {
+      "id": "building-construction-chapter-7-card-124",
+      "front": "What is a serious limitation of using screws or bolts to connect wood members?",
+      "back": "They concentrate the load application at the wood member surface or the screw or bolt."
+    },
+    {
+      "id": "building-construction-chapter-7-card-125",
+      "front": "What can result from concentrated load application at screw or bolt connections in wood?",
+      "back": "Deformation of the wood at the point of application and an inefficient connection."
+    },
+    {
+      "id": "building-construction-chapter-7-card-126",
+      "front": "What are some advantages of engineered wood products?",
+      "back": "Increased strength and stiffness with reduced weight, uniformity, and the ability to produce long standard lengths."
+    },
+    {
+      "id": "building-construction-chapter-7-card-127",
+      "front": "Why do buildings require firestopping?",
+      "back": "To prevent rapid fire spread through concealed spaces within combustible construction."
+    },
+    {
+      "id": "building-construction-chapter-7-card-128",
+      "front": "What are the purposes of sheathing and building wrap?",
+      "back": "To provide structural support, weather resistance, and moisture protection."
+    },
+    {
+      "id": "building-construction-chapter-7-card-129",
+      "front": "What are common siding materials used on buildings?",
+      "back": "Wood, vinyl, metal, brick veneer, and stone veneer."
+    },
+    {
+      "id": "building-construction-chapter-7-card-130",
+      "front": "What purposes do interior finishes serve in most occupancies?",
+      "back": "Appearance, insulation, protection, and concealment of structural components."
+    },
+    {
+      "id": "building-construction-chapter-7-card-131",
+      "front": "Why are ignition temperatures difficult to measure accurately for wood?",
+      "back": "Because ignition can occur without direct flame impingement and varies based on conditions."
+    },
+    {
+      "id": "building-construction-chapter-7-card-132",
+      "front": "How do surface area and mass affect burning?",
+      "back": "As surface-to-mass ratio increases, ignition energy requirements decrease."
+    },
+    {
+      "id": "building-construction-chapter-7-card-133",
+      "front": "Why are void spaces a concern for firefighting?",
+      "back": "Because they can conceal fire spread and allow rapid fire travel."
+    },
+    {
+      "id": "building-construction-chapter-7-card-134",
+      "front": "What factors affect wildland-urban interface fire severity?",
+      "back": "Fuel type, vegetation, weather, topography, and building construction features."
+    },
+    {
+      "id": "building-construction-chapter-7-card-135",
+      "front": "Why must the structural integrity of mass timber framing in actual fire situations be viewed conservatively?",
+      "back": "Because fire conditions can weaken structural members and connections unpredictably."
+    },
+    {
+      "id": "building-construction-chapter-7-card-136",
+      "front": "What are characteristics of lightweight wood trusses?",
+      "back": "Lightweight construction, engineered components, and rapid failure potential under fire conditions."
+    },
+    {
+      "id": "building-construction-chapter-7-card-137",
+      "front": "Why is wood vulnerable to deterioration?",
+      "back": "Because of moisture, insects, decay, and environmental exposure."
+    },
+    {
+      "id": "building-construction-chapter-7-card-138",
+      "front": "What is balloon-frame construction?",
+      "back": "A framing system using studs continuous from the foundation to the roof, with little or no fire stops between studs."
+    },
+    {
+      "id": "building-construction-chapter-7-card-139",
+      "front": "What is a butt joint?",
+      "back": "A connection between two parts made by simply securing end surfaces together without additional shaping."
+    },
+    {
+      "id": "building-construction-chapter-7-card-140",
+      "front": "What is cladding?",
+      "back": "Exterior finish or skin."
+    },
+    {
+      "id": "building-construction-chapter-7-card-141",
+      "front": "What are composite panels?",
+      "back": "Panels produced with parallel external face veneers bonded to a core of reconstituted fibers."
+    },
+    {
+      "id": "building-construction-chapter-7-card-142",
+      "front": "What is cross-laminated timber (CLT)?",
+      "back": "A prefabricated solid engineered panel made from layers of kiln-dried boards stacked in alternating directions and bonded with structural adhesives."
+    },
+    {
+      "id": "building-construction-chapter-7-card-143",
+      "front": "What is draftstopping?",
+      "back": "A barrier in a concealed space intended to prevent the movement of smoke and heat."
+    },
+    {
+      "id": "building-construction-chapter-7-card-144",
+      "front": "What is engineered wood?",
+      "back": "A material manufactured by bonding pieces of wood with glue or resin to form finished shapes."
+    },
+    {
+      "id": "building-construction-chapter-7-card-145",
+      "front": "What is an exterior insulation and finish system (EIFS)?",
+      "back": "An exterior cladding system composed of insulation board mechanically fastened to a wall and covered with a base coat and finish coat."
+    },
+    {
+      "id": "building-construction-chapter-7-card-146",
+      "front": "What is a finger joint?",
+      "back": "A connection between two parts made by cutting complementary mating parts and securing them with glue."
+    },
+    {
+      "id": "building-construction-chapter-7-card-147",
+      "front": "What is a gusset plate?",
+      "back": "A metal or wooden plate used to connect and strengthen joints of two or more separate components."
+    },
+    {
+      "id": "building-construction-chapter-7-card-148",
+      "front": "What is a ledger board?",
+      "back": "A horizontal framework member attached to a beam side that supports joists."
+    },
+    {
+      "id": "building-construction-chapter-7-card-149",
+      "front": "What is lumber?",
+      "back": "Lengths of wood prepared for use in construction and graded for strength and appearance."
+    },
+    {
+      "id": "building-construction-chapter-7-card-150",
+      "front": "What are manufactured components?",
+      "back": "Structural elements constructed in a factory and shipped to the construction site."
+    },
+    {
+      "id": "building-construction-chapter-7-card-151",
+      "front": "What is the nominal dimension of lumber?",
+      "back": "The size to which wood is originally cut before surfacing."
+    },
+    {
+      "id": "building-construction-chapter-7-card-152",
+      "front": "What is a nonveneered panel?",
+      "back": "A lightweight wood construction panel manufactured from wood chips, strands, wafers, or sawdust combined with a bonding agent."
+    },
+    {
+      "id": "building-construction-chapter-7-card-153",
+      "front": "What is oriented strand board (OSB)?",
+      "back": "A wooden structural panel formed by gluing and compressing wood strands together under pressure."
+    },
+    {
+      "id": "building-construction-chapter-7-card-154",
+      "front": "What is particle board?",
+      "back": "A wooden structural panel formed from wood particles and synthetic resins."
+    },
+    {
+      "id": "building-construction-chapter-7-card-155",
+      "front": "What is platform-frame construction?",
+      "back": "A framing method where each floor assembly creates an individual platform that restricts fire spread within wall cavities."
+    },
+    {
+      "id": "building-construction-chapter-7-card-156",
+      "front": "What is plywood?",
+      "back": "A wood sheet product made from several thin veneer layers glued together."
+    },
+    {
+      "id": "building-construction-chapter-7-card-157",
+      "front": "What is pyrolysis?",
+      "back": "Thermal decomposition of a solid material by heating."
+    },
+    {
+      "id": "building-construction-chapter-7-card-158",
+      "front": "What is an R-value?",
+      "back": "A measure of the ability of a material to insulate."
+    },
+    {
+      "id": "building-construction-chapter-7-card-159",
+      "front": "What is a scarf joint?",
+      "back": "A connection between two parts made by cutting overlapping mating parts and securing them together."
+    },
+    {
+      "id": "building-construction-chapter-7-card-160",
+      "front": "What is structural insulated panel (SIP)?",
+      "back": "A composite panel used in structural applications made of plastic foam between two outer wood panels."
+    },
+    {
+      "id": "building-construction-chapter-7-card-161",
+      "front": "What is surface-to-mass ratio?",
+      "back": "The relationship between the available surface area of fuel and the mass of the fuel."
+    },
+    {
+      "id": "building-construction-chapter-7-card-162",
+      "front": "What is thermoplastic?",
+      "back": "A plastic that softens with increased temperature and hardens when cooled."
+    },
+    {
+      "id": "building-construction-chapter-7-card-163",
+      "front": "What are veneered walls?",
+      "back": "Walls with a surface layer of attractive material laid over a common material."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "building-construction-chapter-14",
+  "title": "Chapter 14",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 14 – Non-Fire Building Collapse",
+  "cards": [
+    {
+      "id": "building-construction-chapter-14-card-1",
+      "front": "Why are poured-in-place concrete structures especially vulnerable to temporary building-frame weakness during construction?",
+      "back": "Because concrete requires time to cure and develop its ultimate design strength."
+    },
+    {
+      "id": "building-construction-chapter-14-card-2",
+      "front": "What can happen if construction progresses too quickly in a poured-in-place concrete structure?",
+      "back": "The supporting elements may not have sufficient strength to support the new load."
+    },
+    {
+      "id": "building-construction-chapter-14-card-3",
+      "front": "What is a landslide?",
+      "back": "The movement of rock, earth, or debris down a slope."
+    },
+    {
+      "id": "building-construction-chapter-14-card-4",
+      "front": "What is land subsidence?",
+      "back": "A condition in which the ground gives way, usually in the form of gradual sinking."
+    },
+    {
+      "id": "building-construction-chapter-14-card-5",
+      "front": "What safeguards are required to ensure a building has adequate structural durability?",
+      "back": "Adequate structural design, quality construction, code compliance, inspection, and proper maintenance."
+    },
+    {
+      "id": "building-construction-chapter-14-card-6",
+      "front": "How can a change in building use result in collapse?",
+      "back": "A new occupancy may impose loads that exceed what the building was originally designed to support."
+    },
+    {
+      "id": "building-construction-chapter-14-card-7",
+      "front": "What are the ways that collapse can occur due to construction defects?",
+      "back": "Poor design, substandard materials, improper construction techniques, inadequate inspections, or failure to follow plans and specifications."
+    },
+    {
+      "id": "building-construction-chapter-14-card-8",
+      "front": "What is the difference between piecemeal demolition and controlled-collapse demolition?",
+      "back": "Piecemeal demolition removes a structure in sections, while controlled-collapse demolition uses explosives to bring down a structure in a planned manner."
+    },
+    {
+      "id": "building-construction-chapter-14-card-9",
+      "front": "List four common sources of explosions in buildings.",
+      "back": "Natural gas, liquefied petroleum gas (LPG), flammable liquids, and combustible dusts."
+    },
+    {
+      "id": "building-construction-chapter-14-card-10",
+      "front": "What is the difference between vacant and abandoned buildings?",
+      "back": "Vacant buildings are temporarily unoccupied but maintained, while abandoned buildings are no longer maintained or intended for use."
+    },
+    {
+      "id": "building-construction-chapter-14-card-11",
+      "front": "What should be done to vacant and abandoned buildings to prevent unauthorized access?",
+      "back": "They should be secured by locking, boarding, fencing, or other means that restrict entry."
+    },
+    {
+      "id": "building-construction-chapter-14-card-12",
+      "front": "Why are neglected buildings prone to collapse and/or unsafe to enter?",
+      "back": "Lack of maintenance allows structural deterioration, water damage, corrosion, rot, and other defects to develop."
+    },
+    {
+      "id": "building-construction-chapter-14-card-13",
+      "front": "What should be included in a fire department's emergency response plan for seismic events?",
+      "back": "Procedures for search and rescue, utility control, damage assessment, communication, resource management, and mutual aid."
+    },
+    {
+      "id": "building-construction-chapter-14-card-14",
+      "front": "What is the difference between landslides and land subsidence?",
+      "back": "A landslide is the movement of rock, earth, or debris down a slope; land subsidence is the gradual sinking or settling of the ground."
+    },
+    {
+      "id": "building-construction-chapter-14-card-15",
+      "front": "What are sinkholes?",
+      "back": "Depressions or holes in the ground caused by the collapse of underground voids."
+    },
+    {
+      "id": "building-construction-chapter-14-card-16",
+      "front": "How do current model codes address wind-related hazards?",
+      "back": "By requiring structures to resist expected wind loads based on location and occupancy."
+    },
+    {
+      "id": "building-construction-chapter-14-card-17",
+      "front": "How do current model codes address snow and water loads?",
+      "back": "By requiring structures to be designed to support anticipated snow and water loads."
+    },
+    {
+      "id": "building-construction-chapter-14-card-18",
+      "front": "What are ways that floods damage buildings?",
+      "back": "Hydrostatic pressure, hydrodynamic forces, erosion, scour, impact from debris, and water damage to structural components."
+    },
+    {
+      "id": "building-construction-chapter-14-card-19",
+      "front": "What energy and communication utilities may be affected by a wide area incident?",
+      "back": "Electricity, natural gas, fuel distribution systems, telephone service, radio systems, cellular networks, and internet services."
+    },
+    {
+      "id": "building-construction-chapter-14-card-20",
+      "front": "What precautions should be taken when responding to a wide area incident?",
+      "back": "Establish situational awareness, assess structural stability, identify utility hazards, maintain communications, coordinate resources, and operate under an incident action plan."
+    },
+    {
+      "id": "building-construction-chapter-14-card-21",
+      "front": "What is an aftershock?",
+      "back": "A smaller seismic event that occurs in the same area and similar time frame as a larger seismic event."
+    },
+    {
+      "id": "building-construction-chapter-14-card-22",
+      "front": "What is Voice over Internet Protocol (VoIP)?",
+      "back": "Communication services that utilize an Internet connection to transmit telephone signals."
+    }
+  ]
+}

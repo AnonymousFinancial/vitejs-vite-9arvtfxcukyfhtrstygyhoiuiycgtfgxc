@@ -1,0 +1,743 @@
+{
+  "id": "building-construction-chapter-5",
+  "title": "Chapter 5",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 5 – Passive Fire Protection and Interior Finishes",
+  "cards": [
+    {
+      "id": "building-construction-chapter-5-card-1",
+      "front": "What are two examples of guiding documents used to regulate assemblies?",
+      "back": "UL Solutions’ UL Product iQ and the Gypsum Association’s Fire Resistance and Sound Control Design Manual."
+    },
+    {
+      "id": "building-construction-chapter-5-card-2",
+      "front": "What details do assembly listings typically specify?",
+      "back": "Allowable materials, allowable structural members spacing, and fastener type, spacing, and nail/screw patterns."
+    },
+    {
+      "id": "building-construction-chapter-5-card-3",
+      "front": "Are fire walls without parapets readily identifiable from a building’s exterior?",
+      "back": "No."
+    },
+    {
+      "id": "building-construction-chapter-5-card-4",
+      "front": "What is an example of a fire wall that is not readily identifiable from the exterior?",
+      "back": "A two-hour fire wall constructed of materials other than masonry."
+    },
+    {
+      "id": "building-construction-chapter-5-card-5",
+      "front": "In what types of construction are freestanding fire walls usually found?",
+      "back": "Type III or Type V construction."
+    },
+    {
+      "id": "building-construction-chapter-5-card-6",
+      "front": "Can freestanding fire walls also be used in Type II construction?",
+      "back": "Yes."
+    },
+    {
+      "id": "building-construction-chapter-5-card-7",
+      "front": "What fire-resistance ratings does the International Code Council (ICC) allow for fire walls?",
+      "back": "Two-, three-, or four-hour ratings."
+    },
+    {
+      "id": "building-construction-chapter-5-card-8",
+      "front": "What determines the construction of a fire wall?",
+      "back": "The occupancy."
+    },
+    {
+      "id": "building-construction-chapter-5-card-9",
+      "front": "What materials are four-hour fire walls typically constructed from?",
+      "back": "Masonry or concrete."
+    },
+    {
+      "id": "building-construction-chapter-5-card-10",
+      "front": "What may building codes permit in specific occupancy types for fire walls?",
+      "back": "Exceptions for fire wall penetrations."
+    },
+    {
+      "id": "building-construction-chapter-5-card-11",
+      "front": "What does the International Building Code (IBC) permit regarding combustible structural members and masonry or concrete fire walls?",
+      "back": "Combustible structural members may be framed into a masonry or concrete fire wall from opposite sides if there is a four-inch (102 mm) separation between the ends of the structural members."
+    },
+    {
+      "id": "building-construction-chapter-5-card-12",
+      "front": "What are fire partitions?",
+      "back": "Interior walls that subdivide a floor or area of a building but do not qualify as fire walls."
+    },
+    {
+      "id": "building-construction-chapter-5-card-13",
+      "front": "Do fire partitions have to extend continuously through a building?",
+      "back": "No."
+    },
+    {
+      "id": "building-construction-chapter-5-card-14",
+      "front": "Where does a fire partition usually extend?",
+      "back": "From a floor to the underside of the floor above."
+    },
+    {
+      "id": "building-construction-chapter-5-card-15",
+      "front": "Are fire partitions required to have as much fire resistance as fire walls?",
+      "back": "No."
+    },
+    {
+      "id": "building-construction-chapter-5-card-16",
+      "front": "What fire-resistance ratings are commonly required for fire partitions?",
+      "back": "One-hour or two-hour ratings."
+    },
+    {
+      "id": "building-construction-chapter-5-card-17",
+      "front": "What determines the material chosen for a fire partition?",
+      "back": "The required fire resistance and the building’s construction type."
+    },
+    {
+      "id": "building-construction-chapter-5-card-18",
+      "front": "What materials may be used to construct fire partitions?",
+      "back": "Lath and plaster, gypsum wallboard, and concrete block."
+    },
+    {
+      "id": "building-construction-chapter-5-card-19",
+      "front": "What is the primary purpose of enclosure walls?",
+      "back": "To block the vertical spread of fire through openings."
+    },
+    {
+      "id": "building-construction-chapter-5-card-20",
+      "front": "What openings commonly require enclosure walls?",
+      "back": "Stairwells, elevator shafts, stairwell exit passageways, and pipe chases."
+    },
+    {
+      "id": "building-construction-chapter-5-card-21",
+      "front": "What fire-resistance ratings are commonly required for enclosure walls?",
+      "back": "One-hour or two-hour ratings."
+    },
+    {
+      "id": "building-construction-chapter-5-card-22",
+      "front": "What enclosure rating is required for stairwells in buildings no more than four stories high?",
+      "back": "One-hour rated enclosures."
+    },
+    {
+      "id": "building-construction-chapter-5-card-23",
+      "front": "What enclosure rating is required for stairwells in buildings taller than four stories?",
+      "back": "Two-hour rated enclosures."
+    },
+    {
+      "id": "building-construction-chapter-5-card-24",
+      "front": "Do some curtain wall assemblies have fire resistance?",
+      "back": "No, some are noncombustible but have no fire resistance."
+    },
+    {
+      "id": "building-construction-chapter-5-card-25",
+      "front": "What are examples of curtain wall assemblies with no fire resistance?",
+      "back": "Curtain wall assemblies made of aluminum and glass."
+    },
+    {
+      "id": "building-construction-chapter-5-card-26",
+      "front": "What factors determine the required fire resistance for exterior walls?",
+      "back": "The separation distance between buildings and the building occupancy."
+    },
+    {
+      "id": "building-construction-chapter-5-card-27",
+      "front": "Historically, what did fire door letter classifications designate?",
+      "back": "The type of opening or, in older systems, the door itself."
+    },
+    {
+      "id": "building-construction-chapter-5-card-28",
+      "front": "What are Class A fire doors used for?",
+      "back": "Openings in fire walls that divide a structure into separate fire areas."
+    },
+    {
+      "id": "building-construction-chapter-5-card-29",
+      "front": "What are Class B fire doors used for?",
+      "back": "Openings in vertical shafts and two-hour rated partitions."
+    },
+    {
+      "id": "building-construction-chapter-5-card-30",
+      "front": "What are Class C fire doors used for?",
+      "back": "Openings between rooms and corridors with a fire resistance rating of one hour or less."
+    },
+    {
+      "id": "building-construction-chapter-5-card-31",
+      "front": "What are Class D fire doors used for?",
+      "back": "Openings in exterior walls subject to severe fire exposure from the outside."
+    },
+    {
+      "id": "building-construction-chapter-5-card-32",
+      "front": "Are Class D fire doors commonly used in modern buildings?",
+      "back": "No. make one for class E as well"
+    },
+    {
+      "id": "building-construction-chapter-5-card-33",
+      "front": "What are Class E fire doors used for?",
+      "back": "Exterior openings subject to moderate or light fire exposure from the outside."
+    },
+    {
+      "id": "building-construction-chapter-5-card-34",
+      "front": "How are fire doors rated for fire resistance?",
+      "back": "In increments from 20 minutes to four hours."
+    },
+    {
+      "id": "building-construction-chapter-5-card-35",
+      "front": "Where are 1/2-hour and 1/3-hour fire doors primarily used?",
+      "back": "In smoke barriers, fire partitions, and openings to corridors."
+    },
+    {
+      "id": "building-construction-chapter-5-card-36",
+      "front": "How may fire doors be classified?",
+      "back": "By a combination of time rating and a letter indicating the type of opening."
+    },
+    {
+      "id": "building-construction-chapter-5-card-37",
+      "front": "What must a rated fire door assembly have to effectively block the spread of fire?",
+      "back": "A degree of fire resistance similar to fire-rated walls."
+    },
+    {
+      "id": "building-construction-chapter-5-card-38",
+      "front": "Why can lightly constructed hollow-core doors or glass doors not act as barriers to fire?",
+      "back": "Because they cannot withstand high temperatures."
+    },
+    {
+      "id": "building-construction-chapter-5-card-39",
+      "front": "What can affect the degree of fire resistance of a fire door?",
+      "back": "Construction materials."
+    },
+    {
+      "id": "building-construction-chapter-5-card-40",
+      "front": "What codes and standards include fire door requirements?",
+      "back": "NFPA 1 Fire Code, NFPA 80 Standard for Fire Doors and Other Opening Protectives, NFPA 101 Life Safety Code, NFPA 5000 Building Construction and Safety Code, and the IBC."
+    },
+    {
+      "id": "building-construction-chapter-5-card-41",
+      "front": "What determines the minimum fire protection rating in fire door tables?",
+      "back": "The fire-resistance rating of a component as mandated by the IBC."
+    },
+    {
+      "id": "building-construction-chapter-5-card-42",
+      "front": "What type of fire doors are typically required for fire walls with ratings greater than two hours?",
+      "back": "Three-hour or four-hour rated fire doors."
+    },
+    {
+      "id": "building-construction-chapter-5-card-43",
+      "front": "Where are rated 1 1/2-hour fire doors normally required?",
+      "back": "For two-hour rated vertical enclosures."
+    },
+    {
+      "id": "building-construction-chapter-5-card-44",
+      "front": "Where are one-hour fire doors commonly used?",
+      "back": "For one-hour vertical shaft enclosures and exit enclosures."
+    },
+    {
+      "id": "building-construction-chapter-5-card-45",
+      "front": "Why may a fire door have a lower fire protection rating than the fire wall it is installed in?",
+      "back": "Because fire walls can be completely blocked without affecting their primary function of separating spaces."
+    },
+    {
+      "id": "building-construction-chapter-5-card-46",
+      "front": "Why does a fire door not need as high a fuel load in its immediate proximity?",
+      "back": "Because it does not have to withstand the same extreme conditions as the surrounding fire wall."
+    },
+    {
+      "id": "building-construction-chapter-5-card-47",
+      "front": "In what document are the four styles of fire doors identified?",
+      "back": "NFPA 80."
+    },
+    {
+      "id": "building-construction-chapter-5-card-48",
+      "front": "What are most horizontal sliding fire doors constructed from?",
+      "back": "Metal-clad or tin-clad doors with a wood core that provides insulation."
+    },
+    {
+      "id": "building-construction-chapter-5-card-49",
+      "front": "What protects the wood core in most horizontal sliding fire doors from fire?",
+      "back": "The sheet metal covering."
+    },
+    {
+      "id": "building-construction-chapter-5-card-50",
+      "front": "Where are rolling (overhead) fire doors commonly installed?",
+      "back": "Along corridors to protect convenience openings, in industrial occupancy fire walls, and at openings in walls separating buildings."
+    },
+    {
+      "id": "building-construction-chapter-5-card-51",
+      "front": "What are rolling (overhead) fire doors constructed of?",
+      "back": "Interlocking steel slats."
+    },
+    {
+      "id": "building-construction-chapter-5-card-52",
+      "front": "What operating components may rolling (overhead) fire doors include?",
+      "back": "Releasing devices, speed-reducing switches, counterbalance mechanisms, and wall guides."
+    },
+    {
+      "id": "building-construction-chapter-5-card-53",
+      "front": "How does a rolling (overhead) fire door ordinarily close?",
+      "back": "Under the force of gravity when a fusible link melts or a smoke detector releases the hold-open device."
+    },
+    {
+      "id": "building-construction-chapter-5-card-54",
+      "front": "What is one advantage of rolling (overhead) fire doors?",
+      "back": "They are relatively inconspicuous and unobtrusive."
+    },
+    {
+      "id": "building-construction-chapter-5-card-55",
+      "front": "What is another advantage of rolling (overhead) fire doors?",
+      "back": "They allow much larger openings than other fire door types."
+    },
+    {
+      "id": "building-construction-chapter-5-card-56",
+      "front": "Why should rolling doors never be used in a path of egress?",
+      "back": "Because they may create a dangerous dead-end corridor when closed."
+    },
+    {
+      "id": "building-construction-chapter-5-card-57",
+      "front": "What hazard can occur if firefighters pass through a fire door after it has closed behind them?",
+      "back": "Firefighters may become disoriented."
+    },
+    {
+      "id": "building-construction-chapter-5-card-58",
+      "front": "What additional hazard can a closed rolling door create during firefighting operations?",
+      "back": "It can pinch hoselines and restrict water flow."
+    },
+    {
+      "id": "building-construction-chapter-5-card-59",
+      "front": "Why should firefighters identify the locations of rolling doors and closing mechanisms during preincident planning?",
+      "back": "Because the doors may close automatically under smoke or fire conditions."
+    },
+    {
+      "id": "building-construction-chapter-5-card-60",
+      "front": "Why should firefighters secure an overhead rolling door in the open position before walking through it?",
+      "back": "To prevent the door from closing on firefighters or equipment."
+    },
+    {
+      "id": "building-construction-chapter-5-card-61",
+      "front": "What causes a rolling (overhead) fire door to close under gravity?",
+      "back": "A fusible link melting or a smoke detector releasing the hold-open device."
+    },
+    {
+      "id": "building-construction-chapter-5-card-62",
+      "front": "What areas do swinging fire doors commonly protect?",
+      "back": "Stairwell enclosures and corridors."
+    },
+    {
+      "id": "building-construction-chapter-5-card-63",
+      "front": "What fire-resistance ratings are available for swinging fire doors?",
+      "back": "Ratings from 20 minutes to three hours."
+    },
+    {
+      "id": "building-construction-chapter-5-card-64",
+      "front": "What materials are swinging fire doors commonly constructed from?",
+      "back": "Various materials, including metal-clad wood."
+    },
+    {
+      "id": "building-construction-chapter-5-card-65",
+      "front": "Why are swinging fire doors dangerous when a variety of hardware and a door are combined?",
+      "back": "Because the hardware may create a clear space around the door closure."
+    },
+    {
+      "id": "building-construction-chapter-5-card-66",
+      "front": "Why is a swinging fire door a good choice where the door is frequently closed?",
+      "back": "Because it allows provision for pedestrian traffic."
+    },
+    {
+      "id": "building-construction-chapter-5-card-67",
+      "front": "In what direction must swinging fire doors swing?",
+      "back": "In the direction of exit travel."
+    },
+    {
+      "id": "building-construction-chapter-5-card-68",
+      "front": "What can be built between two swinging fire doors to meet exit travel requirements?",
+      "back": "A vestibule with fire-resistive construction."
+    },
+    {
+      "id": "building-construction-chapter-5-card-69",
+      "front": "What are special-purpose fire doors designed for?",
+      "back": "Special applications."
+    },
+    {
+      "id": "building-construction-chapter-5-card-70",
+      "front": "What are some applications for special-purpose fire doors?",
+      "back": "Freight and passenger elevators, service counter openings, security doors, dumbwaiters, and chute openings."
+    },
+    {
+      "id": "building-construction-chapter-5-card-71",
+      "front": "What are examples of other special-purpose fire doors?",
+      "back": "Horizontally sliding accordion or folding doors."
+    },
+    {
+      "id": "building-construction-chapter-5-card-72",
+      "front": "How are horizontally sliding accordion or folding fire doors powered?",
+      "back": "By electric motors."
+    },
+    {
+      "id": "building-construction-chapter-5-card-73",
+      "front": "What provides power to special-purpose fire doors if the regular power supply is interrupted?",
+      "back": "A battery."
+    },
+    {
+      "id": "building-construction-chapter-5-card-74",
+      "front": "What initiates the closing of special-purpose fire doors?",
+      "back": "A signal from a smoke detector or fire alarm system."
+    },
+    {
+      "id": "building-construction-chapter-5-card-75",
+      "front": "Where may glazing be used in fire-rated construction?",
+      "back": "In partitions and fire doors where visibility and a fire rating are required."
+    },
+    {
+      "id": "building-construction-chapter-5-card-76",
+      "front": "What was the first type of fire-rated glazing available?",
+      "back": "Wired glass."
+    },
+    {
+      "id": "building-construction-chapter-5-card-77",
+      "front": "What is wired glass?",
+      "back": "A sheet of glass with a steel wire mesh embedded in it."
+    },
+    {
+      "id": "building-construction-chapter-5-card-78",
+      "front": "How does the wire mesh in wired glass help during a fire?",
+      "back": "It helps hold the glass in place as the glass softens and falls out."
+    },
+    {
+      "id": "building-construction-chapter-5-card-79",
+      "front": "What happens to wired glass during fire exposure?",
+      "back": "It cracks but remains in place until the wire begins softening and falling out of the glass."
+    },
+    {
+      "id": "building-construction-chapter-5-card-80",
+      "front": "What type of embedded steel wire is used in modern fire-rated glazing?",
+      "back": "Embedded steel wire."
+    },
+    {
+      "id": "building-construction-chapter-5-card-81",
+      "front": "What advantage do modern fire-rated glazings have over wired glass?",
+      "back": "They provide higher hourly fire ratings."
+    },
+    {
+      "id": "building-construction-chapter-5-card-82",
+      "front": "How does wireless fire-rated glazing compare visually to wired glass?",
+      "back": "It is somewhat more visually appealing."
+    },
+    {
+      "id": "building-construction-chapter-5-card-83",
+      "front": "Where can wireless fire-rated glazings be used?",
+      "back": "As windows or sidelights in fire-rated walls and fire doors."
+    },
+    {
+      "id": "building-construction-chapter-5-card-84",
+      "front": "What additional feature do wireless fire-rated glazings provide?",
+      "back": "Impact resistance and use for security purposes."
+    },
+    {
+      "id": "building-construction-chapter-5-card-85",
+      "front": "What is the most common application of glazing?",
+      "back": "Fire doors."
+    },
+    {
+      "id": "building-construction-chapter-5-card-86",
+      "front": "What glazing standard is used for fire doors with ratings up to three hours?",
+      "back": "NFPA 80."
+    },
+    {
+      "id": "building-construction-chapter-5-card-87",
+      "front": "What is one restriction placed on glazing in fire doors?",
+      "back": "The allowable area of glass."
+    },
+    {
+      "id": "building-construction-chapter-5-card-88",
+      "front": "What is the maximum glass area allowed for fire doors with ratings of 1 1/3 hours?",
+      "back": "100 square inches (64 500 mm²) per door."
+    },
+    {
+      "id": "building-construction-chapter-5-card-89",
+      "front": "What is required for fire doors with ratings of 3/4 hour?",
+      "back": "A total glass area below a stated maximum area for their listing."
+    },
+    {
+      "id": "building-construction-chapter-5-card-90",
+      "front": "How much fire-rated glass may doors with ratings of 1/3- or 1/2-hour contain?",
+      "back": "Fire-rated glass up to the maximum area to which they were tested."
+    },
+    {
+      "id": "building-construction-chapter-5-card-91",
+      "front": "Can louvers be arbitrarily installed in fire doors?",
+      "back": "No."
+    },
+    {
+      "id": "building-construction-chapter-5-card-92",
+      "front": "What type of fire doors can have louvers installed?",
+      "back": "Fire doors listed for the installation of louvers."
+    },
+    {
+      "id": "building-construction-chapter-5-card-93",
+      "front": "What fire door ratings may be equipped with louvers?",
+      "back": "Swinging fire doors with ratings up to 1 1/2 hours."
+    },
+    {
+      "id": "building-construction-chapter-5-card-94",
+      "front": "According to what standard are fire doors tested?",
+      "back": "NFPA 252, Standard Methods of Fire Tests of Door Assemblies."
+    },
+    {
+      "id": "building-construction-chapter-5-card-95",
+      "front": "What is used to expose fire doors during NFPA 252 testing?",
+      "back": "A furnace."
+    },
+    {
+      "id": "building-construction-chapter-5-card-96",
+      "front": "What is the main criterion for the acceptability of fire doors in NFPA 252 testing?",
+      "back": "The fire door must remain securely in its frame during the flame test."
+    },
+    {
+      "id": "building-construction-chapter-5-card-97",
+      "front": "What may occur and still be considered acceptable during NFPA 252 fire door testing?",
+      "back": "Some warping, intermittent passage of flames after the first 30 minutes, unregulated surface temperature on the unexposed side, and metal doors glowing red from heat."
+    },
+    {
+      "id": "building-construction-chapter-5-card-98",
+      "front": "After how much time may intermittent passage of flames occur during NFPA 252 testing and still be acceptable?",
+      "back": "After the first 30 minutes of the test."
+    },
+    {
+      "id": "building-construction-chapter-5-card-99",
+      "front": "What is the second criterion for acceptability in fire door testing?",
+      "back": "The fire door assembly must remain in place when subjected to a hose stream immediately following the fire test."
+    },
+    {
+      "id": "building-construction-chapter-5-card-100",
+      "front": "Why is the hose stream test performed after the fire test?",
+      "back": "To simulate the impact forces that may accompany firefighting."
+    },
+    {
+      "id": "building-construction-chapter-5-card-101",
+      "front": "Are doors with a 1/3-hour rating always subjected to the hose test?",
+      "back": "No, depending on their intended application."
+    },
+    {
+      "id": "building-construction-chapter-5-card-102",
+      "front": "How are fire doors that pass testing marked?",
+      "back": "With a label or plate placed on the top or hinge side of the door."
+    },
+    {
+      "id": "building-construction-chapter-5-card-103",
+      "front": "What information is included on a rated fire door marking?",
+      "back": "Door type, manufacturer identification, hourly rating, and testing laboratory."
+    },
+    {
+      "id": "building-construction-chapter-5-card-104",
+      "front": "According to the IBC, what are horizontal fire door assemblies considered?",
+      "back": "Opening protectives in fire-resistance-rated horizontal assemblies."
+    },
+    {
+      "id": "building-construction-chapter-5-card-105",
+      "front": "According to what standard are horizontal fire door assemblies tested?",
+      "back": "NFPA 288, Standard Methods of Fire Tests of Horizontal Fire Door Assemblies Installed in Horizontal Fire Resistance-Rated Assemblies."
+    },
+    {
+      "id": "building-construction-chapter-5-card-106",
+      "front": "What is flame spread?",
+      "back": "The rate and distance of flame travel over a surface in a specified time."
+    },
+    {
+      "id": "building-construction-chapter-5-card-107",
+      "front": "How is flame spread rating measured?",
+      "back": "As part of the Steiner Tunnel test."
+    },
+    {
+      "id": "building-construction-chapter-5-card-108",
+      "front": "What is another name for the Steiner Tunnel test?",
+      "back": "ASTM E84, Standard Test Method for Surface Burning Characteristics of Building Materials."
+    },
+    {
+      "id": "building-construction-chapter-5-card-109",
+      "front": "In what NFPA standard is the Flame Spread Index referenced?",
+      "back": "NFPA 101, Life Safety Code."
+    },
+    {
+      "id": "building-construction-chapter-5-card-110",
+      "front": "What thickness of surface treatments do building codes usually exclude from reference?",
+      "back": "Surface treatments that are 1/28 inch (1 mm) or less thick."
+    },
+    {
+      "id": "building-construction-chapter-5-card-111",
+      "front": "What are examples of thin surface treatments?",
+      "back": "Paint and wallpaper."
+    },
+    {
+      "id": "building-construction-chapter-5-card-112",
+      "front": "What types of fire-retardant coatings are available?",
+      "back": "Intumescent coatings, gas-forming paints, mastics, and cementitious and mineral fiber coatings."
+    },
+    {
+      "id": "building-construction-chapter-5-card-113",
+      "front": "What standard is used in this manual for measuring surface-burning characteristics of interior finishes?",
+      "back": "ASTM E84."
+    },
+    {
+      "id": "building-construction-chapter-5-card-114",
+      "front": "What is another name for ASTM E84?",
+      "back": "The Steiner Tunnel test."
+    },
+    {
+      "id": "building-construction-chapter-5-card-115",
+      "front": "Why is ASTM E84 widely recognized?",
+      "back": "Because it provides reproducible results."
+    },
+    {
+      "id": "building-construction-chapter-5-card-116",
+      "front": "What does ASTM E84 create even though it is not directly applicable to field conditions?",
+      "back": "A uniform baseline for evaluating interior finish materials subjected to fire."
+    },
+    {
+      "id": "building-construction-chapter-5-card-117",
+      "front": "What type of test is NFPA 286?",
+      "back": "A large-scale room test commonly known as the “room corner test.”"
+    },
+    {
+      "id": "building-construction-chapter-5-card-118",
+      "front": "Why was NFPA 286 developed?",
+      "back": "To accommodate materials that may not remain in place during ASTM E84 testing, such as plastic materials that may melt and drip."
+    },
+    {
+      "id": "building-construction-chapter-5-card-119",
+      "front": "What is sheltering in place?",
+      "back": "A protective action in which occupants remain inside a building or area to avoid hazardous conditions outside."
+    },
+    {
+      "id": "building-construction-chapter-5-card-120",
+      "front": "What is the difference between freestanding walls and tied walls?",
+      "back": "Freestanding walls remain structurally independent during collapse, while tied walls are connected to structural components for support."
+    },
+    {
+      "id": "building-construction-chapter-5-card-121",
+      "front": "How do fire partitions and enclosure walls differ?",
+      "back": "Fire partitions subdivide spaces, while enclosure walls block the vertical spread of fire through openings."
+    },
+    {
+      "id": "building-construction-chapter-5-card-122",
+      "front": "What is the function of fire door hardware?",
+      "back": "To ensure the fire door operates, closes, latches, and maintains its fire-protective function."
+    },
+    {
+      "id": "building-construction-chapter-5-card-123",
+      "front": "What are types of fire door closing devices?",
+      "back": "Automatic closers, fusible-link devices, and smoke detector or alarm-activated closing devices."
+    },
+    {
+      "id": "building-construction-chapter-5-card-124",
+      "front": "What is a fire-rated window?",
+      "back": "A window assembly designed and tested to resist fire for a specified time period."
+    },
+    {
+      "id": "building-construction-chapter-5-card-125",
+      "front": "What functions do ceilings serve in an occupancy?",
+      "back": "They provide fire resistance, conceal building systems, improve appearance, and assist with acoustics and environmental control."
+    },
+    {
+      "id": "building-construction-chapter-5-card-126",
+      "front": "What factors affect the surface-burning characteristics of materials?",
+      "back": "Flame spread, smoke development, material composition, and surface treatment."
+    },
+    {
+      "id": "building-construction-chapter-5-card-127",
+      "front": "What are the limitations of surface-burning characteristic test findings for interior finishes?",
+      "back": "They may not directly reflect actual field fire conditions or real-world fire behavior."
+    },
+    {
+      "id": "building-construction-chapter-5-card-128",
+      "front": "What is compartmentation?",
+      "back": "The way in which the arrangement of compartments creates or does not create a series of barriers designed to keep flames, smoke, and heat from spreading from one room to another."
+    },
+    {
+      "id": "building-construction-chapter-5-card-129",
+      "front": "What is a door closer?",
+      "back": "A mechanical device that closes a door."
+    },
+    {
+      "id": "building-construction-chapter-5-card-130",
+      "front": "What is a door hold-open device?",
+      "back": "A mechanical device that holds a door open and releases it upon a signal."
+    },
+    {
+      "id": "building-construction-chapter-5-card-131",
+      "front": "What is fire flow?",
+      "back": "The amount of water required to extinguish a fire in a building."
+    },
+    {
+      "id": "building-construction-chapter-5-card-132",
+      "front": "What is a fire partition?",
+      "back": "A fire barrier that extends from one floor to the bottom of the floor above or the underside of a fire-rated ceiling assembly."
+    },
+    {
+      "id": "building-construction-chapter-5-card-133",
+      "front": "What is a fire shutter?",
+      "back": "A fire shutter used as a structural barrier to compartmentation and prevention of fire spread."
+    },
+    {
+      "id": "building-construction-chapter-5-card-134",
+      "front": "What is a listed device or assembly?",
+      "back": "A device or assembly tested and certified by an approved testing agency."
+    },
+    {
+      "id": "building-construction-chapter-5-card-135",
+      "front": "What is a rated fire door assembly?",
+      "back": "A door, frame, and hardware assembly with a fire-resistance rating from an independent testing agency."
+    },
+    {
+      "id": "building-construction-chapter-5-card-136",
+      "front": "What is a self-closing door?",
+      "back": "A door equipped with a door closer."
+    },
+    {
+      "id": "building-construction-chapter-5-card-137",
+      "front": "What is a sliding door?",
+      "back": "A door that opens and closes by sliding across its opening, usually on rollers."
+    },
+    {
+      "id": "building-construction-chapter-5-card-138",
+      "front": "What is smoke developed rating?",
+      "back": "The measure of the relative visual obscurity created during testing by a known material."
+    },
+    {
+      "id": "building-construction-chapter-5-card-139",
+      "front": "What is a curtain wall?",
+      "back": "A non-load-bearing exterior wall attached to the outside of a building with a rigid steel frame."
+    },
+    {
+      "id": "building-construction-chapter-5-card-140",
+      "front": "What is an interior finish?",
+      "back": "Exposed interior surfaces of buildings, including fixed or movable walls and partitions, columns, and ceilings."
+    },
+    {
+      "id": "building-construction-chapter-5-card-141",
+      "front": "What is an intumescent coating?",
+      "back": "A coating or paint-like product that expands when exposed to heat and creates an insulating barrier."
+    },
+    {
+      "id": "building-construction-chapter-5-card-142",
+      "front": "What is an opening protective?",
+      "back": "A device used to cover a structural opening to prevent fire spread."
+    },
+    {
+      "id": "building-construction-chapter-5-card-143",
+      "front": "What is a parapet wall?",
+      "back": "A vertical extension of an exterior wall above the roofline."
+    },
+    {
+      "id": "building-construction-chapter-5-card-144",
+      "front": "What is a rated assembly?",
+      "back": "Assemblies of building components required by code to have a minimum fire resistance rating from an independent testing agency."
+    },
+    {
+      "id": "building-construction-chapter-5-card-145",
+      "front": "What is a tied wall?",
+      "back": "A fire wall connected to a line of columns or steel structural supports with the same degree of fire resistance."
+    },
+    {
+      "id": "building-construction-chapter-5-card-146",
+      "front": "What is a tin-clad door?",
+      "back": "A wood core door protected with lighter-gauge metal, often an alloy of tin and lead."
+    },
+    {
+      "id": "building-construction-chapter-5-card-147",
+      "front": "What is wired glass?",
+      "back": "Flat sheet glass containing an embedded wire mesh that increases fire resistance."
+    }
+  ]
+}

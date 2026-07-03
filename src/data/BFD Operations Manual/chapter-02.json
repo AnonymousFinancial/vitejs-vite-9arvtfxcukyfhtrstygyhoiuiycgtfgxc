@@ -1,0 +1,338 @@
+{
+  "id": "bfd-operations-manual-chapter-2",
+  "title": "Chapter 2 Incident Management System",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 2 Incident Management System",
+  "cards": [
+    {
+      "id": "bfd-om-c02-001",
+      "front": "What system is the basis of BFD's Incident Management System?",
+      "back": "National Incident Management System (NIMS)."
+    },
+    {
+      "id": "bfd-om-c02-002",
+      "front": "What is the purpose of the IMS guideline?",
+      "back": "To provide a standardized approach to incident management that supports safe, effective, and scalable emergency operations."
+    },
+    {
+      "id": "bfd-om-c02-003",
+      "front": "What does IMS provide during emergency incidents?",
+      "back": "Structure, coordination, and accountability."
+    },
+    {
+      "id": "bfd-om-c02-004",
+      "front": "What must the Incident Commander maintain?",
+      "back": "Command, accountability, and hazard control."
+    },
+    {
+      "id": "bfd-om-c02-005",
+      "front": "What allows the incident organization to expand?",
+      "back": "Increasing complexity, resources, and operational demands."
+    },
+    {
+      "id": "bfd-om-c02-006",
+      "front": "What NFPA standard covers Emergency Services Incident Management System and Command Safety?",
+      "back": "NFPA 1561."
+    },
+    {
+      "id": "bfd-om-c02-007",
+      "front": "What NFPA standard covers Occupational Safety, Health, and Wellness?",
+      "back": "NFPA 1500."
+    },
+    {
+      "id": "bfd-om-c02-008",
+      "front": "What is the basis of the local IMS used by BFD?",
+      "back": "NIMS."
+    },
+    {
+      "id": "bfd-om-c02-009",
+      "front": "When is incident management required?",
+      "back": "At all emergency incidents, drills, exercises, and similar hazardous situations."
+    },
+    {
+      "id": "bfd-om-c02-010",
+      "front": "What must be integrated into incident command?",
+      "back": "Risk Management."
+    },
+    {
+      "id": "bfd-om-c02-011",
+      "front": "What chapter of NFPA 1500 is referenced?",
+      "back": "Chapter 4."
+    },
+    {
+      "id": "bfd-om-c02-012",
+      "front": "When are personnel first trained in IMS?",
+      "back": "Probationary Fire Academy."
+    },
+    {
+      "id": "bfd-om-c02-013",
+      "front": "How often is IMS training maintained?",
+      "back": "Annually."
+    },
+    {
+      "id": "bfd-om-c02-014",
+      "front": "Should IMS be applied to routine events?",
+      "back": "Yes."
+    },
+    {
+      "id": "bfd-om-c02-015",
+      "front": "Should IMS be applied to unusual events?",
+      "back": "Yes."
+    },
+    {
+      "id": "bfd-om-c02-016",
+      "front": "Name five incidents where IMS should be used.",
+      "back": "EMS, structure fires, vehicle fires, brush fires, extrications."
+    },
+    {
+      "id": "bfd-om-c02-017",
+      "front": "When does incident management begin?",
+      "back": "With the first company on scene."
+    },
+    {
+      "id": "bfd-om-c02-018",
+      "front": "Who is responsible for command functions at all times?",
+      "back": "The Incident Commander."
+    },
+    {
+      "id": "bfd-om-c02-019",
+      "front": "What happens when command is transferred?",
+      "back": "Responsibility transfers with the title."
+    },
+    {
+      "id": "bfd-om-c02-020",
+      "front": "What are BFD's four department priorities?",
+      "back": "Life Safety, Incident Stabilization, Property Conservation, Customer Stabilization."
+    },
+    {
+      "id": "bfd-om-c02-021",
+      "front": "What must Command develop to address priorities?",
+      "back": "An Incident Action Plan (IAP)."
+    },
+    {
+      "id": "bfd-om-c02-022",
+      "front": "What must Command ensure regarding resources?",
+      "back": "Accountability of all resources. Flashcards 23"
+    },
+    {
+      "id": "bfd-om-c02-023",
+      "front": "What are the first responsibilities of the first officer arriving on scene?",
+      "back": "Provide an Initial Radio Report, assume Command, perform a walk-around (360 if possible), initiate the IAP, evaluate effectiveness, expand the command structure as appropriate, and transfer command as appropriate."
+    },
+    {
+      "id": "bfd-om-c02-024",
+      "front": "Who may be used to fill additional positions in the command structure?",
+      "back": "Administration and support staff."
+    },
+    {
+      "id": "bfd-om-c02-025",
+      "front": "Who initiates the IAP?",
+      "back": "The first officer/Incident Commander."
+    },
+    {
+      "id": "bfd-om-c02-026",
+      "front": "What should Command continually do regarding effectiveness?",
+      "back": "Evaluate it."
+    },
+    {
+      "id": "bfd-om-c02-027",
+      "front": "When should Command expand the command structure?",
+      "back": "As appropriate."
+    },
+    {
+      "id": "bfd-om-c02-028",
+      "front": "Who assumes Command on a multiple-unit response?",
+      "back": "The first arriving officer."
+    },
+    {
+      "id": "bfd-om-c02-029",
+      "front": "How long does the first arriving officer remain in Command?",
+      "back": "Until relieved, properly transferred, or the incident is terminated."
+    },
+    {
+      "id": "bfd-om-c02-030",
+      "front": "What three general strategies may be selected initially?",
+      "back": "Investigation, Offensive, Defensive."
+    },
+    {
+      "id": "bfd-om-c02-031",
+      "front": "When does command transfer normally occur?",
+      "back": "Upon arrival of the first Battalion Chief or EMS Supervisor."
+    },
+    {
+      "id": "bfd-om-c02-032",
+      "front": "Can command transfer to another officer if no BC or EMS Supervisor is present?",
+      "back": "Yes, when conditions warrant."
+    },
+    {
+      "id": "bfd-om-c02-033",
+      "front": "Why must the command structure expand?",
+      "back": "To handle increasing incident complexity and responsibilities."
+    },
+    {
+      "id": "bfd-om-c02-034",
+      "front": "Name four positions that may be added to the command structure.",
+      "back": "Operations Officer, Safety Officer, Group/Division Officer, Staging Officer."
+    },
+    {
+      "id": "bfd-om-c02-035",
+      "front": "What is the role of the Operations Officer?",
+      "back": "Manage tactical operations so Command can focus on strategy and coordination."
+    },
+    {
+      "id": "bfd-om-c02-036",
+      "front": "What is the primary responsibility of the Safety Officer?",
+      "back": "Identify, evaluate, and mitigate hazards."
+    },
+    {
+      "id": "bfd-om-c02-037",
+      "front": "Can the Safety Officer stop unsafe operations?",
+      "back": "Yes, when an immediate hazard exists."
+    },
+    {
+      "id": "bfd-om-c02-038",
+      "front": "What does the Safety Officer advise Command on?",
+      "back": "Risk Management strategies."
+    },
+    {
+      "id": "bfd-om-c02-039",
+      "front": "Why are Groups and Divisions used?",
+      "back": "To divide incidents into manageable functional or geographic areas."
+    },
+    {
+      "id": "bfd-om-c02-040",
+      "front": "When should Command consider assigning a Group/Division Officer?",
+      "back": "When three or more units are working in the same area."
+    },
+    {
+      "id": "bfd-om-c02-041",
+      "front": "What must Group/Division Officers monitor?",
+      "back": "Work progress and personnel welfare."
+    },
+    {
+      "id": "bfd-om-c02-042",
+      "front": "What must Group/Division Officers coordinate?",
+      "back": "Activities with other Groups and Divisions."
+    },
+    {
+      "id": "bfd-om-c02-043",
+      "front": "What must Group/Division Officers maintain?",
+      "back": "Accountability of personnel."
+    },
+    {
+      "id": "bfd-om-c02-044",
+      "front": "How are structure sides designated?",
+      "back": "Alpha, Bravo, Charlie, Delta clockwise from the Alpha side."
+    },
+    {
+      "id": "bfd-om-c02-045",
+      "front": "What is usually the Alpha side?",
+      "back": "The side with the street address or main entrance."
+    },
+    {
+      "id": "bfd-om-c02-046",
+      "front": "How are attached occupancies designated to the left of the fire building?",
+      "back": "Bravo 1, Bravo 2, Bravo 3, etc."
+    },
+    {
+      "id": "bfd-om-c02-047",
+      "front": "How are attached occupancies designated to the right of the fire building?",
+      "back": "Delta 1, Delta 2, Delta 3, etc."
+    },
+    {
+      "id": "bfd-om-c02-048",
+      "front": "What is the designation for a single-story interior?",
+      "back": "Interior Division."
+    },
+    {
+      "id": "bfd-om-c02-049",
+      "front": "How are floors designated in multi-story structures?",
+      "back": "By floor number."
+    },
+    {
+      "id": "bfd-om-c02-050",
+      "front": "How are basements designated?",
+      "back": "Sub-Floor 1, Sub-Floor 2, etc."
+    },
+    {
+      "id": "bfd-om-c02-051",
+      "front": "How is the roof designated?",
+      "back": "Roof Division."
+    },
+    {
+      "id": "bfd-om-c02-052",
+      "front": "When is a Staging Officer established?",
+      "back": "At a second alarm or when resource management exceeds Command's capability."
+    },
+    {
+      "id": "bfd-om-c02-053",
+      "front": "What is the responsibility of the Staging Officer?",
+      "back": "Manage resources assigned to staging."
+    },
+    {
+      "id": "bfd-om-c02-054",
+      "front": "What must Command balance during resource management?",
+      "back": "Tactical problems and resources required to control them."
+    },
+    {
+      "id": "bfd-om-c02-055",
+      "front": "If unsure whether to call additional resources, what does the guideline recommend?",
+      "back": "Call for them."
+    },
+    {
+      "id": "bfd-om-c02-056",
+      "front": "What life hazard condition may justify additional alarms?",
+      "back": "Rescue needs exceeding initial alarm capabilities."
+    },
+    {
+      "id": "bfd-om-c02-057",
+      "front": "What victim condition may justify additional alarms?",
+      "back": "Victim numbers or conditions exceeding rescue capabilities."
+    },
+    {
+      "id": "bfd-om-c02-058",
+      "front": "What fire condition may justify additional alarms?",
+      "back": "Property protection demands exceeding initial alarm capabilities."
+    },
+    {
+      "id": "bfd-om-c02-059",
+      "front": "What if all first-alarm companies are committed and fire control has not been achieved?",
+      "back": "Consider additional resources."
+    },
+    {
+      "id": "bfd-om-c02-060",
+      "front": "What personnel issues may justify additional alarms?",
+      "back": "Exhaustion, injury, entrapment, or missing personnel."
+    },
+    {
+      "id": "bfd-om-c02-061",
+      "front": "What if fire conditions intensify or deteriorate significantly?",
+      "back": "Request additional resources."
+    },
+    {
+      "id": "bfd-om-c02-062",
+      "front": "What if current company commitment is ineffective?",
+      "back": "Request additional resources."
+    },
+    {
+      "id": "bfd-om-c02-063",
+      "front": "What role does Command instinct play in resource requests?",
+      "back": "Command may summon additional resources based on instinctive recognition of need."
+    },
+    {
+      "id": "bfd-om-c02-064",
+      "front": "What is the primary responsibility of the Operations Officer?",
+      "back": "To manage the tactical operations of the incident."
+    },
+    {
+      "id": "bfd-om-c02-065",
+      "front": "As an incident grows, what organizational tool can Command use to maintain manageable span of control?",
+      "back": "Groups and Divisions."
+    },
+    {
+      "id": "bfd-om-c02-066",
+      "front": "What is the purpose of Groups and Divisions?",
+      "back": "To divide an incident into manageable functional or geographic areas."
+    }
+  ]
+}

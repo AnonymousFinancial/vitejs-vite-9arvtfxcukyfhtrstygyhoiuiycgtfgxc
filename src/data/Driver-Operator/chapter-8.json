@@ -1,0 +1,626 @@
+{
+  "id": "chapter-8",
+  "title": "Chapter 8",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 8 - Fire Pump Characteristics",
+  "cards": [
+    {
+      "id": "c8-1",
+      "front": "What determines the size of fire pumps?",
+      "back": "Their rated capacity in gallons per minute (gpm) or liters per minute (L/min)."
+    },
+    {
+      "id": "c8-2",
+      "front": "What NFPA standard specifies minimum fire pump requirements?",
+      "back": "NFPA 1900."
+    },
+    {
+      "id": "c8-3",
+      "front": "What is the minimum flow capacity for fire pumps?",
+      "back": "250 gpm (1,000 L/min)."
+    },
+    {
+      "id": "c8-4",
+      "front": "At what pressure must fire pumps supply their capacity?",
+      "back": "Up to 3,000 gpm, pumps must supply their capacity at 150 psi NPDP."
+    },
+    {
+      "id": "c8-5",
+      "front": "What type of pumps are single and double acting piston pumps?",
+      "back": "Positive displacement pumps."
+    },
+    {
+      "id": "c8-6",
+      "front": "What defines a positive displacement pump?",
+      "back": "It moves a fixed volume of water or air with each cycle."
+    },
+    {
+      "id": "c8-7",
+      "front": "What is the primary pump used in fire apparatus?",
+      "back": "Centrifugal pump."
+    },
+    {
+      "id": "c8-8",
+      "front": "How do centrifugal pumps develop pressure?",
+      "back": "By velocity and centrifugal force."
+    },
+    {
+      "id": "c8-9",
+      "front": "How are positive displacement pumps used in apparatus?",
+      "back": "As priming pumps or for foam injection."
+    },
+    {
+      "id": "c8-10",
+      "front": "Why is a centrifugal pump non-positive displacement?",
+      "back": "It does not move a fixed amount of water per revolution."
+    },
+    {
+      "id": "c8-11",
+      "front": "How does a centrifugal pump build pressure?",
+      "back": "By increasing water velocity leaving the pump."
+    },
+
+    {
+      "id": "c8-12",
+      "front": "What is the impeller eye?",
+      "back": "The center opening where water enters the impeller."
+    },
+    {
+      "id": "c8-13",
+      "front": "What happens to water in the impeller?",
+      "back": "It is thrown outward to the pump housing."
+    },
+    {
+      "id": "c8-14",
+      "front": "What determines centrifugal pump pressure?",
+      "back": "Impeller speed."
+    },
+    {
+      "id": "c8-15",
+      "front": "What determines pump capacity?",
+      "back": "Impeller size."
+    },
+    {
+      "id": "c8-16",
+      "front": "How does impeller size affect flow?",
+      "back": "Larger impeller = greater flow."
+    },
+    {
+      "id": "c8-17",
+      "front": "What is the volute?",
+      "back": "A passage that enlarges toward discharge."
+    },
+    {
+      "id": "c8-18",
+      "front": "Why does the volute enlarge?",
+      "back": "To reduce velocity and increase pressure."
+    },
+    {
+      "id": "c8-19",
+      "front": "What factors affect discharge pressure?",
+      "back": "Outlet size, impeller speed, intake pressure."
+    },
+    {
+      "id": "c8-20",
+      "front": "How does outlet size affect pressure?",
+      "back": "Smaller = higher pressure."
+    },
+    {
+      "id": "c8-21",
+      "front": "How does speed affect pressure?",
+      "back": "Higher speed = higher pressure."
+    },
+    {
+      "id": "c8-22",
+      "front": "How does intake pressure affect output?",
+      "back": "Higher intake increases discharge pressure."
+    },
+    {
+      "id": "c8-23",
+      "front": "What are centrifugal pump limitations?",
+      "back": "Cannot pump air or self-prime."
+    },
+
+    {
+      "id": "c8-24",
+      "front": "Why mount impeller between bearings?",
+      "back": "To balance forces."
+    },
+    {
+      "id": "c8-25",
+      "front": "What cancels lateral thrust?",
+      "back": "Opposing forces at discharge."
+    },
+    {
+      "id": "c8-26",
+      "front": "What is a double-suction impeller?",
+      "back": "Allows water entry from both sides."
+    },
+
+    {
+      "id": "c8-27",
+      "front": "What are pump modes?",
+      "back": "Series (pressure) and parallel (volume)."
+    },
+    {
+      "id": "c8-28",
+      "front": "Series vs parallel?",
+      "back": "Series increases pressure, parallel increases flow."
+    },
+    {
+      "id": "c8-29",
+      "front": "Switching modes effect?",
+      "back": "Pressure can double."
+    },
+    {
+      "id": "c8-30",
+      "front": "Why dangerous?",
+      "back": "Can injure firefighters and damage equipment."
+    },
+    {
+      "id": "c8-31",
+      "front": "Safe NPDP for changeover?",
+      "back": "50 psi."
+    },
+    {
+      "id": "c8-32",
+      "front": "What is NPDP?",
+      "back": "Net pump discharge pressure."
+    },
+
+    {
+      "id": "c8-33",
+      "front": "What are multistage pumps?",
+      "back": "Multiple impellers in series."
+    },
+    {
+      "id": "c8-34",
+      "front": "Two-stage pressure mode?",
+      "back": "Stage 1 raises pressure, stage 2 increases further."
+    },
+    {
+      "id": "c8-35",
+      "front": "Where used?",
+      "back": "High-rise areas."
+    },
+
+    {
+      "id": "c8-36",
+      "front": "Types of pump seals?",
+      "back": "Packings and mechanical seals."
+    },
+    {
+      "id": "c8-37",
+      "front": "Most common packing?",
+      "back": "Flexible packing."
+    },
+    {
+      "id": "c8-38",
+      "front": "Why lantern ring?",
+      "back": "Cooling and prevent heat damage."
+    },
+    {
+      "id": "c8-39",
+      "front": "Loose packing issue?",
+      "back": "Air enters intake."
+    },
+    {
+      "id": "c8-40",
+      "front": "Excess leakage issue?",
+      "back": "Prevents proper drafting."
+    },
+    {
+      "id": "c8-41",
+      "front": "Mechanical seal advantage?",
+      "back": "Resists heat and friction."
+    },
+
+    {
+      "id": "c8-42",
+      "front": "Pump mounting location?",
+      "back": "Behind engine and transmission."
+    },
+    {
+      "id": "c8-43",
+      "front": "Midship pump speed?",
+      "back": "10–15 mph indication."
+    },
+    {
+      "id": "c8-44",
+      "front": "Panel indicator requirement?",
+      "back": "Show pump engaged."
+    },
+    {
+      "id": "c8-45",
+      "front": "Signs pump ready?",
+      "back": "Speedometer, gear indicator, sound."
+    },
+    {
+      "id": "c8-46",
+      "front": "REPTO drive?",
+      "back": "Driven off engine flywheel."
+    },
+
+    {
+      "id": "c8-47",
+      "front": "Front mount issue?",
+      "back": "Freezing risk."
+    },
+    {
+      "id": "c8-48",
+      "front": "Prevent freezing?",
+      "back": "Circulate radiator fluid."
+    },
+    {
+      "id": "c8-49",
+      "front": "Front mount disadvantage?",
+      "back": "Operator in front."
+    },
+    {
+      "id": "c8-50",
+      "front": "Front mount danger?",
+      "back": "Exposure to traffic/vehicle."
+    },
+
+    {
+      "id": "c8-51",
+      "front": "Auxiliary pumps?",
+      "back": "Independent engine pumps."
+    },
+    {
+      "id": "c8-52",
+      "front": "Key advantage?",
+      "back": "Independent operation."
+    },
+    {
+      "id": "c8-53",
+      "front": "Common uses?",
+      "back": "ARFF, wildland, portable units."
+    },
+
+    {
+      "id": "c8-54",
+      "front": "Control location?",
+      "back": "Pump operator panel."
+    },
+
+    {
+      "id": "c8-55",
+      "front": "Master gauges measure?",
+      "back": "Intake and discharge pressure."
+    },
+    {
+      "id": "c8-56",
+      "front": "Intake gauge type?",
+      "back": "Compound gauge."
+    },
+    {
+      "id": "c8-57",
+      "front": "Negative reading?",
+      "back": "Vacuum present."
+    },
+    {
+      "id": "c8-58",
+      "front": "20 in Hg vacuum means?",
+      "back": "Pump near capacity."
+    },
+    {
+      "id": "c8-59",
+      "front": "Discharge gauge measures?",
+      "back": "Pressure leaving pump."
+    },
+
+    {
+      "id": "c8-60",
+      "front": "Gauge distance requirement?",
+      "back": "Within 6 inches."
+    },
+    {
+      "id": "c8-61",
+      "front": "Flowmeter placement?",
+      "back": "Within 2 inches."
+    },
+
+    {
+      "id": "c8-62",
+      "front": "Voltmeter indicates?",
+      "back": "Battery condition."
+    },
+    {
+      "id": "c8-63",
+      "front": "Ammeter indicates?",
+      "back": "Charging system status."
+    },
+
+    {
+      "id": "c8-64",
+      "front": "Corrosion-resistant requirement?",
+      "back": "NFPA 1900."
+    },
+    {
+      "id": "c8-65",
+      "front": "Hydrostatic test pressure?",
+      "back": "500 psi."
+    },
+    {
+      "id": "c8-66",
+      "front": "500 gallon tank flow requirement?",
+      "back": "250 gpm."
+    },
+    {
+      "id": "c8-67",
+      "front": "Tank >=500 gallons requirement?",
+      "back": "500 gpm or pump capacity."
+    },
+    {
+      "id": "c8-68",
+      "front": "Tank-to-pump size?",
+      "back": "Up to 4 inches."
+    },
+
+    {
+      "id": "c8-69",
+      "front": "Discharge openings?",
+      "back": "2½ inch outlets."
+    },
+    {
+      "id": "c8-70",
+      "front": "750 gpm requirement?",
+      "back": "Two discharges."
+    },
+    {
+      "id": "c8-71",
+      "front": "<750 gpm requirement?",
+      "back": "One discharge."
+    },
+
+    {
+      "id": "c8-72",
+      "front": "Valve pressure rating?",
+      "back": "250 psi."
+    },
+    {
+      "id": "c8-73",
+      "front": "Tank fill ≤1000 gallons?",
+      "back": "One 1-inch line."
+    },
+    {
+      "id": "c8-74",
+      "front": "Tank fill ≥1000 gallons?",
+      "back": "Two 2-inch lines."
+    },
+
+    {
+      "id": "c8-75",
+      "front": "Booster cooling valve purpose?",
+      "back": "Regulates temperature."
+    },
+    {
+      "id": "c8-76",
+      "front": "Large valve requirement?",
+      "back": "Slow-acting controls."
+    },
+    {
+      "id": "c8-77",
+      "front": "Valve timing?",
+      "back": "Minimum 3 seconds."
+    },
+
+    {
+      "id": "c8-78",
+      "front": "Relief valve purpose?",
+      "back": "Prevents overpressure."
+    },
+    {
+      "id": "c8-79",
+      "front": "Relief valve types?",
+      "back": "MIRV and PIRV."
+    },
+
+    {
+      "id": "c8-80",
+      "front": "Pump checks include?",
+      "back": "Leaks, operation, performance."
+    },
+
+    {
+      "id": "c8-81",
+      "front": "Worn wear rings cause?",
+      "back": "Pressure loss."
+    },
+    {
+      "id": "c8-82",
+      "front": "Seal leak sign?",
+      "back": "Steady stream."
+    },
+    {
+      "id": "c8-83",
+      "front": "Pressure control check?",
+      "back": "Relief within 30 psi."
+    },
+
+    {
+      "id": "c8-84",
+      "front": "Wear rings function?",
+      "back": "Prevent internal leakage."
+    },
+    {
+      "id": "c8-85",
+      "front": "Wear ring failure sign?",
+      "back": "Low pressure output."
+    },
+    {
+      "id": "c8-86",
+      "front": "Grinding noise means?",
+      "back": "Damaged components."
+    },
+
+    {
+      "id": "c8-87",
+      "front": "Required vacuum?",
+      "back": "22 inches Hg."
+    },
+
+    {
+      "id": "c8-88",
+      "front": "Pump principle?",
+      "back": "Velocity converted to pressure."
+    },
+    {
+      "id": "c8-89",
+      "front": "Pressure determined by?",
+      "back": "Impeller speed."
+    },
+    {
+      "id": "c8-90",
+      "front": "Volume determined by?",
+      "back": "Impeller size."
+    },
+
+    {
+      "id": "c8-91",
+      "front": "Two-stage pump has?",
+      "back": "Two impellers."
+    },
+
+    {
+      "id": "c8-92",
+      "front": "Wear ring purpose?",
+      "back": "Prevent leakage."
+    },
+
+    {
+      "id": "c8-93",
+      "front": "Deadheading occurs when?",
+      "back": "No water flow."
+    },
+
+    {
+      "id": "c8-94",
+      "front": "Modes difference?",
+      "back": "Pressure vs flow."
+    },
+
+    {
+      "id": "c8-95",
+      "front": "Transfer case purpose?",
+      "back": "Transfers power to pump."
+    },
+
+    {
+      "id": "c8-96",
+      "front": "PTO?",
+      "back": "Transfers engine power."
+    },
+
+    {
+      "id": "c8-97",
+      "front": "Intake relief valve?",
+      "back": "Protects intake pressure."
+    },
+    {
+      "id": "c8-98",
+      "front": "Discharge relief valve?",
+      "back": "Prevents high pressure."
+    },
+    {
+      "id": "c8-99",
+      "front": "Pressure governor?",
+      "back": "Controls engine speed."
+    },
+
+    {
+      "id": "c8-100",
+      "front": "Vacuum primer?",
+      "back": "Removes air for drafting."
+    },
+
+    {
+      "id": "c8-101",
+      "front": "Positive displacement role?",
+      "back": "Priming/air movement."
+    },
+
+    {
+      "id": "c8-102",
+      "front": "Air lock?",
+      "back": "Air prevents priming."
+    },
+    {
+      "id": "c8-103",
+      "front": "Changeover?",
+      "back": "Switching pump modes."
+    },
+
+    {
+      "id": "c8-104",
+      "front": "Check valve?",
+      "back": "Allows one-way flow."
+    },
+    {
+      "id": "c8-105",
+      "front": "Clapper valve?",
+      "back": "Hinged one-way valve."
+    },
+
+    {
+      "id": "c8-106",
+      "front": "Deadheading?",
+      "back": "Running pump with no flow."
+    },
+
+    {
+      "id": "c8-107",
+      "front": "Double suction impeller?",
+      "back": "Water enters both sides."
+    },
+
+    {
+      "id": "c8-108",
+      "front": "Lateral thrust?",
+      "back": "Side forces on impeller."
+    },
+
+    {
+      "id": "c8-109",
+      "front": "Pump-and-roll?",
+      "back": "Pump while moving."
+    },
+
+    {
+      "id": "c8-110",
+      "front": "Radial thrust?",
+      "back": "Force during discharge."
+    },
+
+    {
+      "id": "c8-111",
+      "front": "Transfer valve?",
+      "back": "Switches pump modes."
+    },
+
+    {
+      "id": "c8-112",
+      "front": "Tank-to-pump valve?",
+      "back": "Controls tank water flow."
+    },
+
+    {
+      "id": "c8-113",
+      "front": "Venturi effect?",
+      "back": "Velocity increases, pressure decreases."
+    },
+
+    {
+      "id": "c8-114",
+      "front": "Volute?",
+      "back": "Converts velocity to pressure."
+    },
+
+    {
+      "id": "c8-115",
+      "front": "Wear rings?",
+      "back": "Reduce wear and maintain efficiency."
+    }
+  ]
+}

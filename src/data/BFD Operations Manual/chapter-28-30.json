@@ -1,0 +1,393 @@
+{
+  "id": "bfd-operations-manual-chapters-28-30",
+  "title": "Chapters 28-30 Combined Flashcard Deck",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapters 28-30 Combined Flashcard Deck",
+  "cards": [
+    {
+      "id": "bfd-om-chapters-28-30-001",
+      "front": "What is the purpose of the Vehicle Fires guideline?",
+      "back": "To ensure the efficient and effective extinguishment of fires involving automobiles and other light-duty vehicles while maintaining firefighter safety."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-002",
+      "front": "What vehicles does the Vehicle Fires guideline apply to?",
+      "back": "Automobiles, pickup trucks, light-duty vans, and electric vehicles equipped with lithium-ion batteries."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-003",
+      "front": "Should the absence of visible smoke or flame be considered proof that no fire exists?",
+      "back": "No. The absence of visible smoke or flame should not be considered sufficient evidence that a fire condition does not exist."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-004",
+      "front": "How should apparatus be positioned relative to grade at a vehicle fire?",
+      "back": "Apparatus should be positioned uphill from the involved vehicle."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-005",
+      "front": "How should apparatus be positioned relative to wind?",
+      "back": "Apparatus should be positioned upwind from the involved vehicle."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-006",
+      "front": "What minimum distance should apparatus maintain from a vehicle fire?",
+      "back": "At least 50 feet."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-007",
+      "front": "How should apparatus be positioned on roadways?",
+      "back": "Between working personnel and oncoming traffic."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-008",
+      "front": "What is the minimum hose line flow requirement for vehicle fires?",
+      "back": "125 GPM."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-009",
+      "front": "At what angle should firefighters approach a burning vehicle when possible?",
+      "back": "Approximately 45 degrees."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-010",
+      "front": "What area should be controlled first when fuel tanks are threatened?",
+      "back": "The fuel tank area."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-011",
+      "front": "How should exposed fuel tanks be treated?",
+      "back": "They should be continuously cooled with water streams."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-012",
+      "front": "What precaution should be taken before opening vehicle compartments?",
+      "back": "A charged hose line shall be in place."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-013",
+      "front": "Where should personnel stand when opening compartments?",
+      "back": "To the side of openings."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-014",
+      "front": "How should a vehicle electrical system be secured?",
+      "back": "Disconnect or cut the battery cables, disconnecting the negative cable first."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-015",
+      "front": "What unique hazard do EV batteries present?",
+      "back": "Thermal runaway."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-016",
+      "front": "What is the most effective method for controlling an EV battery fire?",
+      "back": "Continuous application of large volumes of water."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-017",
+      "front": "Are foam, dry chemical, and CO2 effective on EV battery fires?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-018",
+      "front": "What specialized nozzle may be requested for EV fires?",
+      "back": "The Turtle Nozzle from Engine 2."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-019",
+      "front": "How should EV battery temperatures be monitored?",
+      "back": "With a thermal imaging camera."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-020",
+      "front": "When should the EV Fire Blanket be requested?",
+      "back": "After the fire has been extinguished."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-021",
+      "front": "What color identifies high-voltage EV cables?",
+      "back": "Orange."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-022",
+      "front": "How far from exposures should towed EVs be stored?",
+      "back": "At least 50 feet."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-023",
+      "front": "What hazard exists with pressurized bumpers?",
+      "back": "They may explode and separate violently."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-024",
+      "front": "What should be done before operating beneath a hood?",
+      "back": "Prop the hood open with a suitable tool."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-025",
+      "front": "How is power shut off in an EV?",
+      "back": "Press the start/stop button without depressing the brake."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-026",
+      "front": "What is the purpose of the Technical Rescue guideline?",
+      "back": "To establish safe and standardized procedures for technical rescue operations."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-027",
+      "front": "What types of incidents are considered technical rescues?",
+      "back": "Water rescue, high-angle rescue, confined space rescue, trench rescue, and other complex rescue situations."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-028",
+      "front": "What risk principle governs technical rescue operations?",
+      "back": "Operations shall progress from low-risk to high-risk methods."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-029",
+      "front": "Who establishes Command at a technical rescue incident?",
+      "back": "The first-arriving unit."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-030",
+      "front": "What should Command evaluate continuously?",
+      "back": "Risk to rescuers relative to victim survivability and operational success."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-031",
+      "front": "When should rescue operations not be initiated or continued?",
+      "back": "When the risk to rescuers is unacceptable."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-032",
+      "front": "Who should be secured early in a rescue incident?",
+      "back": "A witness or reporting party."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-033",
+      "front": "What oxygen level requires SCBA?",
+      "back": "Less than 19.5% oxygen."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-034",
+      "front": "What oxygen level requires ventilation and no entry?",
+      "back": "23.5% oxygen."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-035",
+      "front": "What LEL level prohibits entry?",
+      "back": "Above 10% LEL."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-036",
+      "front": "What must occur before entering around machinery hazards?",
+      "back": "Lock-out/tag-out."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-037",
+      "front": "What factors should be evaluated at water emergencies?",
+      "back": "Volume, velocity, temperature, debris, drop-offs, and hydraulic conditions."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-038",
+      "front": "What defines a rescue operation?",
+      "back": "An incident where the victim is viable or viability is unknown."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-039",
+      "front": "What defines a recovery operation?",
+      "back": "An incident where the victim is confirmed non-viable."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-040",
+      "front": "Does BFD perform underwater recovery diving?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-041",
+      "front": "Who is responsible for underwater recovery operations?",
+      "back": "Law enforcement."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-042",
+      "front": "What is the rescue priority order for water rescues?",
+      "back": "Talk, Reach, Throw, Row, Go."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-043",
+      "front": "What is the lowest-risk water rescue option?",
+      "back": "Talk."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-044",
+      "front": "What is the highest-risk water rescue option?",
+      "back": "Go."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-045",
+      "front": "What is considered static water?",
+      "back": "Swimming pools, ponds, and lakes."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-046",
+      "front": "What PPE is required within 10 feet of swift water?",
+      "back": "A PFD and helmet."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-047",
+      "front": "Can structural firefighting gear be worn during water operations?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-048",
+      "front": "Who conducts specialized USAR searches?",
+      "back": "USAR Team members."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-049",
+      "front": "Who activates the USAR Team?",
+      "back": "The on-duty Battalion Chief and/or designated USAR Officer."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-050",
+      "front": "What accountability practice is required at technical rescues?",
+      "back": "Frequent PARs."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-051",
+      "front": "What is the purpose of the Hazardous Materials guideline?",
+      "back": "To establish standard operational practices for hazardous materials incidents and define classifications and mitigation procedures."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-052",
+      "front": "What are the two hazardous materials classifications?",
+      "back": "Minor and Major incidents."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-053",
+      "front": "What is a Minor Hazardous Materials Incident?",
+      "back": "An incident that can be safely mitigated by one or two initial-arriving companies using defensive tactics."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-054",
+      "front": "What size hydrocarbon spill qualifies as minor?",
+      "back": "25 gallons or less."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-055",
+      "front": "Can initial-arriving companies perform offensive hazmat actions?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-056",
+      "front": "What actions are prohibited for initial-arriving companies?",
+      "back": "Plugging, patching, product transfer, and offensive entry."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-057",
+      "front": "What is a Major Hazardous Materials Incident?",
+      "back": "An incident that exceeds company capabilities and requires a dedicated hazmat team."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-058",
+      "front": "How should companies approach hazmat incidents when possible?",
+      "back": "From an uphill and upwind position."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-059",
+      "front": "What information should a hazmat size-up include?",
+      "back": "Product, quantity, container condition, hazards, and need for hazmat team."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-060",
+      "front": "What resources can be used to identify products?",
+      "back": "Placards, DOT markings, shipping papers, SDS/MSDS, containers, and witness statements."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-061",
+      "front": "How far away should companies stage for unknown substances when appropriate?",
+      "back": "Up to one-half mile."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-062",
+      "front": "What reference guide should be used immediately at hazmat incidents?",
+      "back": "The Emergency Response Guidebook (ERG)."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-063",
+      "front": "What ERG guide should be used for unknown substances?",
+      "back": "Guide 111."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-064",
+      "front": "What condition alone justifies upgrading to a Major HazMat incident?",
+      "back": "Uncertainty."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-065",
+      "front": "What spill size requires a Major HazMat upgrade?",
+      "back": "More than 25 gallons."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-066",
+      "front": "What vapor condition requires a Major HazMat upgrade?",
+      "back": "A visible or suspected vapor cloud."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-067",
+      "front": "What waterway condition requires a Major HazMat upgrade?",
+      "back": "Product entering waterways or storm drains."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-068",
+      "front": "What absorbent is recommended for hydrocarbon spills?",
+      "back": "Naturesorb."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-069",
+      "front": "What vapor suppression product is recommended for hydrocarbon spills?",
+      "back": "Micro-Blaze Out."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-070",
+      "front": "How can Micro-Blaze Out be applied?",
+      "back": "Through a foam eductor, ProPak, or by adding one pint to a 2.5-gallon water extinguisher."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-071",
+      "front": "What is the Naturesorb application rate?",
+      "back": "Approximately one pound per gallon spilled."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-072",
+      "front": "Should water be applied to reactive chemicals?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-073",
+      "front": "What is the first consideration with paint and solvent spills?",
+      "back": "Control ignition sources."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-074",
+      "front": "What petroleum spill quantity requires reporting?",
+      "back": "25 gallons or more on land."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-075",
+      "front": "What crude oil spill quantity requires reporting?",
+      "back": "210 gallons or more."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-076",
+      "front": "Who notifies TCEQ and regulatory agencies?",
+      "back": "Dispatch, based on information from Command."
+    },
+    {
+      "id": "bfd-om-chapters-28-30-077",
+      "front": "What must be done with tools and equipment after a hazmat incident?",
+      "back": "They must be decontaminated before returning units to service."
+    }
+  ]
+}

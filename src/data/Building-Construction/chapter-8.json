@@ -1,0 +1,453 @@
+{
+  "id": "building-construction-chapter-8",
+  "title": "Chapter 8",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 8 – Masonry and Ordinary Construction",
+  "cards": [
+    {
+      "id": "building-construction-chapter-8-card-1",
+      "front": "What are the primary benefits of masonry components?",
+      "back": "Durability and resistance to weather, fire, and insects."
+    },
+    {
+      "id": "building-construction-chapter-8-card-2",
+      "front": "What is a major drawback of masonry construction?",
+      "back": "The deterioration of mortar joints over the life of the structure and the labor-intensive installation of masonry units by hand."
+    },
+    {
+      "id": "building-construction-chapter-8-card-3",
+      "front": "What tensile strength do masonry units have?",
+      "back": "Essentially no tensile strength."
+    },
+    {
+      "id": "building-construction-chapter-8-card-4",
+      "front": "What type of loads are masonry units primarily designed to support?",
+      "back": "Compressive loads."
+    },
+    {
+      "id": "building-construction-chapter-8-card-5",
+      "front": "Why are mortar joints an important consideration in masonry walls?",
+      "back": "Because mortar must bear the same weight as the masonry wall and is often the weakest part of the wall."
+    },
+    {
+      "id": "building-construction-chapter-8-card-6",
+      "front": "What compressive strengths are common for mortar in basic masonry wall types?",
+      "back": "Approximately 75 psi (525 kPa) to 2,500 psi (17,500 kPa)."
+    },
+    {
+      "id": "building-construction-chapter-8-card-7",
+      "front": "What ingredients are commonly used to produce mortar?",
+      "back": "Portland cement, hydrated lime, sand, and water."
+    },
+    {
+      "id": "building-construction-chapter-8-card-8",
+      "front": "What is the bonding agent in mortar?",
+      "back": "Portland cement."
+    },
+    {
+      "id": "building-construction-chapter-8-card-9",
+      "front": "What determines the compressive strength, bonding strength, and flexural strength of mortar?",
+      "back": "The proportions (formula) of its ingredients."
+    },
+    {
+      "id": "building-construction-chapter-8-card-10",
+      "front": "How does the mortar formula differ between a wall and a non-load-bearing interior brick wall?",
+      "back": "The mortar formula for a load-bearing wall is different from that of a non-load-bearing interior brick wall."
+    },
+    {
+      "id": "building-construction-chapter-8-card-11",
+      "front": "How can master streams affect mortar during a fire?",
+      "back": "They can weaken mortar through water pressure or the flushing effect of water."
+    },
+    {
+      "id": "building-construction-chapter-8-card-12",
+      "front": "How does firing temperature affect the durability of bricks?",
+      "back": "The higher the heat used to fire the bricks, the more durable the ceramic product."
+    },
+    {
+      "id": "building-construction-chapter-8-card-13",
+      "front": "What were cinder blocks originally made from?",
+      "back": "Waste material (cinders) from industrial furnaces."
+    },
+    {
+      "id": "building-construction-chapter-8-card-14",
+      "front": "What did cinders contain that allowed them to bond together when mixed with water?",
+      "back": "Fine aluminous material."
+    },
+    {
+      "id": "building-construction-chapter-8-card-15",
+      "front": "What is the modern equivalent of a cinder block?",
+      "back": "A concrete masonry unit (CMU)."
+    },
+    {
+      "id": "building-construction-chapter-8-card-16",
+      "front": "Why is the term \"cinder block\" still commonly used today?",
+      "back": "Because inexpensive cinder blocks became very popular in the early 20th century, and the name is often incorrectly used for similar products."
+    },
+    {
+      "id": "building-construction-chapter-8-card-17",
+      "front": "What are concrete blocks also known as?",
+      "back": "Concrete masonry units (CMUs)."
+    },
+    {
+      "id": "building-construction-chapter-8-card-18",
+      "front": "What is the most commonly used CMU?",
+      "back": "The hollow concrete block."
+    },
+    {
+      "id": "building-construction-chapter-8-card-19",
+      "front": "What are the nominal dimensions of a standard CMU in the United States?",
+      "back": "8 × 8 × 16 inches (203 × 203 × 406 mm)."
+    },
+    {
+      "id": "building-construction-chapter-8-card-20",
+      "front": "In a wood-joisted building during a fire, what structural component is usually the last to fail?",
+      "back": "A well-constructed, uncompromised masonry wall."
+    },
+    {
+      "id": "building-construction-chapter-8-card-21",
+      "front": "What determines the fire resistance of a masonry wall?",
+      "back": "The type of masonry units used and the thickness of the wall."
+    },
+    {
+      "id": "building-construction-chapter-8-card-22",
+      "front": "How much fire resistance can a fire-resistance-rated masonry wall provide?",
+      "back": "Two hours or more."
+    },
+    {
+      "id": "building-construction-chapter-8-card-23",
+      "front": "How do non-fire-rated hollow concrete blocks perform when exposed to fire?",
+      "back": "They may have little fire resistance and can spall and crumble."
+    },
+    {
+      "id": "building-construction-chapter-8-card-24",
+      "front": "How are ordinary buildings classified in building codes?",
+      "back": "As Type III construction."
+    },
+    {
+      "id": "building-construction-chapter-8-card-25",
+      "front": "Can a building with masonry exterior walls always be assumed to be Type III construction?",
+      "back": "No. Masonry construction can be found in any construction type."
+    },
+    {
+      "id": "building-construction-chapter-8-card-26",
+      "front": "Why are nonreinforced masonry walls uncommon in tall contemporary buildings?",
+      "back": "Because steel or concrete structural frames are more economical than erecting a nonreinforced masonry wall."
+    },
+    {
+      "id": "building-construction-chapter-8-card-27",
+      "front": "To what height are nonreinforced masonry walls usually limited?",
+      "back": "A maximum height of six stories."
+    },
+    {
+      "id": "building-construction-chapter-8-card-28",
+      "front": "Why is a masonry wall constructed thicker at its base in multistory structures?",
+      "back": "To handle the increasing load and provide stability."
+    },
+    {
+      "id": "building-construction-chapter-8-card-29",
+      "front": "What is a stretcher course?",
+      "back": "Bricks placed end-to-end."
+    },
+    {
+      "id": "building-construction-chapter-8-card-30",
+      "front": "What is a soldier course?",
+      "back": "Bricks placed vertically on end."
+    },
+    {
+      "id": "building-construction-chapter-8-card-31",
+      "front": "What is a header course?",
+      "back": "Bricks placed with the end facing outward."
+    },
+    {
+      "id": "building-construction-chapter-8-card-32",
+      "front": "What may the presence of header courses indicate in a masonry wall?",
+      "back": "The method used to construct the wall."
+    },
+    {
+      "id": "building-construction-chapter-8-card-33",
+      "front": "Historically, header courses can indicate walls of what thickness?",
+      "back": "Walls between 5 and 8 stretcher courses thick."
+    },
+    {
+      "id": "building-construction-chapter-8-card-34",
+      "front": "Why are voids inside old Type III structures a concern for firefighters?",
+      "back": "Because they can provide concealed pathways for fire spread unless properly firestopped."
+    },
+    {
+      "id": "building-construction-chapter-8-card-35",
+      "front": "How can renovations in older Type III structures increase fire risk?",
+      "back": "By creating large voids above ceilings and below floors."
+    },
+    {
+      "id": "building-construction-chapter-8-card-36",
+      "front": "How can new materials used during renovations affect older Type III structures?",
+      "back": "They may reduce the load-carrying capacity of the original structural members."
+    },
+    {
+      "id": "building-construction-chapter-8-card-37",
+      "front": "Why can a change in building use create structural concerns in older Type III buildings?",
+      "back": "Because the new occupancy may require greater load-carrying capacity than the original design provided."
+    },
+    {
+      "id": "building-construction-chapter-8-card-38",
+      "front": "How does reinforcing a masonry wall with steel affect wall thickness?",
+      "back": "It allows the wall to be built with reduced thickness."
+    },
+    {
+      "id": "building-construction-chapter-8-card-39",
+      "front": "How tall can reinforced load-bearing masonry walls commonly be built with a wall thickness of only 12 inches (300 mm)?",
+      "back": "Ten stories or more."
+    },
+    {
+      "id": "building-construction-chapter-8-card-40",
+      "front": "Why is masonry reinforced?",
+      "back": "To support the weight of taller buildings and provide stability against lateral forces."
+    },
+    {
+      "id": "building-construction-chapter-8-card-41",
+      "front": "What is a common method of reinforcing masonry walls?",
+      "back": "Placing vertical steel rods inside concrete block cells and filling the cells with grout."
+    },
+    {
+      "id": "building-construction-chapter-8-card-42",
+      "front": "What does CBBF stand for?",
+      "back": "Concrete block brick faced."
+    },
+    {
+      "id": "building-construction-chapter-8-card-43",
+      "front": "How is reinforcement commonly installed in a concrete block brick faced (CBBF) wall?",
+      "back": "Metal tie rods are placed between the brick wythe and the concrete block wythe in a concrete-filled cell."
+    },
+    {
+      "id": "building-construction-chapter-8-card-44",
+      "front": "Besides reinforcement, what other materials may be included within a masonry wall system?",
+      "back": "Insulation, flashing, and other horizontal reinforcement."
+    },
+    {
+      "id": "building-construction-chapter-8-card-45",
+      "front": "What architectural feature can masonry wall reinforcement take the form of?",
+      "back": "Buttresses."
+    },
+    {
+      "id": "building-construction-chapter-8-card-46",
+      "front": "What is the purpose of buttresses in masonry walls?",
+      "back": "To provide additional resistance to reinforcement forces and architectural appeal."
+    },
+    {
+      "id": "building-construction-chapter-8-card-53",
+      "front": "Why do openings in masonry walls present a design challenge?",
+      "back": "Because the masonry units above the opening must be supported."
+    },
+    {
+      "id": "building-construction-chapter-8-card-54",
+      "front": "What are common methods used to support loads over door and window openings in masonry walls?",
+      "back": "Arches, corbels, and lintels."
+    },
+    {
+      "id": "building-construction-chapter-8-card-55",
+      "front": "What is a corbel?",
+      "back": "A bracket or ledge made of stone, wood, brick, or other material projecting from a wall or column to support a beam, cornice, or arch."
+    },
+    {
+      "id": "building-construction-chapter-8-card-56",
+      "front": "What is a lintel?",
+      "back": "A beam over an opening in a masonry wall that supports the weight of the masonry immediately above it."
+    },
+    {
+      "id": "building-construction-chapter-8-card-57",
+      "front": "What is the most common method of supporting loads over openings in masonry walls?",
+      "back": "Lintels."
+    },
+    {
+      "id": "building-construction-chapter-8-card-58",
+      "front": "What is the second most common method of supporting loads over openings in masonry walls?",
+      "back": "Arches."
+    },
+    {
+      "id": "building-construction-chapter-8-card-59",
+      "front": "What is a parapet?",
+      "back": "The portion of a fire wall that continues above the roofline."
+    },
+    {
+      "id": "building-construction-chapter-8-card-60",
+      "front": "Why are parapets used?",
+      "back": "To prevent radiant heat and flames from igniting adjacent surfaces."
+    },
+    {
+      "id": "building-construction-chapter-8-card-61",
+      "front": "How can a parapet help reduce fire spread between buildings?",
+      "back": "By providing a barrier to the spread of fire between closely spaced buildings."
+    },
+    {
+      "id": "building-construction-chapter-8-card-62",
+      "front": "What is a false front or façade in masonry construction?",
+      "back": "A decorative exterior wall added to create a combustible void that is not normally found in masonry walls."
+    },
+    {
+      "id": "building-construction-chapter-8-card-63",
+      "front": "What hazard can be created by a false front or façade?",
+      "back": "A concealed space through which a fire can travel."
+    },
+    {
+      "id": "building-construction-chapter-8-card-64",
+      "front": "What is a veneered wall?",
+      "back": "A wall consisting of a structural backing with a decorative exterior skin."
+    },
+    {
+      "id": "building-construction-chapter-8-card-65",
+      "front": "What is the primary purpose of a veneered wall?",
+      "back": "To improve the overall appearance of a structure."
+    },
+    {
+      "id": "building-construction-chapter-8-card-66",
+      "front": "How are veneered walls commonly connected to the load-bearing wall?",
+      "back": "With ties connecting a single-thickness masonry veneer to the load-bearing wall."
+    },
+    {
+      "id": "building-construction-chapter-8-card-67",
+      "front": "Why do masonry walls often collapse during a fire?",
+      "back": "Because the interior wood framing that supports them fails."
+    },
+    {
+      "id": "building-construction-chapter-8-card-68",
+      "front": "How can collapsing interior floor or roof members contribute to masonry wall collapse?",
+      "back": "They exert horizontal forces that push the wall outward."
+    },
+    {
+      "id": "building-construction-chapter-8-card-69",
+      "front": "Why are mortar joints vulnerable to forces from collapsing floor or roof members?",
+      "back": "Because mortar joints cannot resist significant tensile forces."
+    },
+    {
+      "id": "building-construction-chapter-8-card-70",
+      "front": "How can the collapse of interior framing affect a masonry wall?",
+      "back": "It removes interior bracing, allowing the wall to be pushed outward."
+    },
+    {
+      "id": "building-construction-chapter-8-card-71",
+      "front": "Why are steel ties in a reinforced wall beneficial during a fire?",
+      "back": "They help the wall withstand some tensile stress, making collapse less likely."
+    },
+    {
+      "id": "building-construction-chapter-8-card-72",
+      "front": "Why are intersections of masonry walls considered some of the strongest points in a masonry structure?",
+      "back": "Because intersecting masonry walls reinforce and support each other."
+    },
+    {
+      "id": "building-construction-chapter-8-card-73",
+      "front": "What are examples of particularly strong intersection points in masonry structures?",
+      "back": "Stairwells and elevator shafts."
+    },
+    {
+      "id": "building-construction-chapter-8-card-74",
+      "front": "What potential problem can occur with tie rods during a fire?",
+      "back": "Heat can cause steel rods to stretch, weakening the wall."
+    },
+    {
+      "id": "building-construction-chapter-8-card-75",
+      "front": "What should firefighters look for when assessing tie rods on a masonry wall?",
+      "back": "Signs that the rods were used to repair a damaged wall rather than being part of the original construction."
+    },
+    {
+      "id": "building-construction-chapter-8-card-76",
+      "front": "What are some indicators that tie rods were installed as repairs?",
+      "back": "Bearing plates that are less compatible with the building’s architecture, not uniformly positioned, installed in locations other than mortar joints, or made of atypical materials such as steel channels instead of washers or plates."
+    },
+    {
+      "id": "building-construction-chapter-8-card-77",
+      "front": "What materials are commonly used for load-bearing masonry walls?",
+      "back": "Brick, stone, and concrete masonry units (CMUs)."
+    },
+    {
+      "id": "building-construction-chapter-8-card-78",
+      "front": "What components are commonly used for interior framing in masonry buildings?",
+      "back": "Wood floor and roof systems."
+    },
+    {
+      "id": "building-construction-chapter-8-card-79",
+      "front": "How can masonry construction affect fire behavior?",
+      "back": "Masonry walls can provide significant fire resistance, but non-fire-rated masonry may spall and crumble when exposed to fire."
+    },
+    {
+      "id": "building-construction-chapter-8-card-80",
+      "front": "What factors can affect a building's structural integrity during a fire?",
+      "back": "Failure of interior framing, loss of wall bracing, horizontal forces from collapsing floors or roofs, and deterioration of structural components."
+    },
+    {
+      "id": "building-construction-chapter-8-card-81",
+      "front": "What are common characteristics of bearing plates used for wall repairs?",
+      "back": "They may be less compatible with the building's architecture, unevenly positioned, installed outside mortar joints, or made from atypical materials."
+    },
+    {
+      "id": "building-construction-chapter-8-card-82",
+      "front": "What is bonding strength?",
+      "back": "The measurement of the strength of adhesion between similar or dissimilar materials."
+    },
+    {
+      "id": "building-construction-chapter-8-card-83",
+      "front": "What is a buttress?",
+      "back": "A structural projection from a wall designed to receive lateral pressure."
+    },
+    {
+      "id": "building-construction-chapter-8-card-84",
+      "front": "What is compressive strength?",
+      "back": "The measurement of a material's capacity to withstand forces that cause compression."
+    },
+    {
+      "id": "building-construction-chapter-8-card-85",
+      "front": "What is flexural strength?",
+      "back": "The measurement of a material's ability to bend while resisting deformation under a load."
+    },
+    {
+      "id": "building-construction-chapter-8-card-86",
+      "front": "What is a corbelling?",
+      "back": "The use of a corbel to provide additional support."
+    },
+    {
+      "id": "building-construction-chapter-8-card-87",
+      "front": "What is a cornice?",
+      "back": "A concealed space near the eave of a building, usually overhanging the area adjacent to exterior walls."
+    },
+    {
+      "id": "building-construction-chapter-8-card-88",
+      "front": "What is a course?",
+      "back": "A horizontal layer of individual masonry units."
+    },
+    {
+      "id": "building-construction-chapter-8-card-89",
+      "front": "What is a façade?",
+      "back": "The exterior face or front of a building."
+    },
+    {
+      "id": "building-construction-chapter-8-card-90",
+      "front": "What is a fascia?",
+      "back": "A vertical board located at the outer face of a cornice."
+    },
+    {
+      "id": "building-construction-chapter-8-card-91",
+      "front": "What is grout?",
+      "back": "A mixture of cement, aggregate, and water used to embed reinforcement materials in masonry walls."
+    },
+    {
+      "id": "building-construction-chapter-8-card-92",
+      "front": "What is a pilaster?",
+      "back": "A rectangular masonry pillar that extends from a wall to provide additional support."
+    },
+    {
+      "id": "building-construction-chapter-8-card-93",
+      "front": "What is Portland cement?",
+      "back": "The most commonly used cement, consisting chiefly of calcium and aluminum silicates."
+    },
+    {
+      "id": "building-construction-chapter-8-card-94",
+      "front": "What is spalling?",
+      "back": "Expansion of excess moisture within masonry materials due to heat or fire, resulting in surface deterioration and loss of material."
+    },
+    {
+      "id": "building-construction-chapter-8-card-95",
+      "front": "What is a wythe?",
+      "back": "A single vertical row or series of rows of masonry units in a wall."
+    }
+  ]
+}

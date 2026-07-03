@@ -1,0 +1,208 @@
+{
+  "id": "bfd-operations-manual-chapter-12",
+  "title": "Chapter 12 - Fire Stream Management",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 12 - Fire Stream Management",
+  "cards": [
+    {
+      "id": "bfd-om-c12-001",
+      "front": "What is the purpose of the Fire Stream Management guideline?",
+      "back": "To assist personnel in recognizing the characteristics of different hose loads and fire streams in order to determine the most effective applications for fire attack."
+    },
+    {
+      "id": "bfd-om-c12-002",
+      "front": "What is the overall goal of Fire Stream Management?",
+      "back": "To get water on the fire as quickly as possible while maintaining the safety of all personnel."
+    },
+    {
+      "id": "bfd-om-c12-003",
+      "front": "What should proper attack lines provide?",
+      "back": "Adequate water volume while remaining maneuverable enough for personnel to stay ahead of the fire."
+    },
+    {
+      "id": "bfd-om-c12-004",
+      "front": "How many preconnected 1¾-inch attack lines must each engine company carry?",
+      "back": "Four preconnected 200-foot 1¾-inch attack lines."
+    },
+    {
+      "id": "bfd-om-c12-005",
+      "front": "How are the 1¾-inch attack lines configured?",
+      "back": "In the minute-man hose load configuration."
+    },
+    {
+      "id": "bfd-om-c12-006",
+      "front": "Why is the 1¾-inch attack line commonly used?",
+      "back": "Because it allows rapid deployment and maneuverability on the fireground."
+    },
+    {
+      "id": "bfd-om-c12-007",
+      "front": "What is the typical minimum flow of a 1¾-inch attack line?",
+      "back": "Approximately 150 GPM."
+    },
+    {
+      "id": "bfd-om-c12-008",
+      "front": "What is the preferred attack line for standard structure fires?",
+      "back": "The 1¾-inch attack line."
+    },
+    {
+      "id": "bfd-om-c12-009",
+      "front": "What colors are used for the cross-lay/speed-lay attack lines?",
+      "back": "One yellow line and one red line."
+    },
+    {
+      "id": "bfd-om-c12-010",
+      "front": "What nozzle is used on the cross-lay/speed-lay attack lines?",
+      "back": "A smooth bore nozzle."
+    },
+    {
+      "id": "bfd-om-c12-011",
+      "front": "What colors are used for the rear-load attack lines?",
+      "back": "One blue line and one orange line."
+    },
+    {
+      "id": "bfd-om-c12-012",
+      "front": "How are the rear-load attack lines connected?",
+      "back": "By a gated wye at the rear of the apparatus."
+    },
+    {
+      "id": "bfd-om-c12-013",
+      "front": "What nozzle is used on the rear-load attack lines?",
+      "back": "An automatic fog nozzle."
+    },
+    {
+      "id": "bfd-om-c12-014",
+      "front": "How are post-2025 apparatus configured regarding 1¾-inch attack lines?",
+      "back": "All four 1¾-inch attack lines are preconnected and deployed from the rear of the apparatus."
+    },
+    {
+      "id": "bfd-om-c12-015",
+      "front": "What remains unchanged on post-2025 apparatus attack lines?",
+      "back": "The hose colors and nozzle configurations."
+    },
+    {
+      "id": "bfd-om-c12-016",
+      "front": "How many preconnected 2½-inch attack lines must each engine company carry?",
+      "back": "One preconnected 200-foot 2½-inch attack line."
+    },
+    {
+      "id": "bfd-om-c12-017",
+      "front": "How is the 2½-inch attack line configured?",
+      "back": "In a minute-man hose load and deployed from the rear of the apparatus."
+    },
+    {
+      "id": "bfd-om-c12-018",
+      "front": "What color is the 2½-inch attack line?",
+      "back": "Green."
+    },
+    {
+      "id": "bfd-om-c12-019",
+      "front": "What nozzle is used on the 2½-inch attack line?",
+      "back": "A smooth bore nozzle."
+    },
+    {
+      "id": "bfd-om-c12-020",
+      "front": "What is the primary advantage of the 2½-inch attack line?",
+      "back": "Greater fire flow, typically around 300 GPM."
+    },
+    {
+      "id": "bfd-om-c12-021",
+      "front": "What is the primary disadvantage of the 2½-inch attack line?",
+      "back": "It is heavier and more difficult to maneuver."
+    },
+    {
+      "id": "bfd-om-c12-022",
+      "front": "When should a 2½-inch attack line be considered?",
+      "back": "When higher fire flow is needed due to fire volume, building size, or fire conditions."
+    },
+    {
+      "id": "bfd-om-c12-023",
+      "front": "What is the high-rise pack used for?",
+      "back": "High-rise and standpipe operations."
+    },
+    {
+      "id": "bfd-om-c12-024",
+      "front": "What are the two components of the high-rise pack?",
+      "back": "A hose load and a high-rise bag."
+    },
+    {
+      "id": "bfd-om-c12-025",
+      "front": "Why is maneuverability important when selecting an attack line?",
+      "back": "Because crews must be able to advance and operate the line effectively."
+    },
+    {
+      "id": "bfd-om-c12-026",
+      "front": "What factor often determines the effectiveness of an attack line?",
+      "back": "The balance between flow capability and maneuverability."
+    },
+    {
+      "id": "bfd-om-c12-027",
+      "front": "Why are minute-man hose loads used?",
+      "back": "To allow efficient deployment by engine company personnel."
+    },
+    {
+      "id": "bfd-om-c12-028",
+      "front": "Why is hose color coding important?",
+      "back": "It helps crews quickly identify and deploy the correct hose line."
+    },
+    {
+      "id": "bfd-om-c12-029",
+      "front": "What type of nozzle is preferred on the cross-lay attack lines?",
+      "back": "Smooth bore nozzles."
+    },
+    {
+      "id": "bfd-om-c12-030",
+      "front": "What advantage do smooth bore nozzles provide?",
+      "back": "Reliable fire flow, penetration, and reduced nozzle reaction characteristics."
+    },
+    {
+      "id": "bfd-om-c12-031",
+      "front": "What type of nozzle is used on rear-load 1¾-inch lines?",
+      "back": "Automatic fog nozzles."
+    },
+    {
+      "id": "bfd-om-c12-032",
+      "front": "What is a key consideration when choosing a fire stream?",
+      "back": "Matching the stream and hose line to the fire conditions encountered."
+    },
+    {
+      "id": "bfd-om-c12-033",
+      "front": "What should firefighters understand about hose loads?",
+      "back": "Their deployment characteristics, flow capabilities, and tactical applications."
+    },
+    {
+      "id": "bfd-om-c12-034",
+      "front": "Why is adequate GPM important?",
+      "back": "Because insufficient fire flow may allow the fire to continue growing."
+    },
+    {
+      "id": "bfd-om-c12-035",
+      "front": "Why can an oversized attack line be problematic?",
+      "back": "Because it may reduce maneuverability and slow deployment."
+    },
+    {
+      "id": "bfd-om-c12-036",
+      "front": "What is one of the engine company's primary responsibilities during fire attack?",
+      "back": "Selecting the correct hose line and fire stream for the incident."
+    },
+    {
+      "id": "bfd-om-c12-037",
+      "front": "What should firefighters balance when selecting attack lines?",
+      "back": "Flow requirements, deployment speed, and maneuverability."
+    },
+    {
+      "id": "bfd-om-c12-038",
+      "front": "Why is rapid deployment important?",
+      "back": "To place water on the fire quickly and improve incident outcomes."
+    },
+    {
+      "id": "bfd-om-c12-039",
+      "front": "What is the relationship between attack line selection and firefighter safety?",
+      "back": "Proper line selection improves control of the incident and reduces risk to personnel."
+    },
+    {
+      "id": "bfd-om-c12-040",
+      "front": "What is the fundamental principle behind fire stream management?",
+      "back": "Deliver the right amount of water through the right hose line as quickly and safely as possible."
+    }
+  ]
+}

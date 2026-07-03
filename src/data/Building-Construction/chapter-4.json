@@ -1,0 +1,1238 @@
+{
+  "id": "building-construction-chapter-4",
+  "title": "Chapter 4",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 4 – Building Systems",
+  "cards": [
+    {
+      "id": "building-construction-chapter-4-card-1",
+      "front": "What are stairs that are not part of the means of egress often referred to as?",
+      "back": "Convenience stairs."
+    },
+    {
+      "id": "building-construction-chapter-4-card-2",
+      "front": "How are convenience stairs generally configured?",
+      "back": "They are generally open and connect only two levels."
+    },
+    {
+      "id": "building-construction-chapter-4-card-3",
+      "front": "Why are buildings that are four or more stories in height required to include a stairway that extends to the roof?",
+      "back": "So mechanical equipment on the roof can be accessed."
+    },
+    {
+      "id": "building-construction-chapter-4-card-4",
+      "front": "What is a straight-run stair?",
+      "back": "A stair that extends in one direction for its entire length."
+    },
+    {
+      "id": "building-construction-chapter-4-card-5",
+      "front": "Why are landings used in straight-run stairs?",
+      "back": "To allow occupants to rest before continuing."
+    },
+    {
+      "id": "building-construction-chapter-4-card-6",
+      "front": "What is a return stair?",
+      "back": "A stair that reverses direction at an intermediate landing between floors."
+    },
+    {
+      "id": "building-construction-chapter-4-card-7",
+      "front": "When may return stairs have more than one landing?",
+      "back": "When the height between floors is greater than normal."
+    },
+    {
+      "id": "building-construction-chapter-4-card-8",
+      "front": "Why can the center open portion or well-hole of return stairs assist firefighters?",
+      "back": "It can assist in deploying fire department hose lines into a building."
+    },
+    {
+      "id": "building-construction-chapter-4-card-9",
+      "front": "What are scissor stairs?",
+      "back": "Two separate flights of stairs constructed in a shaft."
+    },
+    {
+      "id": "building-construction-chapter-4-card-10",
+      "front": "Why are scissor stairways commonly used?",
+      "back": "Because they are more economical and compact than two separate stair enclosures."
+    },
+    {
+      "id": "building-construction-chapter-4-card-11",
+      "front": "For what occupancies are scissor stairs often used?",
+      "back": "Assembly occupancies with large floor-to-ceiling heights."
+    },
+    {
+      "id": "building-construction-chapter-4-card-12",
+      "front": "How is ingress/egress access arranged in scissor stairs?",
+      "back": "From the same corridor but several feet apart."
+    },
+    {
+      "id": "building-construction-chapter-4-card-13",
+      "front": "Where is the standpipe located in scissor stairs on each floor?",
+      "back": "On the same side of the stairs on each floor."
+    },
+    {
+      "id": "building-construction-chapter-4-card-17",
+      "front": "What are exit stairs a component of?",
+      "back": "The means of egress."
+    },
+    {
+      "id": "building-construction-chapter-4-card-18",
+      "front": "Why must exit stairs meet strict requirements?",
+      "back": "To ensure safe passage during building evacuation."
+    },
+    {
+      "id": "building-construction-chapter-4-card-19",
+      "front": "What fire protection feature is required for exit stairs?",
+      "back": "An enclosure’s fire-resistance rating."
+    },
+    {
+      "id": "building-construction-chapter-4-card-20",
+      "front": "Why is exterior stairs’ separation important?",
+      "back": "To maintain safe evacuation and fire protection."
+    },
+    {
+      "id": "building-construction-chapter-4-card-21",
+      "front": "What are safety features in exit stairs intended for?",
+      "back": "Nonemergency and emergency use."
+    },
+    {
+      "id": "building-construction-chapter-4-card-22",
+      "front": "What is prohibited in stair enclosures?",
+      "back": "Use for purposes unrelated to egress."
+    },
+    {
+      "id": "building-construction-chapter-4-card-23",
+      "front": "Do some exit stairs provide egress only or ingress only?",
+      "back": "Yes."
+    },
+    {
+      "id": "building-construction-chapter-4-card-24",
+      "front": "Why do some ingress-only stairs not allow building entry onto floors above the ground floor?",
+      "back": "For security reasons."
+    },
+    {
+      "id": "building-construction-chapter-4-card-25",
+      "front": "How are exterior stairs naturally ventilated?",
+      "back": "On one or more sides."
+    },
+    {
+      "id": "building-construction-chapter-4-card-26",
+      "front": "Are fully enclosed exterior stairs subject to the same regulations as enclosed interior stairs?",
+      "back": "Yes."
+    },
+    {
+      "id": "building-construction-chapter-4-card-27",
+      "front": "What do building codes require for stairs serving buildings five stories or higher?",
+      "back": "A minimum of one smokeproof stair enclosure."
+    },
+    {
+      "id": "building-construction-chapter-4-card-28",
+      "front": "What additional stair protection do recent codes require?",
+      "back": "Protection for stairs serving floor levels more than 30 feet (10 m) below the level of exit discharge."
+    },
+    {
+      "id": "building-construction-chapter-4-card-29",
+      "front": "What does active fire protection use to function as a system?",
+      "back": "Moving mechanical or electrical parts."
+    },
+    {
+      "id": "building-construction-chapter-4-card-30",
+      "front": "What do active fire protection systems often need?",
+      "back": "A power source for operation."
+    },
+    {
+      "id": "building-construction-chapter-4-card-31",
+      "front": "What are examples of active fire protection systems?",
+      "back": "Automatic sprinklers, plumbing, fire alarms, and portable fire extinguishers."
+    },
+    {
+      "id": "building-construction-chapter-4-card-32",
+      "front": "Does passive fire protection require system activation or movement?",
+      "back": "No."
+    },
+    {
+      "id": "building-construction-chapter-4-card-33",
+      "front": "What does passive fire protection rely on?",
+      "back": "Building construction and materials to contain fire and/or the products of combustion."
+    },
+    {
+      "id": "building-construction-chapter-4-card-34",
+      "front": "What are examples of passive fire protection?",
+      "back": "Fire walls and stair enclosures."
+    },
+    {
+      "id": "building-construction-chapter-4-card-35",
+      "front": "Why may convenience stairways provide a path for products of combustion to spread?",
+      "back": "Because they are not enclosed with fire-rated construction."
+    },
+    {
+      "id": "building-construction-chapter-4-card-36",
+      "front": "Why do convenience stairways not protect occupants from fire hazards?",
+      "back": "Because they are not enclosed with fire-rated construction."
+    },
+    {
+      "id": "building-construction-chapter-4-card-37",
+      "front": "What standard establishes most regulations for new escalators, moving walkways, and elevators in the United States?",
+      "back": "ASME A17.1/CSA B44, Safety Code for Elevators and Escalators."
+    },
+    {
+      "id": "building-construction-chapter-4-card-38",
+      "front": "What organization publishes the Safety Code for Elevators and Escalators?",
+      "back": "The American Society of Mechanical Engineers (ASME)."
+    },
+    {
+      "id": "building-construction-chapter-4-card-39",
+      "front": "What protection is required for vertical penetrations for escalators serving more than two floors?",
+      "back": "Closely spaced sprinklers and draft curtains around the opening(s)."
+    },
+    {
+      "id": "building-construction-chapter-4-card-40",
+      "front": "What must draft curtains and sprinklers around escalator openings prevent?",
+      "back": "The most common protection for vertical penetrations."
+    },
+    {
+      "id": "building-construction-chapter-4-card-41",
+      "front": "How may combined sprinkler and draft curtain features be arranged?",
+      "back": "As an 18-inch (450 mm) deep draft curtain with a row of automatic sprinklers on all sides outside the draft curtain."
+    },
+    {
+      "id": "building-construction-chapter-4-card-42",
+      "front": "How can elevators be classified according to use?",
+      "back": "Passenger, freight, service, and dumbwaiter elevators."
+    },
+    {
+      "id": "building-construction-chapter-4-card-43",
+      "front": "What do passenger elevators carry?",
+      "back": "People."
+    },
+    {
+      "id": "building-construction-chapter-4-card-44",
+      "front": "What do freight elevators carry?",
+      "back": "Goods and materials."
+    },
+    {
+      "id": "building-construction-chapter-4-card-45",
+      "front": "What do service elevators carry?",
+      "back": "People and freight."
+    },
+    {
+      "id": "building-construction-chapter-4-card-46",
+      "front": "What do dumbwaiters carry?",
+      "back": "Cargo."
+    },
+    {
+      "id": "building-construction-chapter-4-card-47",
+      "front": "What are the two main elevator types classified by power source?",
+      "back": "Hydraulic elevators and traction elevators."
+    },
+    {
+      "id": "building-construction-chapter-4-card-48",
+      "front": "How do hydraulic elevators operate?",
+      "back": "By forcing fluid under pressure into a cylinder containing a piston or ram."
+    },
+    {
+      "id": "building-construction-chapter-4-card-49",
+      "front": "What causes a hydraulic elevator car to move upward?",
+      "back": "Pumping fluid raises the ram and moves the elevator car upward."
+    },
+    {
+      "id": "building-construction-chapter-4-card-50",
+      "front": "How does a hydraulic elevator car lower?",
+      "back": "Draining the fluid allows the car to lower through gravity."
+    },
+    {
+      "id": "building-construction-chapter-4-card-51",
+      "front": "Do hydraulic elevators have brakes?",
+      "back": "No."
+    },
+    {
+      "id": "building-construction-chapter-4-card-52",
+      "front": "How are hydraulic elevator cars controlled?",
+      "back": "Through the flow of hydraulic fluid."
+    },
+    {
+      "id": "building-construction-chapter-4-card-53",
+      "front": "Why were traditional hydraulic elevator cylinders very long?",
+      "back": "Because the elevator car was attached to the top of the ram, which had to reach the highest service floor."
+    },
+    {
+      "id": "building-construction-chapter-4-card-54",
+      "front": "What improvement allows hydraulic elevators to use a multi-stage hydraulic cylinder instead of a single-stage ram?",
+      "back": "Newer construction."
+    },
+    {
+      "id": "building-construction-chapter-4-card-55",
+      "front": "What advantage do multi-stage hydraulic cylinders provide?",
+      "back": "Reduced overall length of the cylinder."
+    },
+    {
+      "id": "building-construction-chapter-4-card-56",
+      "front": "What was the practical upper limit for hydraulic elevators in the past?",
+      "back": "About six stories."
+    },
+    {
+      "id": "building-construction-chapter-4-card-57",
+      "front": "Why did older hydraulic elevators require a deep well?",
+      "back": "For the ram to extend into the ground to reach the lowest service floor."
+    },
+    {
+      "id": "building-construction-chapter-4-card-58",
+      "front": "What environmental concern existed with older hydraulic elevators?",
+      "back": "Hydraulic fluid leaking into the ground."
+    },
+    {
+      "id": "building-construction-chapter-4-card-59",
+      "front": "How do newer hydraulic elevators help prevent hydraulic fluid leakage?",
+      "back": "The ram and other hydraulic components are contained within the hoistway."
+    },
+    {
+      "id": "building-construction-chapter-4-card-60",
+      "front": "What are the two examples of newer hydraulic elevators?",
+      "back": "Hole-less hydraulic elevators and telescopic hole-less hydraulic elevators."
+    },
+    {
+      "id": "building-construction-chapter-4-card-61",
+      "front": "How does a telescopic hole-less hydraulic elevator reduce cylinder movement?",
+      "back": "It uses a cable to accentuate the movement of the cylinder."
+    },
+    {
+      "id": "building-construction-chapter-4-card-62",
+      "front": "Where is the cylinder located in hole-less hydraulic systems?",
+      "back": "In the shaft."
+    },
+    {
+      "id": "building-construction-chapter-4-card-63",
+      "front": "What type of elevator are drum elevators an example of?",
+      "back": "Hydraulic elevators."
+    },
+    {
+      "id": "building-construction-chapter-4-card-64",
+      "front": "How do drum elevators operate?",
+      "back": "By using a hoisting cable wound around a drum located in a motor room directly over the hoistway."
+    },
+    {
+      "id": "building-construction-chapter-4-card-65",
+      "front": "What assists drum elevators in raising the elevator car?",
+      "back": "A set of moving counterweights."
+    },
+    {
+      "id": "building-construction-chapter-4-card-66",
+      "front": "Why do drum-type elevators have practical height limitations?",
+      "back": "Because the size of the drum increases with lifting distance."
+    },
+    {
+      "id": "building-construction-chapter-4-card-67",
+      "front": "Where are drum elevators commonly found today?",
+      "back": "In very old structures or as freight elevators."
+    },
+    {
+      "id": "building-construction-chapter-4-card-68",
+      "front": "What components do traction elevators use?",
+      "back": "A hoisting cable and a drum."
+    },
+    {
+      "id": "building-construction-chapter-4-card-69",
+      "front": "What are modern elevator cables made of in traction elevators?",
+      "back": "Flat polyethylene-coated steel belts."
+    },
+    {
+      "id": "building-construction-chapter-4-card-70",
+      "front": "What advantage do modern elevator belts provide?",
+      "back": "Increased energy efficiency."
+    },
+    {
+      "id": "building-construction-chapter-4-card-71",
+      "front": "What are traction elevators the most common type of?",
+      "back": "Elevators in buildings over six stories."
+    },
+    {
+      "id": "building-construction-chapter-4-card-72",
+      "front": "Why are traction elevators commonly used in tall buildings?",
+      "back": "Because they are fast and do not have the height limitations of hydraulic or drum elevators."
+    },
+    {
+      "id": "building-construction-chapter-4-card-73",
+      "front": "Where is the drive equipment for traction elevators usually located?",
+      "back": "In a machine room directly above the hoistway."
+    },
+    {
+      "id": "building-construction-chapter-4-card-74",
+      "front": "Why do traction elevators use counterweights?",
+      "back": "To reduce the amount of energy needed to raise the elevator."
+    },
+    {
+      "id": "building-construction-chapter-4-card-75",
+      "front": "How do hoist cables operate in traction elevators?",
+      "back": "They run up and over the drive sheave at the top of the hoistway and down the back wall to the counterweight."
+    },
+    {
+      "id": "building-construction-chapter-4-card-76",
+      "front": "Are traction elevator hoist cables attached directly to the drive sheave?",
+      "back": "No, they merely pass over it."
+    },
+    {
+      "id": "building-construction-chapter-4-card-77",
+      "front": "What keeps the cable and sheave connected in traction elevators?",
+      "back": "Friction between the cable and the sheave."
+    },
+    {
+      "id": "building-construction-chapter-4-card-78",
+      "front": "Why do elevator counterweights reduce energy demand?",
+      "back": "Because the operating heights may require as much as a 500-volt power supply."
+    },
+    {
+      "id": "building-construction-chapter-4-card-79",
+      "front": "What type of electrical current may traction elevator drive motors operate on?",
+      "back": "Direct current (DC) or alternating current (AC)."
+    },
+    {
+      "id": "building-construction-chapter-4-card-80",
+      "front": "Why must firefighters be extremely careful near traction elevator equipment?",
+      "back": "Because of the vicinity of high-voltage equipment."
+    },
+    {
+      "id": "building-construction-chapter-4-card-81",
+      "front": "Into what two categories are traction elevators divided?",
+      "back": "Geared and gearless."
+    },
+    {
+      "id": "building-construction-chapter-4-card-82",
+      "front": "Where are geared elevators commonly used?",
+      "back": "In low-rise and mid-rise buildings."
+    },
+    {
+      "id": "building-construction-chapter-4-card-83",
+      "front": "What is the practical height limitation of geared elevators?",
+      "back": "250 feet (76.2 m)."
+    },
+    {
+      "id": "building-construction-chapter-4-card-84",
+      "front": "Why is gearing used in geared elevators?",
+      "back": "To slow the speed of the drum, which slows the elevator."
+    },
+    {
+      "id": "building-construction-chapter-4-card-85",
+      "front": "Why can slowing the elevator increase occupant comfort?",
+      "back": "Because the travel distance is greater."
+    },
+    {
+      "id": "building-construction-chapter-4-card-86",
+      "front": "Why are gearless elevators typically used in high-rise buildings?",
+      "back": "Because there are no gears to limit travel speed."
+    },
+    {
+      "id": "building-construction-chapter-4-card-87",
+      "front": "What safety feature do traction motors have?",
+      "back": "A braking system."
+    },
+    {
+      "id": "building-construction-chapter-4-card-88",
+      "front": "What does the braking system on traction elevators do?",
+      "back": "It operates during both normal operation and malfunctions."
+    },
+    {
+      "id": "building-construction-chapter-4-card-89",
+      "front": "What normally holds the electromagnets away from the drum in traction elevator brakes?",
+      "back": "Spring-operated brake shoes."
+    },
+    {
+      "id": "building-construction-chapter-4-card-90",
+      "front": "During normal operation, how do traction elevator brakes function?",
+      "back": "The brakes are on with AC motors and directly stop the car on the correct floor."
+    },
+    {
+      "id": "building-construction-chapter-4-card-91",
+      "front": "On elevators with DC motors, when do the brakes apply?",
+      "back": "After the motor stops the car."
+    },
+    {
+      "id": "building-construction-chapter-4-card-92",
+      "front": "What happens to traction elevator brakes if power fails?",
+      "back": "The electromagnets release, causing the brake shoes to engage against the drum and stop the elevator."
+    },
+    {
+      "id": "building-construction-chapter-4-card-93",
+      "front": "What are machine-room-less (MRL) elevators?",
+      "back": "Elevators with controls remotely located from the elevator system and other components within the hoistway."
+    },
+    {
+      "id": "building-construction-chapter-4-card-94",
+      "front": "What are vacuum elevators primarily intended for?",
+      "back": "Single-family homes."
+    },
+    {
+      "id": "building-construction-chapter-4-card-95",
+      "front": "When were vacuum elevators introduced to the building community?",
+      "back": "In 2005."
+    },
+    {
+      "id": "building-construction-chapter-4-card-96",
+      "front": "Do vacuum elevators use cables?",
+      "back": "No."
+    },
+    {
+      "id": "building-construction-chapter-4-card-97",
+      "front": "What materials are vacuum elevators commonly constructed from?",
+      "back": "Polycarbonate and aluminum sealed in a polycarbonate tube."
+    },
+    {
+      "id": "building-construction-chapter-4-card-98",
+      "front": "How does a vacuum elevator rise?",
+      "back": "Pressure above the elevator car is reduced and pressure below it is increased."
+    },
+    {
+      "id": "building-construction-chapter-4-card-99",
+      "front": "How does a vacuum elevator lower?",
+      "back": "The pressure levels are reversed."
+    },
+    {
+      "id": "building-construction-chapter-4-card-100",
+      "front": "What are dumbwaiters?",
+      "back": "Small freight elevators that move along a hoistway and support items of small weight and size between floors."
+    },
+    {
+      "id": "building-construction-chapter-4-card-101",
+      "front": "Where are dumbwaiters commonly found?",
+      "back": "Restaurants, schools, hospitals, and retirement homes."
+    },
+    {
+      "id": "building-construction-chapter-4-card-102",
+      "front": "What advantage do dumbwaiters provide in buildings?",
+      "back": "They provide direct access to multiple levels of a building."
+    },
+    {
+      "id": "building-construction-chapter-4-card-103",
+      "front": "What are terminal devices in elevator safety systems?",
+      "back": "Electric switches that terminate power before the elevator reaches the upper or lower limits of the hoistway."
+    },
+    {
+      "id": "building-construction-chapter-4-card-104",
+      "front": "What are buffers in elevator safety systems?",
+      "back": "Large springs or hydraulic cylinders and pistons located at the bottom of the pit that act as shock absorbers."
+    },
+    {
+      "id": "building-construction-chapter-4-card-105",
+      "front": "Can buffers safely stop a free-falling elevator?",
+      "back": "No, they only stop a car traveling at its normal rate of speed."
+    },
+    {
+      "id": "building-construction-chapter-4-card-106",
+      "front": "What are speed-reducing switches?",
+      "back": "Switches that slow the drive motor when an elevator starts to exceed a safe speed."
+    },
+    {
+      "id": "building-construction-chapter-4-card-107",
+      "front": "What happens if an elevator continues to accelerate after the speed-reducing switch activates?",
+      "back": "The switch trips the overspeed switch and activates the car’s safeties."
+    },
+    {
+      "id": "building-construction-chapter-4-card-108",
+      "front": "What are overspeed switches?",
+      "back": "Switches connected to the speed governor that activate if the speed-reducing switch fails to slow the car sufficiently."
+    },
+    {
+      "id": "building-construction-chapter-4-card-109",
+      "front": "What are car safeties in an elevator?",
+      "back": "Tapered pairs of steel jaws that wedge against the guide rails and bring the elevator to a stop."
+    },
+    {
+      "id": "building-construction-chapter-4-card-110",
+      "front": "What are electrical shunt trips?",
+      "back": "Breakers that de-energize electrical components serving the elevator before a sprinkler activates in the elevator hoistway or machine room."
+    },
+    {
+      "id": "building-construction-chapter-4-card-111",
+      "front": "What fire-resistance rating is usually required for elevator hoistway enclosures?",
+      "back": "A one- or two-hour rating, depending on the height of the building."
+    },
+    {
+      "id": "building-construction-chapter-4-card-112",
+      "front": "Why must openings in elevator hoistways be protected?",
+      "back": "To maintain the integrity of the rated assembly."
+    },
+    {
+      "id": "building-construction-chapter-4-card-113",
+      "front": "What may occur if smoke accumulates at the top of an elevator hoistway?",
+      "back": "The smoke may mushroom or spread horizontally into upper floors."
+    },
+    {
+      "id": "building-construction-chapter-4-card-114",
+      "front": "Why may a hoistway act as a vertical chimney during a fire?",
+      "back": "Because elevator cars leave the shaft at each floor, allowing smoke into the shaft and pushing it onto other floors."
+    },
+    {
+      "id": "building-construction-chapter-4-card-115",
+      "front": "Are elevators that share a hoistway normally separated?",
+      "back": "No."
+    },
+    {
+      "id": "building-construction-chapter-4-card-116",
+      "front": "How many hoistways may a building with three or fewer elevators contain?",
+      "back": "A single hoistway."
+    },
+    {
+      "id": "building-construction-chapter-4-card-117",
+      "front": "Why are four or more elevators usually required to have separate hoistways?",
+      "back": "To reduce the possibility that a fire will compromise all elevator services."
+    },
+    {
+      "id": "building-construction-chapter-4-card-118",
+      "front": "Why are very tall buildings divided into zones with elevators?",
+      "back": "To reduce elevator zones serving a separate zone."
+    },
+    {
+      "id": "building-construction-chapter-4-card-119",
+      "front": "How many consecutive floors does a zone commonly include?",
+      "back": "15 to 20 consecutive floors."
+    },
+    {
+      "id": "building-construction-chapter-4-card-120",
+      "front": "How do upper zone cars typically operate in high-rise buildings?",
+      "back": "In express mode without stops from the first floor to the lowest floor of the upper zone."
+    },
+    {
+      "id": "building-construction-chapter-4-card-121",
+      "front": "Why do upper zone elevators often have no entrances to the hoistway shaft between the main entrance and the lowest floor served?",
+      "back": "Because they operate as express elevators."
+    },
+    {
+      "id": "building-construction-chapter-4-card-122",
+      "front": "What are blind hoistways?",
+      "back": "Elevator hoistways that only serve upper levels and regularly spaced access doors for rescue purposes."
+    },
+    {
+      "id": "building-construction-chapter-4-card-123",
+      "front": "In what type of buildings are blind hoistways commonly used?",
+      "back": "Tall buildings."
+    },
+    {
+      "id": "building-construction-chapter-4-card-124",
+      "front": "When are access doors provided in a single-car blind hoistway?",
+      "back": "For rescue purposes."
+    },
+    {
+      "id": "building-construction-chapter-4-card-125",
+      "front": "How often are access doors generally placed in blind hoistways?",
+      "back": "Every three floors."
+    },
+    {
+      "id": "building-construction-chapter-4-card-126",
+      "front": "When does the driving vane attached to the elevator car door hold the door open?",
+      "back": "When the elevator stops at the correct level."
+    },
+    {
+      "id": "building-construction-chapter-4-card-127",
+      "front": "What happens as the elevator door opens?",
+      "back": "The vane strikes a roller that releases the hoistway door lock."
+    },
+    {
+      "id": "building-construction-chapter-4-card-128",
+      "front": "What occurs after the hoistway door lock is released?",
+      "back": "The car doors push the hoistway doors completely open."
+    },
+    {
+      "id": "building-construction-chapter-4-card-129",
+      "front": "What happens when the controller signals the elevator doors to close?",
+      "back": "A weight forces the hoistway doors closed, the driving vane moves away from the roller, and the hoistway doors are relocked."
+    },
+    {
+      "id": "building-construction-chapter-4-card-130",
+      "front": "What powers passenger elevator car doors?",
+      "back": "An electric motor mounted on top of the elevator car."
+    },
+    {
+      "id": "building-construction-chapter-4-card-131",
+      "front": "Can elevator doors be pushed open at any time?",
+      "back": "No."
+    },
+    {
+      "id": "building-construction-chapter-4-card-132",
+      "front": "What do electric interlocks prevent in elevator systems?",
+      "back": "The car from moving when the car doors are open."
+    },
+    {
+      "id": "building-construction-chapter-4-card-133",
+      "front": "What happens if elevator doors are pushed open?",
+      "back": "A moving car immediately stops."
+    },
+    {
+      "id": "building-construction-chapter-4-card-134",
+      "front": "Who should attempt evacuation of passengers from a stalled elevator car?",
+      "back": "Only trained personnel."
+    },
+    {
+      "id": "building-construction-chapter-4-card-135",
+      "front": "What standard contains procedures for evacuating passengers from stalled elevator cars?",
+      "back": "ASME Standard A17.4, Guide for Emergency Personnel."
+    },
+    {
+      "id": "building-construction-chapter-4-card-138",
+      "front": "What do codes contain mandatory provisions for regarding elevators?",
+      "back": "The recall (Phase I operation) of all passenger elevators with vertical travel exceeding 25 feet (7.5 m)."
+    },
+    {
+      "id": "building-construction-chapter-4-card-139",
+      "front": "According to the International Fire Code (IFC), what can trigger Phase I elevator operation?",
+      "back": "Activation of automatic smoke detectors, activation of automatic sprinkler waterflow alarms, or activation of a manual keyed switch in the terminal floor lobby."
+    },
+    {
+      "id": "building-construction-chapter-4-card-140",
+      "front": "What is the purpose of Phase I elevator operation?",
+      "back": "To prevent civilians from being carried to the fire floor."
+    },
+    {
+      "id": "building-construction-chapter-4-card-141",
+      "front": "What does Phase I elevator operation automatically prevent?",
+      "back": "Cars from serving the fire floor."
+    },
+    {
+      "id": "building-construction-chapter-4-card-142",
+      "front": "Where does Phase I elevator operation recall elevator cars?",
+      "back": "To the terminal floor (generally the lobby) or another designated level if the alarm originated from the terminal floor."
+    },
+    {
+      "id": "building-construction-chapter-4-card-143",
+      "front": "What does Phase II elevator operation allow firefighters to do?",
+      "back": "Use the elevators after arriving on the scene."
+    },
+    {
+      "id": "building-construction-chapter-4-card-144",
+      "front": "What must all new elevators be equipped with according to model codes?",
+      "back": "Phase II operation."
+    },
+    {
+      "id": "building-construction-chapter-4-card-145",
+      "front": "How is Phase II elevator operation typically activated?",
+      "back": "By a three-position switch within the car that places the car in “fire service.”"
+    },
+    {
+      "id": "building-construction-chapter-4-card-146",
+      "front": "During Phase II operation, how are elevators operated?",
+      "back": "Essentially manually."
+    },
+    {
+      "id": "building-construction-chapter-4-card-147",
+      "front": "Which buttons remain operable during Phase II operation?",
+      "back": "The floor-select buttons within the car."
+    },
+    {
+      "id": "building-construction-chapter-4-card-148",
+      "front": "What happens to floor-call buttons on individual floors during Phase II operation?",
+      "back": "They become inoperable."
+    },
+    {
+      "id": "building-construction-chapter-4-card-149",
+      "front": "Why must operators push the “Door Open” button during Phase II operation?",
+      "back": "Because elevator doors do not open automatically in this mode."
+    },
+    {
+      "id": "building-construction-chapter-4-card-150",
+      "front": "What elevator safety feature is disabled during Phase II operation?",
+      "back": "The feature that prevents doors from closing if a person or smoke is detected in the doorway."
+    },
+    {
+      "id": "building-construction-chapter-4-card-151",
+      "front": "Why is the door safety feature disabled during Phase II operation?",
+      "back": "To allow doors to close and the car to move if the elevator inadvertently stops at a smoke-filled floor."
+    },
+    {
+      "id": "building-construction-chapter-4-card-152",
+      "front": "What happens to the emergency stop button during Phase II operation?",
+      "back": "It becomes operable, allowing firefighters to stop the car wherever it is located."
+    },
+    {
+      "id": "building-construction-chapter-4-card-153",
+      "front": "What hazards can vertical shafts and utility chases create in buildings?",
+      "back": "They can provide a path for smoke and fire travel."
+    },
+    {
+      "id": "building-construction-chapter-4-card-154",
+      "front": "What additional fire hazard do vertical shafts and utility chases present?",
+      "back": "They can serve as an area of origin for fires."
+    },
+    {
+      "id": "building-construction-chapter-4-card-155",
+      "front": "What is the purpose of a refuse chute?",
+      "back": "The gravity-aided removal of trash from upper floors of buildings."
+    },
+    {
+      "id": "building-construction-chapter-4-card-156",
+      "front": "Where are refuse and laundry chutes commonly found?",
+      "back": "Residential properties."
+    },
+    {
+      "id": "building-construction-chapter-4-card-157",
+      "front": "What feature do refuse chutes have on each floor?",
+      "back": "Openings on each floor."
+    },
+    {
+      "id": "building-construction-chapter-4-card-158",
+      "front": "Are plumbing pipes required to be in a fire-rated chase?",
+      "back": "No."
+    },
+    {
+      "id": "building-construction-chapter-4-card-159",
+      "front": "In what types of buildings do plumbing pipes commonly form pathways in walls?",
+      "back": "One- and two-story residential and small commercial buildings of wood-frame construction."
+    },
+    {
+      "id": "building-construction-chapter-4-card-160",
+      "front": "Why can plumbing pipe pathways in walls be dangerous during a fire?",
+      "back": "Because they can spread fire and smoke."
+    },
+    {
+      "id": "building-construction-chapter-4-card-161",
+      "front": "What capacity are duct detectors typically provided for?",
+      "back": "Fans with capacities exceeding 2,000 cubic feet per minute (60 m³/min)."
+    },
+    {
+      "id": "building-construction-chapter-4-card-162",
+      "front": "What do duct detectors do under fire conditions?",
+      "back": "They stop fans and minimize unwanted smoke movement."
+    },
+    {
+      "id": "building-construction-chapter-4-card-163",
+      "front": "What are systems that use ductwork to distribute conditioned air throughout a building commonly known as?",
+      "back": "Forced-air systems."
+    },
+    {
+      "id": "building-construction-chapter-4-card-164",
+      "front": "Why are forced-air systems important in fire protection?",
+      "back": "Because they provide pathways for the communication of heat and smoke through a building."
+    },
+    {
+      "id": "building-construction-chapter-4-card-165",
+      "front": "Why can duct penetrations through fire-rated assemblies be dangerous?",
+      "back": "Because they can destroy the integrity of the assembly."
+    },
+    {
+      "id": "building-construction-chapter-4-card-166",
+      "front": "What standard contains requirements affecting horizontal and vertical HVAC ducts that penetrate a fire-rated assembly or smoke barrier?",
+      "back": "NFPA 90A, Standard for the Installation of Air-Conditioning and Ventilating Systems."
+    },
+    {
+      "id": "building-construction-chapter-4-card-167",
+      "front": "Why does a forced-air HVAC system create concerns during a fire?",
+      "back": "Because it introduces vertical ducts and rooms that can spread smoke and fire throughout a building."
+    },
+    {
+      "id": "building-construction-chapter-4-card-168",
+      "front": "What do model codes and standards generally require for HVAC ducts?",
+      "back": "That HVAC ducts be enclosed in a fire-rated shaft enclosure."
+    },
+    {
+      "id": "building-construction-chapter-4-card-169",
+      "front": "What does NFPA 90A require for buildings four stories or fewer?",
+      "back": "A one-hour fire-rated shaft enclosure."
+    },
+    {
+      "id": "building-construction-chapter-4-card-170",
+      "front": "What does NFPA 90A require for buildings four stories or higher?",
+      "back": "A two-hour fire-rated shaft enclosure."
+    },
+    {
+      "id": "building-construction-chapter-4-card-171",
+      "front": "Why does this type of HVAC system use makeup air?",
+      "back": "To compensate for air removed from a space by exhaust fans."
+    },
+    {
+      "id": "building-construction-chapter-4-card-172",
+      "front": "How can makeup air circulate through a building?",
+      "back": "Through transom vents located above or within the entry doorway."
+    },
+    {
+      "id": "building-construction-chapter-4-card-173",
+      "front": "Why can circulation from makeup air systems be dangerous during a fire?",
+      "back": "Because it can spread fire and smoke into the compartment, even if the door is closed."
+    },
+    {
+      "id": "building-construction-chapter-4-card-174",
+      "front": "How does an HVAC system operating in smoke control mode remove smoke?",
+      "back": "By discharging smoke through the exhaust fan from the fire floor to the outside while returning air to the supply fan."
+    },
+    {
+      "id": "building-construction-chapter-4-card-175",
+      "front": "What does continued air supply to nonfire floors create in smoke control mode?",
+      "back": "A “pressure sandwich” of higher air pressure on floors above and below the fire floor."
+    },
+    {
+      "id": "building-construction-chapter-4-card-176",
+      "front": "What is the primary advantage of an automatic smoke control system?",
+      "back": "Relatively fast activation, even when occupants are absent or asleep."
+    },
+    {
+      "id": "building-construction-chapter-4-card-177",
+      "front": "What system elements must be coordinated for maximum benefit in automatic smoke control systems?",
+      "back": "Fire alarms, automatic sprinklers, and HVAC zones."
+    },
+    {
+      "id": "building-construction-chapter-4-card-178",
+      "front": "When a system has both automatic and manual smoke control capabilities, which operation takes priority?",
+      "back": "Manual operations."
+    },
+    {
+      "id": "building-construction-chapter-4-card-179",
+      "front": "What is one advantage of manual smoke control?",
+      "back": "Elimination of system disruption due to false alarms and more specific system control."
+    },
+    {
+      "id": "building-construction-chapter-4-card-180",
+      "front": "What is the primary disadvantage of manual smoke control operation?",
+      "back": "Slower activation compared to automatic operation."
+    },
+    {
+      "id": "building-construction-chapter-4-card-181",
+      "front": "When does manual smoke control activation usually occur?",
+      "back": "After the arrival of the fire department."
+    },
+    {
+      "id": "building-construction-chapter-4-card-182",
+      "front": "Why can delayed manual smoke control activation be dangerous?",
+      "back": "Because it may not occur until late in the fire’s development when lives are already in danger."
+    },
+    {
+      "id": "building-construction-chapter-4-card-191",
+      "front": "What does the single-injection pressurization system use?",
+      "back": "A fan to supply air to a single point in a stairwell."
+    },
+    {
+      "id": "building-construction-chapter-4-card-192",
+      "front": "What is a limitation of the single-injection pressurization system?",
+      "back": "If stairwell doors are opened near the air supply, most of the stairwell airflow is lost."
+    },
+    {
+      "id": "building-construction-chapter-4-card-193",
+      "front": "What do multiple-injection pressurization systems use?",
+      "back": "Several discharge points along an air supply shaft running parallel to the stairwell."
+    },
+    {
+      "id": "building-construction-chapter-4-card-194",
+      "front": "How is air discharged in a multiple-injection pressurization system?",
+      "back": "Into the stairwell from several points along the stairwell."
+    },
+    {
+      "id": "building-construction-chapter-4-card-195",
+      "front": "What advantage do multiple-injection pressurization systems provide?",
+      "back": "More uniform airflow in the stairwell and reduced airflow loss."
+    },
+    {
+      "id": "building-construction-chapter-4-card-196",
+      "front": "What standard indicates the requirements for pressurized stairwells?",
+      "back": "NFPA 92, Standard for Smoke-Control Systems."
+    },
+    {
+      "id": "building-construction-chapter-4-card-197",
+      "front": "What type of measurement does NFPA 92 include for pressurized stairwells?",
+      "back": "A minimum pressure difference measure to comply with the standard."
+    },
+    {
+      "id": "building-construction-chapter-4-card-198",
+      "front": "Why may a greater pressure difference be necessary in pressurized stairwells?",
+      "back": "To allow the opening of doors."
+    },
+    {
+      "id": "building-construction-chapter-4-card-199",
+      "front": "What voltage levels are generally used to distinguish low voltage and high voltage electrical equipment?",
+      "back": "Low voltage is 600 volts or less, while high voltage is above 600 volts."
+    },
+    {
+      "id": "building-construction-chapter-4-card-202",
+      "front": "Where are transformers generally located when they are inside a building?",
+      "back": "At or near grade."
+    },
+    {
+      "id": "building-construction-chapter-4-card-203",
+      "front": "Where may transformers also be located in high-rise buildings?",
+      "back": "On upper levels."
+    },
+    {
+      "id": "building-construction-chapter-4-card-204",
+      "front": "What may rooms or vaults containing electrical gear or transformers be protected with?",
+      "back": "Sprinklers if the gear or transformers are not protected by automatic sprinkler systems."
+    },
+    {
+      "id": "building-construction-chapter-4-card-205",
+      "front": "What fire-resistance rating is required if transformer rooms or vaults inside a building are not sprinkler protected?",
+      "back": "Three-hour fire-rated construction."
+    },
+    {
+      "id": "building-construction-chapter-4-card-206",
+      "front": "Why does the built-in cooling method of a transformer affect hazards during emergency response?",
+      "back": "Because transformers generate heat."
+    },
+    {
+      "id": "building-construction-chapter-4-card-207",
+      "front": "What are the two most common transformer cooling methods?",
+      "back": "Air and oil."
+    },
+    {
+      "id": "building-construction-chapter-4-card-208",
+      "front": "What voltage classifications can transformers have?",
+      "back": "High-voltage or low-voltage."
+    },
+    {
+      "id": "building-construction-chapter-4-card-209",
+      "front": "Why must transformer oil have dielectric (nonconducting) properties?",
+      "back": "Because the oil provides electrical insulation."
+    },
+    {
+      "id": "building-construction-chapter-4-card-210",
+      "front": "Why are older oil-filled transformers a significant hazard during emergencies?",
+      "back": "Because older transformer cooling oils can contain highly hazardous Polychlorinated Biphenyls (PCBs)."
+    },
+    {
+      "id": "building-construction-chapter-4-card-211",
+      "front": "What does PCB stand for?",
+      "back": "Polychlorinated Biphenyls."
+    },
+    {
+      "id": "building-construction-chapter-4-card-212",
+      "front": "Where should fuel storage generally be located in relation to a generator?",
+      "back": "Separately from the generator."
+    },
+    {
+      "id": "building-construction-chapter-4-card-213",
+      "front": "What exception allows fuel to be located in the same room or mounted directly on the generator?",
+      "back": "Codes generally limit the tank to 60 gallons (240 L) of diesel fuel."
+    },
+    {
+      "id": "building-construction-chapter-4-card-214",
+      "front": "How are day tanks often filled with fuel?",
+      "back": "Pumped directly from the main tank."
+    },
+    {
+      "id": "building-construction-chapter-4-card-215",
+      "front": "What are the two main types of fire suppression systems?",
+      "back": "Water-based suppression and special agent systems."
+    },
+    {
+      "id": "building-construction-chapter-4-card-216",
+      "front": "How do special agent systems differ from water-based systems?",
+      "back": "In extinguishing agent(s) and objective."
+    },
+    {
+      "id": "building-construction-chapter-4-card-217",
+      "front": "Why must special agent systems extinguish a fire to be considered successful?",
+      "back": "Because they are often designed to protect equipment, specialized materials, and contents that could be damaged if fire control or containment were the only objectives."
+    },
+    {
+      "id": "building-construction-chapter-4-card-218",
+      "front": "What types of systems may special agent systems include?",
+      "back": "Dry chemical systems, wet chemical systems, clean agent systems, CO₂ systems, and foam systems."
+    },
+    {
+      "id": "building-construction-chapter-4-card-219",
+      "front": "What NFPA standard governs sprinkler installation rules?",
+      "back": "NFPA 13, Standard for the Installation of Sprinkler Systems."
+    },
+    {
+      "id": "building-construction-chapter-4-card-220",
+      "front": "Since what year have sprinkler installation rules existed through NFPA committees?",
+      "back": "1896."
+    },
+    {
+      "id": "building-construction-chapter-4-card-221",
+      "front": "What are the four basic types of automatic sprinkler systems?",
+      "back": "Wet-pipe, dry-pipe, deluge, and preaction sprinkler systems."
+    },
+    {
+      "id": "building-construction-chapter-4-card-222",
+      "front": "What is a wet-pipe sprinkler system?",
+      "back": "A system continually charged with water under pressure."
+    },
+    {
+      "id": "building-construction-chapter-4-card-223",
+      "front": "What happens when a sprinkler activates in a wet-pipe system?",
+      "back": "Water discharges immediately from the activated sprinkler."
+    },
+    {
+      "id": "building-construction-chapter-4-card-224",
+      "front": "What is a dry-pipe sprinkler system?",
+      "back": "A system continually charged with compressed air."
+    },
+    {
+      "id": "building-construction-chapter-4-card-225",
+      "front": "What happens when a sprinkler activates in a dry-pipe system?",
+      "back": "Air is released, allowing the dry-pipe valve to open and charge the system with water."
+    },
+    {
+      "id": "building-construction-chapter-4-card-226",
+      "front": "Where are dry-pipe sprinkler systems commonly used?",
+      "back": "Areas with freezing temperatures."
+    },
+    {
+      "id": "building-construction-chapter-4-card-227",
+      "front": "What is a deluge sprinkler system?",
+      "back": "A system consisting of open sprinklers attached to unpressurized dry pipes."
+    },
+    {
+      "id": "building-construction-chapter-4-card-228",
+      "front": "What activates a deluge sprinkler system?",
+      "back": "A detection device in the protected area."
+    },
+    {
+      "id": "building-construction-chapter-4-card-229",
+      "front": "What is unique about sprinkler heads in a deluge system?",
+      "back": "They have no thermal sensitive device."
+    },
+    {
+      "id": "building-construction-chapter-4-card-230",
+      "front": "What is a preaction sprinkler system?",
+      "back": "A system similar to a dry system but continually charged with air that may or may not be under pressure."
+    },
+    {
+      "id": "building-construction-chapter-4-card-231",
+      "front": "When does a preaction sprinkler system operate?",
+      "back": "When a thermal sensitive device activates and one or more detection devices in the same area trigger the waterflow control valve to open."
+    },
+    {
+      "id": "building-construction-chapter-4-card-232",
+      "front": "What are three common types of stairs?",
+      "back": "Straight-run stairs, return stairs, and scissor stairs."
+    },
+    {
+      "id": "building-construction-chapter-4-card-233",
+      "front": "What are some requirements when stairs are part of the required means of egress?",
+      "back": "Fire-resistance ratings, exterior stair separation, safety features, and stair enclosure restrictions."
+    },
+    {
+      "id": "building-construction-chapter-4-card-234",
+      "front": "Where are smokeproof stair enclosures generally located?",
+      "back": "In buildings five stories or higher."
+    },
+    {
+      "id": "building-construction-chapter-4-card-235",
+      "front": "What is the difference between escalators and moving walkways?",
+      "back": "Escalators move people vertically between floors, while moving walkways move people horizontally or on slight inclines."
+    },
+    {
+      "id": "building-construction-chapter-4-card-236",
+      "front": "What are some differences between hydraulic elevators and traction elevators?",
+      "back": "Hydraulic elevators use fluid pressure and have height limitations, while traction elevators use cables/counterweights and are commonly used in high-rise buildings."
+    },
+    {
+      "id": "building-construction-chapter-4-card-237",
+      "front": "What are the types of elevator emergency exits?",
+      "back": "Top emergency exits, side emergency exits, and bottom emergency exits."
+    },
+    {
+      "id": "building-construction-chapter-4-card-238",
+      "front": "What are the functions of pipe chases in a building?",
+      "back": "To route plumbing and utility piping through the structure."
+    },
+    {
+      "id": "building-construction-chapter-4-card-239",
+      "front": "What are the main system components of an HVAC system?",
+      "back": "Fans, ducts, dampers, vents, filters, and air handling equipment."
+    },
+    {
+      "id": "building-construction-chapter-4-card-240",
+      "front": "What are some hazards of smoke and heat vents?",
+      "back": "Improper venting and smoke spread if not correctly designed or operated."
+    },
+    {
+      "id": "building-construction-chapter-4-card-241",
+      "front": "What are the two ways that photovoltaic systems can be set up?",
+      "back": "Grid-connected systems and stand-alone systems."
+    },
+    {
+      "id": "building-construction-chapter-4-card-242",
+      "front": "What are the hazards associated with photovoltaic systems?",
+      "back": "Electrical shock, energized components, and continued power generation during daylight."
+    },
+    {
+      "id": "building-construction-chapter-4-card-243",
+      "front": "What are the types of emergency backup power supplies?",
+      "back": "Emergency power systems and standby power systems."
+    },
+    {
+      "id": "building-construction-chapter-4-card-244",
+      "front": "What is an alternating current (AC) circuit?",
+      "back": "An electrical circuit in which the current can move through the circuit in both directions and the flow can be constantly reversing."
+    },
+    {
+      "id": "building-construction-chapter-4-card-245",
+      "front": "What is an arc?",
+      "back": "A high-temperature electric discharge between two points that is luminous."
+    },
+    {
+      "id": "building-construction-chapter-4-card-246",
+      "front": "What is an area of refuge?",
+      "back": "A place protected from fire in the normal means of egress where persons unable to use stairs can temporarily wait for instructions or assistance during evacuation."
+    },
+    {
+      "id": "building-construction-chapter-4-card-247",
+      "front": "What is a compensated system?",
+      "back": "A stairwell pressurization system that can modulate pressure in relation to the interior of the building or vent excess pressure."
+    },
+    {
+      "id": "building-construction-chapter-4-card-248",
+      "front": "What is a cooling tower?",
+      "back": "A rooftop or independent unit that ejects waste heat into the atmosphere to lower system temperature."
+    },
+    {
+      "id": "building-construction-chapter-4-card-249",
+      "front": "What is a cupola?",
+      "back": "A type of rooftop projection historically used for ventilation and lighting and now often added for aesthetics."
+    },
+    {
+      "id": "building-construction-chapter-4-card-250",
+      "front": "What is a dielectric material?",
+      "back": "A material that is a poor conductor of electricity and used to insulate energized electrical wires or equipment."
+    },
+    {
+      "id": "building-construction-chapter-4-card-251",
+      "front": "What is a fire damper?",
+      "back": "A device that automatically restricts airflow through part of an air-handling system."
+    },
+    {
+      "id": "building-construction-chapter-4-card-252",
+      "front": "What is a firefighter’s smoke control station (FSCS)?",
+      "back": "The interface between the smoke management system and fire response forces."
+    },
+    {
+      "id": "building-construction-chapter-4-card-253",
+      "front": "What is a hydronic system?",
+      "back": "A building heating and cooling system that uses water as the heat-transfer medium."
+    },
+    {
+      "id": "building-construction-chapter-4-card-254",
+      "front": "What is mushrooming?",
+      "back": "The tendency of heat, smoke, and other products of combustion to rise until they encounter a horizontal obstruction and then spread laterally."
+    },
+    {
+      "id": "building-construction-chapter-4-card-255",
+      "front": "What is overpressure?",
+      "back": "Air pressure above normal or atmospheric pressure."
+    },
+    {
+      "id": "building-construction-chapter-4-card-256",
+      "front": "What is passive smoke control?",
+      "back": "Smoke control strategies that use fixed nonpowered fire protection features."
+    },
+    {
+      "id": "building-construction-chapter-4-card-257",
+      "front": "What is recirculation?",
+      "back": "Movement of air back into a ventilation system after being ejected."
+    },
+    {
+      "id": "building-construction-chapter-4-card-258",
+      "front": "What is a shear wall?",
+      "back": "Wall panels braced against lateral loads that may be load bearing or non-load bearing."
+    },
+    {
+      "id": "building-construction-chapter-4-card-259",
+      "front": "What is smoke control?",
+      "back": "The strategic use of passive and active devices and systems to direct or stop smoke movement."
+    },
+    {
+      "id": "building-construction-chapter-4-card-260",
+      "front": "What is smoke control mode?",
+      "back": "A setting on an HVAC or fire alarm control unit that activates smoke control procedures."
+    },
+    {
+      "id": "building-construction-chapter-4-card-261",
+      "front": "What is a stationary storage battery system?",
+      "back": "A battery and electrical equipment system for a particular application."
+    }
+  ]
+}

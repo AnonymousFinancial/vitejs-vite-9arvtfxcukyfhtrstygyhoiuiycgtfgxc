@@ -1,0 +1,483 @@
+{
+  "id": "bfd-operations-manual-chapters-34-36",
+  "title": "Chapters 34-36",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapters 34-36",
+  "cards": [
+    {
+      "id": "bfd-om-chapters-34-36-001",
+      "front": "What is the purpose of the Post-Incident Operations guideline?",
+      "back": "To establish standardized procedures for post-incident actions that ensure responder safety, organizational accountability, and appropriate customer stabilization following emergency operations."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-002",
+      "front": "What activities are included in post-incident operations?",
+      "back": "Decontamination, personnel and equipment accountability, incident termination, after-action reviews, and customer stabilization."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-003",
+      "front": "To what incidents does the guideline apply?",
+      "back": "All incidents transitioning toward demobilization, including fire, EMS, hazardous materials, technical rescue, and special operations."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-004",
+      "front": "What is customer stabilization?",
+      "back": "Actions taken after emergency operations to reduce ongoing risk, disruption, and uncertainty for affected occupants or property representatives."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-005",
+      "front": "Should customer stabilization delay emergency operations?",
+      "back": "No, it shall not delay emergency operations or compromise responder safety."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-006",
+      "front": "What hazards should be confirmed mitigated during customer stabilization?",
+      "back": "Fire extension, carbon monoxide, structural instability, utility-related risks, and other secondary hazards."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-007",
+      "front": "What scene security actions may be part of customer stabilization?",
+      "back": "Boarding up doors or windows, securing utilities, and securing hazardous areas."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-008",
+      "front": "When may fire alarm or fire protection systems be reset?",
+      "back": "When appropriate and within departmental authority."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-009",
+      "front": "What agencies may need to be coordinated with after an incident?",
+      "back": "Fire Marshal's Office, law enforcement, Red Cross, disaster assistance agencies, and utility providers."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-010",
+      "front": "What information should affected occupants receive?",
+      "back": "Incident outcome, known hazards or restrictions, re-entry or evacuation status, and anticipated next steps."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-011",
+      "front": "What factors determine customer stabilization actions?",
+      "back": "Incident type, severity, and available resources."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-012",
+      "front": "When does incident termination begin?",
+      "back": "When Command determines hazards are controlled and operational objectives have been met."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-013",
+      "front": "What must Command ensure before terminating an incident?",
+      "back": "That post-incident actions are addressed and resources are released in an orderly manner."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-014",
+      "front": "What must companies confirm before returning to service?",
+      "back": "Staffing, PPE, tools, and equipment."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-015",
+      "front": "When is decontamination required?",
+      "back": "When personnel, PPE, tools, or apparatus are exposed to products of combustion, hazardous materials, bodily fluids, or other contaminants."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-016",
+      "front": "What determines the level of decontamination required?",
+      "back": "The hazard involved."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-017",
+      "front": "What should be done with contaminated PPE and equipment?",
+      "back": "It should be isolated, cleaned, or removed from service according to Policy A028."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-018",
+      "front": "When can apparatus be returned to service?",
+      "back": "After decontamination, post-incident recovery, and equipment readiness checks are complete."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-019",
+      "front": "What are the two types of after-action reviews?",
+      "back": "Tailboard Critiques and Post-Incident Analyses (PIA)."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-020",
+      "front": "What is a Tailboard Critique?",
+      "back": "A short informal on-scene discussion reviewing conditions, actions, communications, and outcomes."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-021",
+      "front": "What is the purpose of a Tailboard Critique?",
+      "back": "To capture immediate lessons learned."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-022",
+      "front": "What is a Post-Incident Analysis (PIA)?",
+      "back": "A structured review conducted according to Policy A025 to evaluate performance, safety, outcomes, and improvement opportunities."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-023",
+      "front": "What is the purpose of the Active Threat Incident guideline?",
+      "back": "To establish safe and effective procedures for responding to active attacks and credible threats of violence."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-024",
+      "front": "What response model is used during active threat incidents?",
+      "back": "An integrated law enforcement and fire department response utilizing Rescue Task Forces (RTFs)."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-025",
+      "front": "What is a Rescue Task Force (RTF)?",
+      "back": "A group of resources deployed to provide point-of-wound care to victims during an ongoing active attack threat."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-026",
+      "front": "What are the primary functions of an RTF?",
+      "back": "Treat, stabilize, and rapidly remove injured patients."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-027",
+      "front": "What protective equipment do RTFs operate in?",
+      "back": "Ballistic protective equipment under law enforcement protection."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-028",
+      "front": "What is the typical staffing of an RTF?",
+      "back": "Four or five personnel including at least two law enforcement officers and two or three fire department personnel."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-029",
+      "front": "Why are engine or truck company personnel used on RTFs?",
+      "back": "To allow medic crews to focus on treatment and transport."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-030",
+      "front": "What is a Hot Zone?",
+      "back": "An area with a known hazard or active threat that has not been cleared by law enforcement."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-031",
+      "front": "Can RTFs enter a Hot Zone?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-032",
+      "front": "What is a Warm Zone?",
+      "back": "An area cleared by law enforcement where the threat is minimal or mitigated."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-033",
+      "front": "What is the RTF mission in the Warm Zone?",
+      "back": "Victim care and extrication."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-034",
+      "front": "What is a Cold Zone?",
+      "back": "An area with little or no threat due to geography or law enforcement security."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-035",
+      "front": "What is a Contact Team?",
+      "back": "A law enforcement team assigned to locate and stop the active threat."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-036",
+      "front": "What is a Casualty Collection Point (CCP)?",
+      "back": "A law enforcement-secured location in the Warm Zone where RTFs begin treatment and triage."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-037",
+      "front": "Can there be multiple CCPs?",
+      "back": "Yes, depending on incident size and complexity."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-038",
+      "front": "What is a Casualty Exchange Point (CEP) or Ambulance Exchange Point (AEP)?",
+      "back": "A location where victims are transferred to transport resources."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-039",
+      "front": "How should fire personnel respond on arrival to an active threat incident?",
+      "back": "Stage at a safe distance while law enforcement mitigates the threat."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-040",
+      "front": "Who establishes Command for the fire department?",
+      "back": "The Battalion Chief."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-041",
+      "front": "What additional assignment should the Battalion Chief make?",
+      "back": "A Staging Group Supervisor."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-042",
+      "front": "What command structure should be established once law enforcement arrives?",
+      "back": "Unified Command."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-043",
+      "front": "Who directs the formation of RTFs?",
+      "back": "The Staging Group Supervisor."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-044",
+      "front": "How are RTFs identified?",
+      "back": "By assigned call signs such as Rescue Task Force 1 or Rescue Task Force 2."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-045",
+      "front": "What determines the number of RTFs needed?",
+      "back": "Victim count and geographic size of the incident."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-046",
+      "front": "What equipment is carried in tactical medical bags?",
+      "back": "Tourniquets, pressure bandages, wound-pack gauze, and chest seals."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-047",
+      "front": "What radio requirement exists for RTF personnel?",
+      "back": "Each member must have a portable radio."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-048",
+      "front": "What PPE is required for fire personnel on RTFs?",
+      "back": "Duty uniform, safety glasses, and bunker pants if wearing shorts."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-049",
+      "front": "What is the primary goal of the first RTF?",
+      "back": "Locate and stabilize patients."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-050",
+      "front": "What are the primary treatment priorities?",
+      "back": "Stopping major hemorrhage and addressing airway and breathing issues."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-051",
+      "front": "What is the purpose of a Med Boss?",
+      "back": "To coordinate triage and direct additional RTFs."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-052",
+      "front": "What is the Med Boss responsible for communicating?",
+      "back": "Patient counts and casualty evacuation coordination."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-053",
+      "front": "Why should patients be loaded quickly at the AEP?",
+      "back": "To reduce exposure of RTF and transport personnel."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-054",
+      "front": "Who provides security at the AEP?",
+      "back": "Law enforcement."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-055",
+      "front": "Why might RTFs be rotated?",
+      "back": "Due to exhaustion during large incidents."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-056",
+      "front": "What should an RTF do if the Warm Zone becomes a Hot Zone?",
+      "back": "Seek cover and concealment and determine whether evacuation is necessary."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-057",
+      "front": "What happens if an RTF member is injured?",
+      "back": "Immediate evacuation of that RTF occurs."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-058",
+      "front": "What is the purpose of the Civil Unrest guideline?",
+      "back": "To provide direction for fire department operations during riots, civil disturbances, and other hostile encounters."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-059",
+      "front": "Who has primary responsibility during civil unrest incidents?",
+      "back": "Law enforcement."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-060",
+      "front": "What command structure should be used during civil unrest incidents?",
+      "back": "Unified Command with law enforcement."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-061",
+      "front": "What should officers do when confronted with a potential civil unrest situation?",
+      "back": "Immediately notify Dispatch with the location, crowd size, and conditions."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-062",
+      "front": "Who does Dispatch notify after confirming civil unrest?",
+      "back": "The on-duty Battalion Chief and Fire Administration."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-063",
+      "front": "How should companies respond to assignments near civil unrest?",
+      "back": "Avoid the affected area whenever possible."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-064",
+      "front": "What should companies request when responding into an affected area?",
+      "back": "Law enforcement response."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-065",
+      "front": "How far from the scene should lights and sirens be shut off?",
+      "back": "At least three blocks away."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-066",
+      "front": "What must be confirmed before entering a civil unrest scene?",
+      "back": "That law enforcement has determined the scene is safe."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-067",
+      "front": "What should companies do after rendering service?",
+      "back": "Leave promptly."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-068",
+      "front": "What are the Battalion Chief's responsibilities during civil unrest?",
+      "back": "Ensure procedures are followed, return available companies to stations, and provide updates."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-069",
+      "front": "What should station personnel do if their station is in the disturbance area?",
+      "back": "Secure the station, close doors, and remain inside."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-070",
+      "front": "How should personnel ride in apparatus during civil unrest?",
+      "back": "With windows closed."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-071",
+      "front": "Should warning lights, sirens, and air horns be used in affected areas?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-072",
+      "front": "How should apparatus be positioned?",
+      "back": "At intersections when possible to allow rapid exit."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-073",
+      "front": "Can fire department personnel engage in crowd control?",
+      "back": "No, crowd control is a law enforcement function."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-074",
+      "front": "What should an officer do if conditions become unreasonably dangerous?",
+      "back": "Leave immediately and notify Dispatch."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-075",
+      "front": "What considerations may be used during major civil unrest?",
+      "back": "Law enforcement verification, escorts, apparatus relocation, and continual updates."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-076",
+      "front": "When may a station be abandoned?",
+      "back": "When firefighter or equipment safety cannot be assured."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-077",
+      "front": "Who may authorize abandoning a station?",
+      "back": "The ranking officer or Incident Commander after consultation with law enforcement."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-078",
+      "front": "Where do companies go after abandoning a station?",
+      "back": "The nearest safe fire station."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-079",
+      "front": "What items must be taken when abandoning a station?",
+      "back": "Portable radios and battery chargers."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-080",
+      "front": "What must be secured before abandoning a station?",
+      "back": "Doors, windows, lockers, and gates."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-081",
+      "front": "Can any member remain behind in an abandoned station?",
+      "back": "No, under no circumstances."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-082",
+      "front": "What is the top priority during firefighting operations in civil unrest?",
+      "back": "Life safety, including firefighter safety."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-083",
+      "front": "What should occur before firefighting operations begin?",
+      "back": "Law enforcement should secure the perimeter."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-084",
+      "front": "Which firefighting strategy is preferred during civil unrest?",
+      "back": "Defensive operations using master streams and exterior handlines."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-085",
+      "front": "What are the primary objectives during civil unrest fires?",
+      "back": "Control and containment."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-086",
+      "front": "When should roof operations or laddering be performed?",
+      "back": "Only when necessary for rescue of known occupants in imminent danger."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-087",
+      "front": "How should apparatus be positioned?",
+      "back": "To allow rapid evacuation."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-088",
+      "front": "If evacuation is ordered, what should crews do if possible?",
+      "back": "Retrieve equipment and shut down hydrants if safe."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-089",
+      "front": "What should happen if equipment cannot be retrieved safely?",
+      "back": "Leave it on the scene and evacuate."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-090",
+      "front": "Unless a life hazard exists, what attack mode is preferred?",
+      "back": "Exterior attack with master streams."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-091",
+      "front": "When should interior firefighting be performed?",
+      "back": "Only for rescue of known occupants facing imminent death or injury."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-092",
+      "front": "What should happen to fires with no exposure hazard during widespread unrest?",
+      "back": "They may be left to burn."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-093",
+      "front": "Should overhaul be performed after knockdown during civil unrest?",
+      "back": "No, the priority is exposure protection and moving on."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-094",
+      "front": "What should be removed from an abandoned apparatus?",
+      "back": "The radio microphone."
+    },
+    {
+      "id": "bfd-om-chapters-34-36-095",
+      "front": "What should Command monitor during prolonged unrest operations?",
+      "back": "The physical and mental condition of personnel."
+    }
+  ]
+}

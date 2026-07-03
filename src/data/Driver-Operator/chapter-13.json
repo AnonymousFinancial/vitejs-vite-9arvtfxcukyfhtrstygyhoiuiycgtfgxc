@@ -1,0 +1,503 @@
+{
+  "id": "chapter-13",
+  "title": "Chapter 13",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 13 - Foam Types and Systems",
+  "cards": [
+    {
+      "id": "c13-1",
+      "front": "Where can firefighters find additional information about foam agents and environmental effects?",
+      "back": "In manufacturer Safety Data Sheets (SDSs) and NFPA 1150."
+    },
+    {
+      "id": "c13-2",
+      "front": "What is a hazard associated with most foam concentrates?",
+      "back": "They are corrosive."
+    },
+    {
+      "id": "c13-3",
+      "front": "What should be done to prevent damage to equipment after using foam?",
+      "back": "Thoroughly flush and wash pumps, eductors, hoselines, and nozzles."
+    },
+    {
+      "id": "c13-4",
+      "front": "What are fluorosurfactants and why are they important in foam?",
+      "back": "They are synthetic chemical compounds that are central to foam’s ability to create heat-resistant blankets and flow rapidly."
+    },
+    {
+      "id": "c13-5",
+      "front": "What is the primary environmental concern with foam?",
+      "back": "Its effect on aquatic environments."
+    },
+    {
+      "id": "c13-6",
+      "front": "What happens during foam biodegradation?",
+      "back": "Bacteria decompose finished foam, consuming oxygen in the water."
+    },
+    {
+      "id": "c13-7",
+      "front": "Why can foam be harmful to aquatic life?",
+      "back": "It reduces oxygen levels in the water, which can destroy vegetation and aquatic life."
+    },
+    {
+      "id": "c13-8",
+      "front": "Why are PFC-containing foams environmentally persistent?",
+      "back": "They do not biodegrade easily due to strong fluorine-carbon bonds and can remain in the environment for long periods."
+    },
+    {
+      "id": "c13-9",
+      "front": "What is an encapsulator and how does it work?",
+      "back": "A fire suppression agent that cools fires and surrounds materials with water molecules, encapsulating fuel and rendering it nonflammable."
+    },
+    {
+      "id": "c13-10",
+      "front": "What are durable or gelling agents used for?",
+      "back": "Blocking seals, exposures, or aqueous firefighting gels."
+    },
+    {
+      "id": "c13-11",
+      "front": "How do durable (gelling) agents differ from Class A foam?",
+      "back": "They are water-absorbent polymers that form small bubbles filled with water and are more expensive than Class A foam."
+    },
+    {
+      "id": "c13-12",
+      "front": "What is the standard application ratio for durable agents when used as an extinguishing agent?",
+      "back": "1:100 (1% solution in water)."
+    },
+    {
+      "id": "c13-13",
+      "front": "What application ratio is used for durable agents when used on a fireline?",
+      "back": "1½%–2%."
+    },
+    {
+      "id": "c13-14",
+      "front": "What application ratio is used for durable agents in structure protection?",
+      "back": "2%–3%."
+    },
+    {
+      "id": "c13-15",
+      "front": "How long can durable agents provide protection and how can it be extended?",
+      "back": "They can adhere to surfaces for up to 24 hours and may be rehydrated with a fine water mist to extend protection for several days."
+    },
+    {
+      "id": "c13-16",
+      "front": "What is the purpose of foam concentrates and related additives?",
+      "back": "To increase the effectiveness of water in extinguishing fires or containing vapors."
+    },
+    {
+      "id": "c13-17",
+      "front": "What is proportioning in foam operations?",
+      "back": "Mixing the correct amount of foam concentrate with water."
+    },
+    {
+      "id": "c13-18",
+      "front": "What effect does introducing air into a foam solution have?",
+      "back": "It creates mechanical foam and increases the expansion ratio."
+    },
+    {
+      "id": "c13-19",
+      "front": "What are agents in foam operations?",
+      "back": "Products such as foam concentrates or explosive vapors that are added to water to increase effectiveness in extinguishing fires or containing vapors."
+    },
+    {
+      "id": "c13-20",
+      "front": "What do Class A foam formulas include and what is their purpose?",
+      "back": "Hydrocarbon surfactants that reduce surface tension, allowing better penetration and increased effectiveness."
+    },
+    {
+      "id": "c13-21",
+      "front": "What advantage does Class A foam provide when used with compressed air foam systems (CAFS)?",
+      "back": "Excellent insulation qualities."
+    },
+    {
+      "id": "c13-22",
+      "front": "What does a CAFS do in foam operations?",
+      "back": "Combines compressed air with small amounts of water and foam concentrate to create a usable foam agent."
+    },
+    {
+      "id": "c13-23",
+      "front": "What types of nozzles can be used with Class A foam, and which is most common?",
+      "back": "Fog nozzles (most common), aerating foam nozzles, and medium- and high-expansion devices, and solid stream nozzles"
+    },
+    {
+      "id": "c13-24",
+      "front": "How long can properly stored Class A foam concentrate last?",
+      "back": "Up to 20 years."
+    },
+    {
+      "id": "c13-25",
+      "front": "Why should personnel avoid direct skin contact with Class A foam concentrate?",
+      "back": "Because it is corrosive."
+    },
+    {
+      "id": "c13-26",
+      "front": "What application percentage is used for Class A foam in fire attack and overhaul with standard fog nozzles?",
+      "back": "0.2%–0.5%."
+    },
+    {
+      "id": "c13-27",
+      "front": "What application percentage is used for Class A foam in exposure protection with standard fog nozzles?",
+      "back": "0.5%–1.0%."
+    },
+    {
+      "id": "c13-28",
+      "front": "What application percentage is used for Class A foam with air-aspirating foam nozzles?",
+      "back": "0.3%–0.7%."
+    },
+    {
+      "id": "c13-29",
+      "front": "What application percentage is used for Class A foam with CAFS?",
+      "back": "0.2%–0.5%."
+    },
+    {
+      "id": "c13-30",
+      "front": "How does foam stability and performance compare between 0.5% and 1% concentrations with a standard fog nozzle?",
+      "back": "Foam is more stable at 1%, but using more than 0.5% may not increase firefighting performance."
+    },
+    {
+      "id": "c13-31",
+      "front": "What does the application rate refer to in foam operations?",
+      "back": "The minimum amount of foam solution applied per minute per square foot (or square meter) of fire."
+    },
+    {
+      "id": "c13-32",
+      "front": "Why is wet Class A foam used on areas that require maximum penetration?",
+      "back": "Because it is fluid and can soak into Class A materials better due to decreased viscosity."
+    },
+    {
+      "id": "c13-33",
+      "front": "Why is dry Class A foam used on vertical surfaces?",
+      "back": "Because it forms a blanket that adheres to the surface, allowing water more time to soak in."
+    },
+    {
+      "id": "c13-34",
+      "front": "What must foam do when applied to the surface of a fuel?",
+      "back": "Cling to and penetrate the surface of the fuel."
+    },
+    {
+      "id": "c13-35",
+      "front": "What does foam breakdown indicate in foam application?",
+      "back": "The release of water that wets the fuel and contributes to fire control."
+    },
+    {
+      "id": "c13-36",
+      "front": "What factors affect the breakdown of foam?",
+      "back": "Foam solution percentage, fire heat intensity, ambient air temperature, and wind conditions."
+    },
+    {
+      "id": "c13-37",
+      "front": "What types of fires is Class B foam used for?",
+      "back": "Fires involving flammable or combustible liquids and unignited vapor suppression."
+    },
+    {
+      "id": "c13-38",
+      "front": "What are the two main types of Class B foam concentrates?",
+      "back": "Synthetic-based and protein-based."
+    },
+    {
+      "id": "c13-39",
+      "front": "How long can Class B foam concentrates typically be stored?",
+      "back": "Approximately 10 years for protein-based and 20 to 25 years for synthetic foams."
+    },
+    {
+      "id": "c13-40",
+      "front": "Why should different Class B foam brands not be mixed for storage?",
+      "back": "Due to chemical incompatibility."
+    },
+    {
+      "id": "c13-41",
+      "front": "When can Class B foam concentrates be mixed without adverse effects?",
+      "back": "When they are the same type and manufactured to military specifications (MIL-Specs)."
+    },
+    {
+      "id": "c13-42",
+      "front": "What is the typical proportioning range for Class B foams?",
+      "back": "1%–6%."
+    },
+    {
+      "id": "c13-43",
+      "front": "What types of fuels are Class B foams formulated for?",
+      "back": "Hydrocarbon fuels and polar solvent fuels."
+    },
+    {
+      "id": "c13-44",
+      "front": "What are the typical concentration percentages for Class B foam?",
+      "back": "1% or 3% for hydrocarbon fuels and 3% or 6% for polar solvent fuels."
+    },
+    {
+      "id": "c13-45",
+      "front": "What does ATC or AR designation mean in foam concentrates?",
+      "back": "Alcohol Type Concentrate or Alcohol Resistant foam used for fighting polar solvent fires."
+    },
+    {
+      "id": "c13-46",
+      "front": "What are the four common methods of storing foam solutions?",
+      "back": "Pails, barrels, totes, and apparatus tanks."
+    },
+    {
+      "id": "c13-47",
+      "front": "What size are foam storage pails and what are their advantages?",
+      "back": "5-gallon (20 L) plastic pails that are not affected by corrosion and are easy to store on fire apparatus."
+    },
+    {
+      "id": "c13-48",
+      "front": "What is an important requirement for foam storage containers?",
+      "back": "They must remain airtight to prevent a skin from forming on the concentrate."
+    },
+    {
+      "id": "c13-49",
+      "front": "What size are foam storage barrels and how are they used?",
+      "back": "55-gallon (220 L) barrels used for bulk storage and transport."
+    },
+    {
+      "id": "c13-50",
+      "front": "What are totes used for in foam storage?",
+      "back": "Large-scale storage (275–330 gallons) for operations requiring large quantities of foam, such as ARFF, wildland, or industrial incidents."
+    },
+    {
+      "id": "c13-52",
+      "front": "What is a Venturi effect in foam proportioning?",
+      "back": "A vacuum created by water flowing across an orifice that draws foam concentrate into the water stream."
+    },
+    {
+      "id": "c13-53",
+      "front": "How does a pressurized proportioning device work?",
+      "back": "It injects foam concentrate into the water stream at a set ratio and higher pressure than the water flow."
+    },
+    {
+      "id": "c13-54",
+      "front": "What are the three basic principles of foam proportioning?",
+      "back": "The Venturi effect, pressurized injection, and mixing water and foam concentrate in a tank."
+    },
+    {
+      "id": "c13-55",
+      "front": "What principle do foam proportioners use to introduce foam concentrate into a water stream?",
+      "back": "The Venturi principle."
+    },
+    {
+      "id": "c13-56",
+      "front": "What are the two common types of foam proportioners?",
+      "back": "In-line foam eductors and self-educting foam nozzles."
+    },
+    {
+      "id": "c13-57",
+      "front": "What is the difference between an in-line foam eductor and a self-educting foam nozzle?",
+      "back": "An in-line eductor attaches to the hoseline or pump discharge, while a self-educting nozzle has the eductor built into the nozzle."
+    },
+    {
+      "id": "c13-58",
+      "front": "What is a variable-flow demand-type balanced pressure proportioner system?",
+      "back": "A system that uses a variable-speed foam concentrate pump to match foam flow with water demand."
+    },
+    {
+      "id": "c13-59",
+      "front": "What is an advantage of a variable-flow demand-type balanced pressure system?",
+      "back": "It automatically matches foam flow to demand and does not require product backflow to the concentrate tank."
+    },
+    {
+      "id": "c13-60",
+      "front": "What is batch mixing (dump-in method) in foam operations?",
+      "back": "Pouring a measured amount of foam concentrate directly into a water tank to create a foam solution."
+    },
+    {
+      "id": "c13-61",
+      "front": "Why is batch mixing impractical for Class A foam solutions?",
+      "back": "Because Class A foam does not retain foaming properties when mixed with water for more than 24 hours."
+    },
+    {
+      "id": "c13-62",
+      "front": "What advantage do regular ARFF foam concentrates have when mixed with water?",
+      "back": "They mix readily and remain suspended in the solution for an extended time."
+    },
+    {
+      "id": "c13-63",
+      "front": "What is the typical expansion ratio range for most fog nozzles using foam?",
+      "back": "2:1 to 4:1."
+    },
+    {
+      "id": "c13-64",
+      "front": "What expansion ratio do high-expansion foam generators typically produce?",
+      "back": "Between 200:1 and 1,000:1."
+    },
+    {
+      "id": "c13-65",
+      "front": "What is the typical pressure required at the eductor for foam operations?",
+      "back": "150 to 200 psi (1,035 to 1,380 kPa)."
+    },
+    {
+      "id": "c13-66",
+      "front": "What is the maximum allowable discharge pressure at the eductor?",
+      "back": "It must not exceed 70% of the eductor inlet pressure."
+    },
+    {
+      "id": "c13-67",
+      "front": "Where is information about foam hazards provided?",
+      "back": "In Safety Data Sheets (SDSs) and NFPA 1150."
+    },
+    {
+      "id": "c13-68",
+      "front": "What is decomposition in foam operations?",
+      "back": "The breakdown of foam that releases water, aiding in wetting and fire control."
+    },
+    {
+      "id": "c13-69",
+      "front": "What is a foam solution?",
+      "back": "A mixture of foam concentrate and water before air is added."
+    },
+    {
+      "id": "c13-70",
+      "front": "What factors influence the degree to which Class A foam expands?",
+      "back": "The amount of air introduced into the foam solution."
+    },
+    {
+      "id": "c13-71",
+      "front": "What does NFPA 11 state about low-, medium-, and high-expansion foams?",
+      "back": "It classifies foams based on their expansion ratios."
+    },
+    {
+      "id": "c13-72",
+      "front": "Where is Class A foam commonly applied?",
+      "back": "Structural, wildland, and deep-seated fires."
+    },
+    {
+      "id": "c13-73",
+      "front": "What type of fires are Class B foams used to suppress?",
+      "back": "Fires involving flammable and combustible liquids."
+    },
+    {
+      "id": "c13-74",
+      "front": "What is a protein-based foam?",
+      "back": "A foam derived from natural protein materials."
+    },
+    {
+      "id": "c13-75",
+      "front": "What variables affect a Class B foam application rate?",
+      "back": "Fuel type, hazard level, and manufacturer recommendations."
+    },
+    {
+      "id": "c13-76",
+      "front": "What is a compressed air foam system (CAFS)?",
+      "back": "A system that combines compressed air with water and foam concentrate to create foam."
+    },
+    {
+      "id": "c13-77",
+      "front": "How does an air-aspirating foam nozzle work?",
+      "back": "It draws air into the foam solution to create expanded foam."
+    },
+    {
+      "id": "c13-78",
+      "front": "How does a high-expansion foam generating device work?",
+      "back": "It uses mechanical blowers to produce foam with a high expansion ratio."
+    },
+    {
+      "id": "c13-79",
+      "front": "What should a D/O remember when operating a foam eductor?",
+      "back": "Follow manufacturer pressure requirements and avoid excessive back pressure."
+    },
+    {
+      "id": "c13-80",
+      "front": "What is aeration in foam?",
+      "back": "The introduction of air into a foam solution to create bubbles."
+    },
+    {
+      "id": "c13-81",
+      "front": "What is an air drop in fire operations?",
+      "back": "Dropping water, short-term fire retardant, or long-term retardant from aircraft."
+    },
+    {
+      "id": "c13-82",
+      "front": "What is Aqueous Film-Forming Foam (AFFF)?",
+      "back": "A foam that forms a vapor-sealing film over hydrocarbon fuels."
+    },
+    {
+      "id": "c13-83",
+      "front": "What is back pressure in foam systems?",
+      "back": "Pressure loss or gain created by changes in elevation between the nozzle and pump."
+    },
+    {
+      "id": "c13-84",
+      "front": "What is biodegradable in relation to foam?",
+      "back": "Capable of being broken down into harmless substances by microorganisms."
+    },
+    {
+      "id": "c13-85",
+      "front": "What is a Class A fire?",
+      "back": "Fires involving ordinary combustibles like wood, paper, cloth, and similar materials."
+    },
+    {
+      "id": "c13-86",
+      "front": "What is Class B fire?",
+      "back": "Fires involving flammable or combustible liquids and gases."
+    },
+    {
+      "id": "c13-87",
+      "front": "What is a Class D fire?",
+      "back": "Fires involving combustible metals."
+    },
+    {
+      "id": "c13-88",
+      "front": "What is a Class K fire?",
+      "back": "Fires involving cooking media such as oils and fats."
+    },
+    {
+      "id": "c13-89",
+      "front": "What is decomposition?",
+      "back": "A chemical change where a substance breaks down into simpler substances."
+    },
+    {
+      "id": "c13-90",
+      "front": "What is drain time in foam?",
+      "back": "The time it takes for water to drain from foam bubbles."
+    },
+    {
+      "id": "c13-91",
+      "front": "What is expansion ratio?",
+      "back": "The ratio of finished foam volume to the original solution volume."
+    },
+    {
+      "id": "c13-92",
+      "front": "What are finished foams?",
+      "back": "Foam after air has been introduced into the solution."
+    },
+    {
+      "id": "c13-93",
+      "front": "What are fluorine-free foams (FFFs)?",
+      "back": "Foams without fluorosurfactants that are more environmentally friendly."
+    },
+    {
+      "id": "c13-94",
+      "front": "What are fluoroprotein foams?",
+      "back": "Protein foams with added fluorosurfactants."
+    },
+    {
+      "id": "c13-95",
+      "front": "What is foam expansion?",
+      "back": "The result of adding air to a foam solution."
+    },
+    {
+      "id": "c13-96",
+      "front": "What is a foam proportioner?",
+      "back": "A device that injects the correct amount of foam concentrate into water."
+    },
+    {
+      "id": "c13-97",
+      "front": "What is induction in foam systems?",
+      "back": "Drawing foam concentrate into a water stream using vacuum."
+    },
+    {
+      "id": "c13-98",
+      "front": "What is injection in foam systems?",
+      "back": "Forcing foam concentrate into a water stream under pressure."
+    },
+    {
+      "id": "c13-99",
+      "front": "What is a mechanical blower in foam systems?",
+      "back": "A fan used to inject air into foam solution."
+    },
+    {
+      "id": "c13-100",
+      "front": "What is a pickup tube?",
+      "back": "A hose used to draw foam concentrate from a container into a proportioner."
+    }
+  ]
+}

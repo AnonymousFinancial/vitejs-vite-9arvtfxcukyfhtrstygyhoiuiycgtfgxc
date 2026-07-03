@@ -1,0 +1,858 @@
+{
+  "id": "chapter-3",
+  "title": "Chapter 3",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 3 - Positioning Pumping Apparatus",
+  "cards": [
+    {
+      "id": "c3-1",
+      "front": "How should the driver/operator position the apparatus at a scene?",
+      "back": "So it always has an exit and can be easily and quickly driven out."
+    },
+    {
+      "id": "c3-2",
+      "front": "What is the primary function of a fire department pumper?",
+      "back": "To provide water for fire streams or to support other pumpers or aerial apparatus."
+    },
+    {
+      "id": "c3-3",
+      "front": "What should fire departments include in their SOPs for pumping apparatus?",
+      "back": "General information on where pumping apparatus should be positioned at various emergencies."
+    },
+    {
+      "id": "c3-4",
+      "front": "What determines the most advantageous position for the attack pumper?",
+      "back": "Incident scene size-up."
+    },
+    {
+      "id": "c3-5",
+      "front": "What must the first-arriving apparatus observe to determine positioning?",
+      "back": "Conditions and department policy."
+    },
+    {
+      "id": "c3-6",
+      "front": "Who may set the scene for subsequent apparatus positioning?",
+      "back": "The Incident Commander (IC)."
+    },
+    {
+      "id": "c3-7",
+      "front": "What should the D/O ensure when positioning the apparatus under fire conditions?",
+      "back": "A safe position that provides the best tactical advantage and an exit route."
+    },
+    {
+      "id": "c3-8",
+      "front": "What factors influence apparatus positioning decisions?",
+      "back": "Size-up factors and local guidelines."
+    },
+    {
+      "id": "c3-9",
+      "front": "Why should the apparatus be pulled past the front of the structure when no fire is visible?",
+      "back": "To allow personnel to view three sides of the structure."
+    },
+    {
+      "id": "c3-10",
+      "front": "What must be considered when pulling past the structure?",
+      "back": "Whether it will block aerial apparatus access."
+    },
+    {
+      "id": "c3-11",
+      "front": "Why is access point selection important when parking the apparatus?",
+      "back": "It allows personnel efficient access to the structure for investigation."
+    },
+    {
+      "id": "c3-12",
+      "front": "When should the driver/operator remain with the apparatus?",
+      "back": "When connections for water supply or FDCs are needed, or to assist with hoselines, pump operation, or equipment distribution."
+    },
+    {
+      "id": "c3-13",
+      "front": "Who determines the best placement for first- and later-arriving pumpers?",
+      "back": "Local policies, the company officer, and the driver/operator (D/O)."
+    },
+    {
+      "id": "c3-14",
+      "front": "What helps the D/O make informed decisions about apparatus positioning?",
+      "back": "Preincident planning and district familiarization."
+    },
+    {
+      "id": "c3-15",
+      "front": "What is the first tactical priority at any incident scene?",
+      "back": "Life safety."
+    },
+    {
+      "id": "c3-16",
+      "front": "How should the apparatus be positioned in an obvious rescue situation?",
+      "back": "For the most efficient deployment of all necessary equipment."
+    },
+    {
+      "id": "c3-17",
+      "front": "How should apparatus be positioned when protecting exposures?",
+      "back": "So fire streams can be deployed to protect the exposures."
+    },
+    {
+      "id": "c3-18",
+      "front": "What should be considered when positioning for exposure protection?",
+      "back": "The apparatus as a potential exposure."
+    },
+    {
+      "id": "c3-19",
+      "front": "What hazards should be avoided when positioning apparatus for exposure protection?",
+      "back": "Falling debris, high radiant heat, burning embers, or other products of combustion."
+    },
+    {
+      "id": "c3-20",
+      "front": "What caution should be taken with modern diesel engines during regeneration?",
+      "back": "They produce high temperatures, so be aware of exhaust discharge and position to avoid injuries or fires."
+    },
+    {
+      "id": "c3-21",
+      "front": "What is an important consideration when positioning an attack pumper?",
+      "back": "Structural collapse potential."
+    },
+    {
+      "id": "c3-22",
+      "front": "What types of structures are more likely to experience sudden collapse?",
+      "back": "Structures with extensive fire involvement or those in poor condition before the incident."
+    },
+    {
+      "id": "c3-23",
+      "front": "What building characteristics increase collapse risk?",
+      "back": "Lightweight construction materials, faux facades, and parapets."
+    },
+    {
+      "id": "c3-24",
+      "front": "Why must personnel consider collapse potential when positioning apparatus?",
+      "back": "To maintain a safe distance and avoid being caught in a sudden collapse."
+    },
+    {
+      "id": "c3-25",
+      "front": "What do certain indicators help the IC decide regarding firefighter and apparatus safety?",
+      "back": "Whether to withdraw firefighters and apparatus from an area or building."
+    },
+    {
+      "id": "c3-26",
+      "front": "What type of building material presence is an indicator for possible withdrawal?",
+      "back": "Lightweight building materials."
+    },
+    {
+      "id": "c3-27",
+      "front": "How can reinforcement rods in a structure be identified as a collapse indicator?",
+      "back": "By ornamental stars or bolts showing on exterior walls."
+    },
+    {
+      "id": "c3-28",
+      "front": "What visible structural conditions indicate potential collapse risk?",
+      "back": "Bulging walls, traveling exterior cracks, and falling bricks."
+    },
+    {
+      "id": "c3-29",
+      "front": "Why is falling debris a major concern at fire scenes?",
+      "back": "It can be extremely dangerous to firefighters and damage apparatus and hoselines."
+    },
+    {
+      "id": "c3-30",
+      "front": "When should apparatus and personnel be protected from falling debris?",
+      "back": "When operating within 200 feet (60 m) of the base of a high-rise fire."
+    },
+    {
+      "id": "c3-31",
+      "front": "What types of debris pose a risk near high-rise fires?",
+      "back": "Falling glass and other debris."
+    },
+    {
+      "id": "c3-32",
+      "front": "Why are solar panels a hazard at fire scenes?",
+      "back": "They can pose a danger to personnel and apparatus."
+    },
+    {
+      "id": "c3-33",
+      "front": "What is important to know about solar panels during fire operations?",
+      "back": "They are always energized."
+    },
+    {
+      "id": "c3-34",
+      "front": "When is the attack pumper positioned closest to the structure in the inside/outside method?",
+      "back": "When the structure is fewer than five floors tall."
+    },
+    {
+      "id": "c3-35",
+      "front": "Where are aerial apparatus placed when the structure is fewer than five floors?",
+      "back": "Outboard of the pumper."
+    },
+    {
+      "id": "c3-36",
+      "front": "What is assumed about the aerial device in this positioning?",
+      "back": "It is long enough to reach over the pumper to the roof."
+    },
+    {
+      "id": "c3-37",
+      "front": "When does the attack pumper take the outside position?",
+      "back": "When the structure is five floors or more."
+    },
+    {
+      "id": "c3-38",
+      "front": "Why does the attack pumper take the outside position in taller structures?",
+      "back": "To allow the aerial apparatus maximum reach."
+    },
+    {
+      "id": "c3-39",
+      "front": "What may be necessary if a short distance cannot be maintained between a pumper and an aerial device?",
+      "back": "A relay or water shuttle operation."
+    },
+    {
+      "id": "c3-40",
+      "front": "Why might a relay or water shuttle be needed to support aerial operations?",
+      "back": "To provide the necessary flow for the aerial device’s elevated master stream."
+    },
+    {
+      "id": "c3-41",
+      "front": "Where should the pumper be positioned to efficiently supply a fire department connection (FDC)?",
+      "back": "As close as possible to the water source."
+    },
+    {
+      "id": "c3-42",
+      "front": "How is the best location for supplying an FDC typically determined?",
+      "back": "Through preincident planning."
+    },
+    {
+      "id": "c3-43",
+      "front": "What is the preferred type of hose for hydrant connections?",
+      "back": "Large-diameter hose."
+    },
+    {
+      "id": "c3-44",
+      "front": "What is the most common length for large-diameter hose?",
+      "back": "100 feet (30 m)."
+    },
+    {
+      "id": "c3-45",
+      "front": "When are shorter sections of large-diameter hose used?",
+      "back": "When the pumper is in close proximity to a hydrant."
+    },
+    {
+      "id": "c3-46",
+      "front": "What lengths are typical for shorter large-diameter hose sections?",
+      "back": "10 to 50 feet (3 to 15 m)."
+    },
+    {
+      "id": "c3-47",
+      "front": "Why must the distance between the apparatus and hydrant be judged from the hydrant?",
+      "back": "Because hydrants are located at different distances from curbs."
+    },
+    {
+      "id": "c3-48",
+      "front": "What should the driver/operator ensure about the hydrant before use?",
+      "back": "That it is fully dressed (all gates and valves are attached)."
+    },
+    {
+      "id": "c3-49",
+      "front": "Why is it important for the hydrant to be fully dressed?",
+      "back": "So the apparatus obtains maximum gallons-per-minute (gpm) output."
+    },
+    {
+      "id": "c3-50",
+      "front": "Where should the apparatus be positioned when using a side intake connection?",
+      "back": "Close to the curb with the intake a few feet short of being in line with the hydrant."
+    },
+    {
+      "id": "c3-51",
+      "front": "Why should the apparatus stop short of the hydrant?",
+      "back": "To allow the intake hose to curve slightly and prevent kinks."
+    },
+    {
+      "id": "c3-52",
+      "front": "Why are kinks in the intake hose a concern?",
+      "back": "They can drastically restrict flow."
+    },
+    {
+      "id": "c3-53",
+      "front": "How can kinking of the intake hose be minimized during connection?",
+      "back": "By putting a counterclockwise twist in the hose when making the connection."
+    },
+    {
+      "id": "c3-54",
+      "front": "Why is practice important when working with intake hose connections?",
+      "back": "To become proficient and determine the number of twists needed for a given hose length."
+    },
+    {
+      "id": "c3-55",
+      "front": "Where should personnel stand when opening hydrants?",
+      "back": "Behind the hydrant."
+    },
+    {
+      "id": "c3-56",
+      "front": "Why must personnel stand behind the hydrant when opening it?",
+      "back": "To prevent injury if a coupling or hydrant cap disconnects or fails."
+    },
+    {
+      "id": "c3-57",
+      "front": "What is tandem pumping?",
+      "back": "A form of relay pumping with pumpers positioned close together in the supply hose layout."
+    },
+    {
+      "id": "c3-58",
+      "front": "When may tandem pumping be needed?",
+      "back": "When pressures higher than a single engine can supply are required."
+    },
+    {
+      "id": "c3-59",
+      "front": "What systems may require tandem pumping due to high pressure needs?",
+      "back": "High-rise sprinkler or standpipe systems."
+    },
+    {
+      "id": "c3-60",
+      "front": "In what situation is tandem pumping used based on distance?",
+      "back": "When the attack pumper is a short distance from the water source but a great distance from the fire."
+    },
+    {
+      "id": "c3-61",
+      "front": "How far apart can apparatus be positioned in tandem pumping operations?",
+      "back": "Up to 300 feet (90 m)."
+    },
+    {
+      "id": "c3-62",
+      "front": "What is an important safety caution during tandem pumping?",
+      "back": "Do not exceed the maximum operating pressure recommended by the hose manufacturer."
+    },
+    {
+      "id": "c3-63",
+      "front": "What is dual pumping?",
+      "back": "Using one hydrant with sufficient capacity to supply two pumpers."
+    },
+    {
+      "id": "c3-64",
+      "front": "What does dual pumping increase or allow?",
+      "back": "It increases the number of total discharges or divides multiple discharges between two driver/operators (D/Os)."
+    },
+    {
+      "id": "c3-65",
+      "front": "When is dual pumping typically used instead of multiple hydrants?",
+      "back": "When using multiple hydrants is impossible or impractical to provide the needed discharges."
+    },
+    {
+      "id": "c3-66",
+      "front": "What advantage does dual pumping provide when supplying a second pumper?",
+      "back": "It allows a large-diameter hose (LDH) supply from the first pumper instead of a medium-diameter hose (MDH) or siamese connection."
+    },
+    {
+      "id": "c3-67",
+      "front": "Why is large-diameter hose (LDH) preferred in dual pumping operations?",
+      "back": "It provides better flow compared to medium-diameter hose (MDH) or siamese connections."
+    },
+    {
+      "id": "c3-68",
+      "front": "When is Level I staging applied?",
+      "back": "During the initial response of more than one fire department unit."
+    },
+    {
+      "id": "c3-69",
+      "front": "When is Level II staging used?",
+      "back": "When a large number of units are responding to an incident."
+    },
+    {
+      "id": "c3-70",
+      "front": "Who initiates Level II staging?",
+      "back": "The Incident Commander (IC) or Operations Section Chief."
+    },
+    {
+      "id": "c3-71",
+      "front": "When may Level I staging be implemented during an incident?",
+      "back": "When the first-arriving unit has no immediate orders for later-arriving apparatus."
+    },
+    {
+      "id": "c3-72",
+      "front": "How should incoming apparatus behave once Level I staging is ordered?",
+      "back": "They should not pass their last strategic advantage."
+    },
+    {
+      "id": "c3-73",
+      "front": "Where do units typically stage during Level I staging?",
+      "back": "Approximately one block away from the scene in their direction of travel."
+    },
+    {
+      "id": "c3-74",
+      "front": "Where do engine companies typically stage in Level I staging?",
+      "back": "Near a hydrant or water source."
+    },
+    {
+      "id": "c3-75",
+      "front": "What must driver/operators ensure while staged?",
+      "back": "That their position does not block access."
+    },
+    {
+      "id": "c3-76",
+      "front": "When is Level II staging implemented?",
+      "back": "When numerous units are responding, especially during mutual aid or multiple alarms."
+    },
+    {
+      "id": "c3-77",
+      "front": "Who designates staging areas in Level II staging?",
+      "back": "The Operations Section Chief (with direction from the IC)."
+    },
+    {
+      "id": "c3-78",
+      "front": "Where do units respond during Level II staging?",
+      "back": "Directly to the designated staging area."
+    },
+    {
+      "id": "c3-79",
+      "front": "What types of locations may be used as staging areas?",
+      "back": "Parking lots or other large open areas that are secure and free of civilian traffic."
+    },
+    {
+      "id": "c3-80",
+      "front": "Who may become the initial Staging Area Manager if the first-arriving officer becomes involved in the incident?",
+      "back": "The driver/operator (D/O)."
+    },
+    {
+      "id": "c3-81",
+      "front": "Who may replace the initial Staging Area Manager as the incident develops?",
+      "back": "A company officer or chief officer."
+    },
+    {
+      "id": "c3-82",
+      "front": "What is the responsibility of the Staging Area Manager regarding resources?",
+      "back": "To advise the Planning Section Chief or IC about the status of resource availability."
+    },
+    {
+      "id": "c3-83",
+      "front": "What should company officers do upon arrival at the staging area?",
+      "back": "Report to the Staging Area Manager."
+    },
+    {
+      "id": "c3-84",
+      "front": "What should apparatus do with emergency warning lights while in staging?",
+      "back": "Shut them off."
+    },
+    {
+      "id": "c3-85",
+      "front": "What must apparatus maintain while in staging?",
+      "back": "Readiness to deploy rapidly when requested."
+    },
+    {
+      "id": "c3-86",
+      "front": "What must companies do to ensure immediate deployment from staging?",
+      "back": "Stay on or in close proximity to their apparatus."
+    },
+    {
+      "id": "c3-87",
+      "front": "What is a base in fireground operations?",
+      "back": "An area from which large numbers of personnel and equipment may be deployed."
+    },
+    {
+      "id": "c3-88",
+      "front": "Where is a base typically located in relation to the incident?",
+      "back": "Outside the incident area."
+    },
+    {
+      "id": "c3-89",
+      "front": "What is the primary purpose of a base?",
+      "back": "To serve as the point where responding units report and receive initial orders for action."
+    },
+    {
+      "id": "c3-90",
+      "front": "What is the hot zone?",
+      "back": "The area closest to the incident site."
+    },
+    {
+      "id": "c3-91",
+      "front": "What other names are used for the hot zone?",
+      "back": "Restricted zone, exclusion zone, or red zone."
+    },
+    {
+      "id": "c3-92",
+      "front": "What is required for entry into the hot zone?",
+      "back": "Appropriate protective clothing, equipment, and safety precautions."
+    },
+    {
+      "id": "c3-93",
+      "front": "What is the warm zone?",
+      "back": "The area that abuts the hot zone and extends to the border of the cold zone."
+    },
+    {
+      "id": "c3-94",
+      "front": "What other names are used for the warm zone?",
+      "back": "Limited access zone or yellow zone."
+    },
+    {
+      "id": "c3-95",
+      "front": "Is special protective clothing always required in the warm zone?",
+      "back": "No, it may be entered briefly without special protection unless assigned a task requiring it."
+    },
+    {
+      "id": "c3-96",
+      "front": "What is the primary function of the warm zone?",
+      "back": "To support operations in the hot zone and decontaminate personnel and equipment."
+    },
+    {
+      "id": "c3-97",
+      "front": "Where does decontamination usually occur?",
+      "back": "In the decontamination corridor within the warm zone."
+    },
+    {
+      "id": "c3-98",
+      "front": "What is the cold zone?",
+      "back": "The area surrounding the warm zone where support functions are conducted."
+    },
+    {
+      "id": "c3-99",
+      "front": "What other names are used for the cold zone?",
+      "back": "Support zone or green zone."
+    },
+    {
+      "id": "c3-100",
+      "front": "Is special PPE required in the cold zone?",
+      "back": "No, it is considered a safe area."
+    },
+    {
+      "id": "c3-101",
+      "front": "What functions are located in the cold zone?",
+      "back": "Command post, staging area, and triage/treatment areas."
+    },
+    {
+      "id": "c3-102",
+      "front": "Where are apparatus typically staged?",
+      "back": "In the cold zone."
+    },
+    {
+      "id": "c3-103",
+      "front": "Why should apparatus avoid areas with large amounts of water during lightning conditions?",
+      "back": "Because water is an excellent conductor of electricity."
+    },
+    {
+      "id": "c3-104",
+      "front": "Does water attract lightning?",
+      "back": "No, but it conducts electricity very well."
+    },
+    {
+      "id": "c3-105",
+      "front": "Why should apparatus not be positioned near metal objects during lightning conditions?",
+      "back": "Because lightning can travel long distances through metals that conduct electricity."
+    },
+    {
+      "id": "c3-106",
+      "front": "What types of objects should be avoided when positioning apparatus during lightning conditions?",
+      "back": "Metal objects such as wiring, plumbing, or fencing."
+    },
+    {
+      "id": "c3-107",
+      "front": "Which NFPA standard is referenced for positioning for specific incidents?",
+      "back": "NFPA 1010 (2024)."
+    },
+    {
+      "id": "c3-108",
+      "front": "What types of incidents are most common on roadways?",
+      "back": "Traffic accidents and/or vehicle fires."
+    },
+    {
+      "id": "c3-109",
+      "front": "Why are roadway incidents dangerous for firefighters?",
+      "back": "Because they occur on highways or busy roadways."
+    },
+    {
+      "id": "c3-110",
+      "front": "What direction should apparatus avoid traveling on highways?",
+      "back": "Opposing the normal flow of traffic."
+    },
+    {
+      "id": "c3-111",
+      "front": "When is it acceptable for apparatus to travel against the flow of traffic?",
+      "back": "When police have closed the road to traffic."
+    },
+    {
+      "id": "c3-112",
+      "front": "Why should warning devices be used cautiously when responding on highways?",
+      "back": "They may confuse civilian drivers and slow the apparatus response."
+    },
+    {
+      "id": "c3-113",
+      "front": "What should be used to clear slow-moving traffic?",
+      "back": "Sirens."
+    },
+    {
+      "id": "c3-114",
+      "front": "What does the MUTCD recommend regarding emergency vehicle warning lights?",
+      "back": "They should be used as necessary to reach the incident, then reduced as much as possible once on scene."
+    },
+    {
+      "id": "c3-115",
+      "front": "Why should warning lights be reduced once on scene?",
+      "back": "To minimize confusion and interference with traffic."
+    },
+    {
+      "id": "c3-116",
+      "front": "Why should multiple apparatus not be parked on the same bridge span?",
+      "back": "Because the combined static load may exceed the span’s design limitations."
+    },
+    {
+      "id": "c3-117",
+      "front": "How should apparatus be positioned on a bridge when multiple units are operating?",
+      "back": "Stagger them in different traffic lanes without parking side-by-side."
+    },
+    {
+      "id": "c3-118",
+      "front": "How should responders treat railroad tracks during incidents?",
+      "back": "As live (active) at all times."
+    },
+    {
+      "id": "c3-119",
+      "front": "Why should emergency telephone numbers for railroads be kept available?",
+      "back": "To call and request support for stopping train activity during emergencies."
+    },
+    {
+      "id": "c3-120",
+      "front": "How long can it take for a fully loaded train to stop?",
+      "back": "One to two miles (1.5 to 3 km)."
+    },
+    {
+      "id": "c3-121",
+      "front": "Where should fire apparatus never be positioned at a railroad incident?",
+      "back": "On railroad tracks."
+    },
+    {
+      "id": "c3-122",
+      "front": "How far should apparatus be positioned from railroad tracks?",
+      "back": "At least 25 feet (8 m) away."
+    },
+    {
+      "id": "c3-123",
+      "front": "Why must apparatus maintain distance from railroad tracks?",
+      "back": "To avoid contact with passing trains or objects on railroad cars."
+    },
+    {
+      "id": "c3-124",
+      "front": "Where should railroad tracks be crossed during incidents?",
+      "back": "Only at designated crossing points."
+    },
+    {
+      "id": "c3-125",
+      "front": "Why should tracks only be crossed at designated points?",
+      "back": "To avoid becoming high-centered on the tracks."
+    },
+    {
+      "id": "c3-126",
+      "front": "On which side of the track should apparatus be parked?",
+      "back": "On the same side as the incident."
+    },
+    {
+      "id": "c3-127",
+      "front": "Why should apparatus be parked on the same side of the track as the incident?",
+      "back": "To avoid stretching hoselines across tracks and repeated crossings by firefighters."
+    },
+    {
+      "id": "c3-128",
+      "front": "What must be done if a hoseline must be stretched across railroad tracks?",
+      "back": "Notify the rail company to confirm that rail traffic has been halted."
+    },
+    {
+      "id": "c3-129",
+      "front": "When should the possibility of hazardous materials involvement be considered?",
+      "back": "During every response to a transportation incident."
+    },
+    {
+      "id": "c3-130",
+      "front": "What information should be requested at a hazardous materials incident?",
+      "back": "Wind speed and direction."
+    },
+    {
+      "id": "c3-131",
+      "front": "From what direction should responders approach a hazardous materials scene?",
+      "back": "Upwind and uphill."
+    },
+    {
+      "id": "c3-132",
+      "front": "Where should apparatus be positioned at a hazardous materials incident?",
+      "back": "Outside of the initial isolation zone."
+    },
+    {
+      "id": "c3-133",
+      "front": "What guidelines should be followed for positioning at a hazardous materials incident?",
+      "back": "AHJ standard operating procedures (SOPs)."
+    },
+    {
+      "id": "c3-134",
+      "front": "Where should apparatus NOT be positioned during storage tank fires?",
+      "back": "Inside the dike surrounding the tank(s)."
+    },
+    {
+      "id": "c3-135",
+      "front": "Where should apparatus typically be positioned at storage tank fires?",
+      "back": "Outside the dike walls."
+    },
+    {
+      "id": "c3-136",
+      "front": "When may apparatus be positioned on top of the dike?",
+      "back": "When the roadway is built on top of the dike."
+    },
+    {
+      "id": "c3-137",
+      "front": "What must be done if apparatus is positioned on top of a dike?",
+      "back": "Continuously monitor the condition of the dike."
+    },
+    {
+      "id": "c3-138",
+      "front": "Why should apparatus be positioned uphill when operating at incidents involving hazardous or flammable liquids?",
+      "back": "To prevent hazardous liquids from flowing under the apparatus."
+    },
+    {
+      "id": "c3-139",
+      "front": "Why is an uphill position beneficial at vehicle fires?",
+      "back": "It protects the apparatus from burning fuel that may leak from the vehicle."
+    },
+    {
+      "id": "c3-140",
+      "front": "What is the exception to the uphill positioning rule?",
+      "back": "Wildland fires."
+    },
+    {
+      "id": "c3-141",
+      "front": "Where should apparatus and personnel be positioned at wildland fires?",
+      "back": "Downhill of the main body of fire."
+    },
+    {
+      "id": "c3-142",
+      "front": "Why should apparatus be positioned downhill in wildland fires?",
+      "back": "Because wildland fires move uphill faster than on flat terrain or downhill."
+    },
+    {
+      "id": "c3-143",
+      "front": "What must the driver/operator monitor to avoid exposure to hazardous materials?",
+      "back": "The movement of smoke and other hazardous materials."
+    },
+    {
+      "id": "c3-144",
+      "front": "What type of exposure should be avoided by monitoring smoke and hazards?",
+      "back": "Dangerous contaminants."
+    },
+    {
+      "id": "c3-145",
+      "front": "What is a relay?",
+      "back": "Use of two or more pumpers to move water distances that would require excessive pressure if only one pumper were used, or to shuttle water between a source and the scene."
+    },
+    {
+      "id": "c3-146",
+      "front": "What is a siamese appliance?",
+      "back": "A hose appliance that has two or more female inlets and a single male outlet, often with hinged gates to prevent water from being discharged through an open inlet."
+    },
+    {
+      "id": "c3-147",
+      "front": "What is size-up?",
+      "back": "Ongoing evaluation of influential factors at the scene of an incident."
+    },
+    {
+      "id": "c3-148",
+      "front": "What is staging?",
+      "back": "A standardized process or procedure by which available resources responding to a fire or other emergency incident are held in reserve at a location away from the incident while awaiting assignment."
+    },
+    {
+      "id": "c3-149",
+      "front": "What is a staging area manager?",
+      "back": "The company officer of the first-arriving company at the staging area who takes command of the area and communicates available resources and resource needs."
+    },
+    {
+      "id": "c3-150",
+      "front": "What is a standpipe system?",
+      "back": "A wet or dry system of pipes in a building that allows firefighters or occupants to connect hoses on different levels for fire fighting operations."
+    },
+    {
+      "id": "c3-151",
+      "front": "What is a draft?",
+      "back": "The process of acquiring water from a static source and transferring it into a pump by atmospheric pressure."
+    },
+    {
+      "id": "c3-152",
+      "front": "What is a fire department connection (FDC)?",
+      "back": "The point at which the fire department can connect to a sprinkler or standpipe system to boost water pressure and flow."
+    },
+    {
+      "id": "c3-153",
+      "front": "What is friction loss?",
+      "back": "The part of total pressure lost as water moves through hose or pipe due to turbulence and roughness of the hose or pipe interior."
+    },
+    {
+      "id": "c3-154",
+      "front": "What are hazard-control zones?",
+      "back": "Barriers surrounding a designated area at emergency scenes intended to limit people not trained to hazardous-material operations from entering. They include hot, warm, and cold zones."
+    },
+    {
+      "id": "c3-155",
+      "front": "What is the incident commander (IC)?",
+      "back": "The person in charge of the incident command system and responsible for management of all incident operations during an emergency."
+    },
+    {
+      "id": "c3-156",
+      "front": "What is the initial isolation zone?",
+      "back": "A circular zone with a radius equivalent to the initial isolation distance where people may be exposed to dangerous concentrations."
+    },
+    {
+      "id": "c3-157",
+      "front": "What is static water supply?",
+      "back": "Supply of water at rest that does not provide a pressure head for fire suppression but may be used as a suction source."
+    },
+    {
+      "id": "c3-158",
+      "front": "What is an intake hose?",
+      "back": "A hose used to connect a fire department pumper or portable pump to a nearby water source."
+    },
+    {
+      "id": "c3-159",
+      "front": "What is a master stream?",
+      "back": "A large-caliber water stream usually supplied by combining two or more hoselines into a manifold or fixed piping that delivers 350 gpm or more."
+    },
+    {
+      "id": "c3-160",
+      "front": "What does mitigate mean?",
+      "back": "To cause to become less harsh or hostile; to make less severe, intense, or painful; to alleviate."
+    },
+    {
+      "id": "c3-161",
+      "front": "What is a monitor appliance?",
+      "back": "A master stream appliance whose stream direction can be changed while water is being discharged."
+    },
+    {
+      "id": "c3-162",
+      "front": "What is OSHA?",
+      "back": "The U.S. federal agency that develops and enforces standards and regulations for occupational safety in the workplace."
+    },
+    {
+      "id": "c3-163",
+      "front": "What is a preconnect?",
+      "back": "A hose connected to a discharge when the hose is loaded; a soft-sleeve intake hose; or a hard suction/discharge hose carried connected to a pump and ready for use."
+    },
+    {
+      "id": "c3-164",
+      "front": "What is preincident planning?",
+      "back": "Planning in advance to manage an incident at a particular location or a particular type of incident before an incident occurs."
+    },
+    {
+      "id": "c3-165",
+      "front": "What is an access hole?",
+      "back": "A hole a person may enter to gain access to an underground or enclosed structure."
+    },
+    {
+      "id": "c3-166",
+      "front": "What is cavitation?",
+      "back": "A condition in which vacuum pockets form due to localized regions of low pressure at the pump impeller, causing vibration and loss of efficiency."
+    },
+    {
+      "id": "c3-167",
+      "front": "What is a cistern?",
+      "back": "A water storage receptacle usually underground and supplied by a well or rainwater runoff."
+    },
+    {
+      "id": "c3-168",
+      "front": "What is a collapse zone?",
+      "back": "An area beneath a wall that is likely to land if it loses structural integrity."
+    },
+    {
+      "id": "c3-169",
+      "front": "What is decontamination?",
+      "back": "The process of removing a hazardous foreign substance from a person, clothing, or area."
+    },
+    {
+      "id": "c3-170",
+      "front": "What is a decontamination corridor?",
+      "back": "An area where decontamination is conducted."
+    }
+  ]
+}

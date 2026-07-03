@@ -1,0 +1,213 @@
+{
+  "id": "bfd-operations-manual-chapter-18",
+  "title": "Chapter 18 - Fire Department Connections (FDC)",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 18 - Fire Department Connections (FDC)",
+  "cards": [
+    {
+      "id": "bfd-om-c18-001",
+      "front": "What is the purpose of the Fire Department Connection (FDC) guideline?",
+      "back": "The purpose of the FDC guideline is to establish standardized procedures for connecting to and supplying a Fire Department Connection during emergency operations."
+    },
+    {
+      "id": "bfd-om-c18-002",
+      "front": "Why are FDC procedures important?",
+      "back": "They ensure consistent, accurate, and safe practices that support building fire protection systems, including sprinklers and standpipes."
+    },
+    {
+      "id": "bfd-om-c18-003",
+      "front": "What is a fire sprinkler system?",
+      "back": "A fire sprinkler system is an NFPA 13-compliant fire protection system designed to automatically discharge water when activated by heat to control or suppress fire conditions."
+    },
+    {
+      "id": "bfd-om-c18-004",
+      "front": "What is a standpipe system?",
+      "back": "A standpipe system is an NFPA 14-compliant fire protection system designed to support interior fire department hose operations through hose outlets located within the building."
+    },
+    {
+      "id": "bfd-om-c18-005",
+      "front": "What is a Fire Department Connection (FDC)?",
+      "back": "A Fire Department Connection is a dedicated inlet that allows the fire department to supply an external water source to a building’s sprinkler system, standpipe system, or both."
+    },
+    {
+      "id": "bfd-om-c18-006",
+      "front": "What type of FDC does Bryan Fire Department utilize?",
+      "back": "Bryan Fire Department utilizes a clappered Siamese FDC with 2½-inch female swivel inlets."
+    },
+    {
+      "id": "bfd-om-c18-007",
+      "front": "Why does Bryan continue to use the 2½-inch Siamese configuration?",
+      "back": "Because of its flexibility in overcoming obstacles and the higher pressures associated with jacketed hose."
+    },
+    {
+      "id": "bfd-om-c18-008",
+      "front": "What local code requirement helps firefighters locate the FDC?",
+      "back": "An outdoor-rated horn/strobe installed near the FDC serves as an exterior fire alarm notification appliance."
+    },
+    {
+      "id": "bfd-om-c18-009",
+      "front": "What is the purpose of the horn/strobe near the FDC?",
+      "back": "Its purpose is to assist fire department personnel in locating the FDC during emergency operations."
+    },
+    {
+      "id": "bfd-om-c18-010",
+      "front": "Why is pumping an FDC important?",
+      "back": "Pumping an FDC supplements or replaces a building’s fire protection water supply by providing additional pressure and flow."
+    },
+    {
+      "id": "bfd-om-c18-011",
+      "front": "When may fire department pumping become the primary water source?",
+      "back": "When the building fire pump or water supply is inadequate or out of service."
+    },
+    {
+      "id": "bfd-om-c18-012",
+      "front": "What feature may resemble an FDC but should not be used for supply operations?",
+      "back": "The fire pump test header may resemble an FDC but is identified by male hose threads and a dedicated control valve."
+    },
+    {
+      "id": "bfd-om-c18-013",
+      "front": "What should firefighters do before connecting to an FDC?",
+      "back": "They should perform a visual inspection to identify debris, obstructions, or foreign objects that could restrict flow."
+    },
+    {
+      "id": "bfd-om-c18-014",
+      "front": "Why are Knox locking caps important?",
+      "back": "Knox locking caps are required on new FDC installations to help secure the system."
+    },
+    {
+      "id": "bfd-om-c18-015",
+      "front": "What is the first-arriving engine's responsibility regarding the FDC?",
+      "back": "The first-arriving engine should identify the location of the FDC and, if necessary, assign incoming units to locate and connect to it."
+    },
+    {
+      "id": "bfd-om-c18-016",
+      "front": "How many FDC inlets should be used when possible?",
+      "back": "All available FDC inlets should be used whenever possible."
+    },
+    {
+      "id": "bfd-om-c18-017",
+      "front": "When may one inlet be charged before connecting the second line?",
+      "back": "On clappered Siamese connections, one inlet may be charged if the caps have been removed and the unused inlet is attended or connected prior to charging."
+    },
+    {
+      "id": "bfd-om-c18-018",
+      "front": "What must be established before charging an FDC?",
+      "back": "A dedicated water supply must be established before charging the FDC."
+    },
+    {
+      "id": "bfd-om-c18-019",
+      "front": "What pressure should be considered the practical upper limit when system information is unavailable?",
+      "back": "200 psi should be considered the practical upper limit unless otherwise directed by Command."
+    },
+    {
+      "id": "bfd-om-c18-020",
+      "front": "What should be considered when separate FDCs serve standpipe and sprinkler systems?",
+      "back": "A separate engine company should be assigned to supply each system."
+    },
+    {
+      "id": "bfd-om-c18-021",
+      "front": "How can pump operators prevent apparatus overheating during extended pumping operations?",
+      "back": "By cracking open a discharge valve to allow continuous water circulation."
+    },
+    {
+      "id": "bfd-om-c18-022",
+      "front": "What are standpipe systems designed to support?",
+      "back": "Standpipe systems are designed to support interior fire department hose operations."
+    },
+    {
+      "id": "bfd-om-c18-023",
+      "front": "Why do standpipe systems typically require higher pressures?",
+      "back": "Because additional pressure is needed to overcome elevation and friction loss."
+    },
+    {
+      "id": "bfd-om-c18-024",
+      "front": "When should the building fire pump be given priority?",
+      "back": "When it is functioning properly and providing adequate pressure and flow."
+    },
+    {
+      "id": "bfd-om-c18-025",
+      "front": "When should the fire department pump the FDC for a standpipe system?",
+      "back": "When system pressure or flow is inadequate to support operations."
+    },
+    {
+      "id": "bfd-om-c18-026",
+      "front": "What may fire department pumping accomplish for a standpipe system?",
+      "back": "It may supplement the building fire pump or serve as the primary water supply when necessary."
+    },
+    {
+      "id": "bfd-om-c18-027",
+      "front": "What must pump operators monitor during standpipe operations?",
+      "back": "They must monitor intake and discharge pressures and adjust pump output as needed."
+    },
+    {
+      "id": "bfd-om-c18-028",
+      "front": "What factors influence standpipe engine pressure calculations?",
+      "back": "Building height, system performance, and interior crew needs."
+    },
+    {
+      "id": "bfd-om-c18-029",
+      "front": "What are sprinkler systems designed to do?",
+      "back": "Sprinkler systems are designed for automatic fire control."
+    },
+    {
+      "id": "bfd-om-c18-030",
+      "front": "Do sprinkler systems generally operate at higher or lower pressures than standpipe systems?",
+      "back": "Sprinkler systems generally operate at lower pressures than standpipe systems."
+    },
+    {
+      "id": "bfd-om-c18-031",
+      "front": "What factors determine how many sprinkler heads a single engine company can support?",
+      "back": "Available water supply, residual pressure, fire conditions, and operational needs."
+    },
+    {
+      "id": "bfd-om-c18-032",
+      "front": "When should Command request additional pumping resources for sprinkler systems?",
+      "back": "When demand exceeds the capability of a single engine company."
+    },
+    {
+      "id": "bfd-om-c18-033",
+      "front": "What standard pressure should generally be maintained in a sprinkler system?",
+      "back": "150 psi unless building signage indicates a higher pressure is required."
+    },
+    {
+      "id": "bfd-om-c18-034",
+      "front": "When should a sprinkler system not be charged?",
+      "back": "A sprinkler system should not be charged if it is not flowing unless ordered by Command."
+    },
+    {
+      "id": "bfd-om-c18-035",
+      "front": "When should firefighters support a sprinkler system as soon as possible?",
+      "back": "When signs of system activation exist, such as a sounding water gong, activated horn/strobe, or visible water flow."
+    },
+    {
+      "id": "bfd-om-c18-036",
+      "front": "Should interior attack or rescue be delayed while establishing FDC supply?",
+      "back": "No. Interior attack and rescue should occur simultaneously with FDC operations."
+    },
+    {
+      "id": "bfd-om-c18-037",
+      "front": "When should an FDC connection be disconnected?",
+      "back": "Only after Command confirms that fire suppression and overhaul are complete."
+    },
+    {
+      "id": "bfd-om-c18-038",
+      "front": "What should firefighters do if the FDC is missing, blocked, or inoperable?",
+      "back": "Immediately notify Command and establish an alternate water supply."
+    },
+    {
+      "id": "bfd-om-c18-039",
+      "front": "What alternate water supply option can be used through the standpipe hose outlet?",
+      "back": "A 3-inch supply line can be stretched into the building and connected directly to the standpipe hose outlet."
+    },
+    {
+      "id": "bfd-om-c18-040",
+      "front": "What alternate water supply option can be used for upper-floor access?",
+      "back": "A 3-inch supply line can be stretched up a stairwell to support operations."
+    },
+    {
+      "id": "bfd-om-c18-041",
+      "front": "What alternate exterior standpipe option may be available?",
+      "back": "An aerial apparatus may be used to provide an exterior standpipe option."
+    }
+  ]
+}

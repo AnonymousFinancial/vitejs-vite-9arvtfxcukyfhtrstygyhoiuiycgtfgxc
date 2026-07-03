@@ -1,0 +1,233 @@
+{
+  "id": "bfd-operations-manual-chapter-9",
+  "title": "Chapter 9 - High Life Hazards",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 9 - High Life Hazards",
+  "cards": [
+    {
+      "id": "bfd-om-c09-001",
+      "front": "Purpose of High Life Hazard guideline",
+      "back": "Establish operational procedures for incidents in High Life Hazard occupancies."
+    },
+    {
+      "id": "bfd-om-c09-002",
+      "front": "Examples of High Life Hazard occupancies",
+      "back": "Churches, hospitals, large apartment complexes, hotels/motels, schools, and nursing homes."
+    },
+    {
+      "id": "bfd-om-c09-003",
+      "front": "Why are High Life Hazard occupancies dangerous?",
+      "back": "Large occupant loads, limited mobility, and complex evacuation challenges."
+    },
+    {
+      "id": "bfd-om-c09-004",
+      "front": "Four strategic objectives",
+      "back": "Life Safety & Victim Protection; Occupant Movement & Accountability; Fire Control & Route Protection; System Support & Tenability."
+    },
+    {
+      "id": "bfd-om-c09-005",
+      "front": "Life Safety objective",
+      "back": "Locate, protect, and remove occupants through rescue, evacuation, or relocation."
+    },
+    {
+      "id": "bfd-om-c09-006",
+      "front": "Occupant Movement objective",
+      "back": "Manage evacuation, relocation, or shelter-in-place while maintaining accountability."
+    },
+    {
+      "id": "bfd-om-c09-007",
+      "front": "Fire Control objective",
+      "back": "Confine the fire to protect evacuation routes, areas of refuge, and firefighter access."
+    },
+    {
+      "id": "bfd-om-c09-008",
+      "front": "System Support objective",
+      "back": "Ensure sprinkler and standpipe systems operate and maintain tenable conditions."
+    },
+    {
+      "id": "bfd-om-c09-009",
+      "front": "Areas that must remain tenable",
+      "back": "Hallways, stairwells, and adjoining compartments."
+    },
+    {
+      "id": "bfd-om-c09-010",
+      "front": "Initial Command actions",
+      "back": "Establish Command, provide an initial radio report, and conduct a 360° size-up when feasible."
+    },
+    {
+      "id": "bfd-om-c09-011",
+      "front": "Reconnaissance focus",
+      "back": "Occupant locations and fire conditions."
+    },
+    {
+      "id": "bfd-om-c09-012",
+      "front": "Who assists with accountability?",
+      "back": "Facility staff or management."
+    },
+    {
+      "id": "bfd-om-c09-013",
+      "front": "Fireground functions to coordinate",
+      "back": "Fire attack, ventilation, and exposure protection."
+    },
+    {
+      "id": "bfd-om-c09-014",
+      "front": "Water supply objective",
+      "back": "Ensure sustained water supply including FDC support when applicable."
+    },
+    {
+      "id": "bfd-om-c09-015",
+      "front": "Crew management objective",
+      "back": "Establish On-Deck crews."
+    },
+    {
+      "id": "bfd-om-c09-016",
+      "front": "Structural concern",
+      "back": "Continuously evaluate structural stability and collapse risk."
+    },
+    {
+      "id": "bfd-om-c09-017",
+      "front": "Top command priority",
+      "back": "Remove occupants from the fire area or remove the fire from occupants."
+    },
+    {
+      "id": "bfd-om-c09-018",
+      "front": "When to request additional alarms",
+      "back": "Early when significant life hazard exists."
+    },
+    {
+      "id": "bfd-om-c09-019",
+      "front": "Use of preplans",
+      "back": "Assist with occupant counts, fire systems, and evacuation routes."
+    },
+    {
+      "id": "bfd-om-c09-020",
+      "front": "Accountability responsibilities",
+      "back": "Maintain personnel accountability and occupancy evacuation status."
+    },
+    {
+      "id": "bfd-om-c09-021",
+      "front": "Division established early",
+      "back": "Medical/Rehab Division."
+    },
+    {
+      "id": "bfd-om-c09-022",
+      "front": "Expected operations",
+      "back": "Extended operations."
+    },
+    {
+      "id": "bfd-om-c09-023",
+      "front": "Primary search objective",
+      "back": "Rapidly locate, rescue, and protect occupants."
+    },
+    {
+      "id": "bfd-om-c09-024",
+      "front": "Occupants needing special consideration",
+      "back": "Non-ambulatory, cognitively impaired, or delayed-evacuation occupants."
+    },
+    {
+      "id": "bfd-om-c09-025",
+      "front": "Relocation areas",
+      "back": "Areas of refuge, protected compartments, or stairwells."
+    },
+    {
+      "id": "bfd-om-c09-026",
+      "front": "Search priority locations",
+      "back": "Patient rooms, resident units, dorms, classrooms, assembly areas, sanctuaries, dining halls, corridors, stairwells, and areas of refuge."
+    },
+    {
+      "id": "bfd-om-c09-027",
+      "front": "When multiple search crews are needed",
+      "back": "Large occupancies, multiple floors, or complex layouts."
+    },
+    {
+      "id": "bfd-om-c09-028",
+      "front": "Use of TICs",
+      "back": "Identify victims and prioritize search areas."
+    },
+    {
+      "id": "bfd-om-c09-029",
+      "front": "Purpose of initial attack lines",
+      "back": "Confine fire and protect evacuation routes."
+    },
+    {
+      "id": "bfd-om-c09-030",
+      "front": "Initial attack lines should support",
+      "back": "Occupant rescue and protection of safe zones."
+    },
+    {
+      "id": "bfd-om-c09-031",
+      "front": "When to use 2½-inch lines",
+      "back": "Assembly occupancies or large-room fires."
+    },
+    {
+      "id": "bfd-om-c09-032",
+      "front": "Purpose of backup lines",
+      "back": "Reinforce attack and protect egress routes."
+    },
+    {
+      "id": "bfd-om-c09-033",
+      "front": "Preferred streams",
+      "back": "Straight or solid streams."
+    },
+    {
+      "id": "bfd-om-c09-034",
+      "front": "Areas to protect during fire attack",
+      "back": "Stairwells, corridors, and exits."
+    },
+    {
+      "id": "bfd-om-c09-035",
+      "front": "If interior attack is not possible",
+      "back": "Transition to defensive streams protecting refuge areas and evacuation operations."
+    },
+    {
+      "id": "bfd-om-c09-036",
+      "front": "Priority for first aerial",
+      "back": "Support rescue and occupant removal."
+    },
+    {
+      "id": "bfd-om-c09-037",
+      "front": "Additional aerial functions",
+      "back": "Alternate egress and preparation for master streams."
+    },
+    {
+      "id": "bfd-om-c09-038",
+      "front": "Aerial placement",
+      "back": "Outside the collapse zone."
+    },
+    {
+      "id": "bfd-om-c09-039",
+      "front": "Aerial hazards",
+      "back": "Power lines, overhead obstructions, and setbacks."
+    },
+    {
+      "id": "bfd-om-c09-040",
+      "front": "Why route protection matters",
+      "back": "Keeps evacuation and firefighter access routes usable."
+    },
+    {
+      "id": "bfd-om-c09-041",
+      "front": "Critical building systems",
+      "back": "Sprinkler and standpipe systems."
+    },
+    {
+      "id": "bfd-om-c09-042",
+      "front": "Area of refuge definition",
+      "back": "Protected location for occupants until evacuation is possible."
+    },
+    {
+      "id": "bfd-om-c09-043",
+      "front": "Preventing re-entry",
+      "back": "Manage occupant movement and accountability."
+    },
+    {
+      "id": "bfd-om-c09-044",
+      "front": "Most important command function",
+      "back": "Coordinate life safety operations while maintaining accountability."
+    },
+    {
+      "id": "bfd-om-c09-045",
+      "front": "Overall goal",
+      "back": "Save lives while maintaining safe and coordinated operations."
+    }
+  ]
+}

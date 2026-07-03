@@ -1,0 +1,233 @@
+{
+  "id": "bfd-operations-manual-chapter-14",
+  "title": "Chapter 14 - Ventilation",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 14 - Ventilation",
+  "cards": [
+    {
+      "id": "bfd-om-c14-001",
+      "front": "What is the purpose of ventilation during fireground operations?",
+      "back": "The purpose of ventilation is to remove heat, smoke, fire gases, and other products of combustion to improve conditions for occupants, firefighters, search operations, and fire attack efforts."
+    },
+    {
+      "id": "bfd-om-c14-002",
+      "front": "Why must ventilation be coordinated with fire attack?",
+      "back": "Ventilation can intensify fire behavior if it is not coordinated with fire attack and overall incident objectives."
+    },
+    {
+      "id": "bfd-om-c14-003",
+      "front": "What are the primary objectives of ventilation?",
+      "back": "The primary objectives are to improve visibility, reduce heat, remove smoke and toxic gases, increase survivability, and improve firefighter safety and effectiveness."
+    },
+    {
+      "id": "bfd-om-c14-004",
+      "front": "What should occur before ventilation is initiated?",
+      "back": "Ventilation must be coordinated with Command and interior operating crews to ensure it supports the Incident Action Plan."
+    },
+    {
+      "id": "bfd-om-c14-005",
+      "front": "Why can uncoordinated ventilation be dangerous?",
+      "back": "Uncoordinated ventilation can create new flow paths, increase fire growth, and place firefighters and occupants at greater risk."
+    },
+    {
+      "id": "bfd-om-c14-006",
+      "front": "What are the three primary categories of ventilation?",
+      "back": "The three primary categories are Positive Pressure Ventilation (PPV), Vertical Ventilation, and Horizontal or Natural Ventilation."
+    },
+    {
+      "id": "bfd-om-c14-007",
+      "front": "What is Positive Pressure Ventilation (PPV)?",
+      "back": "PPV uses mechanical fans to pressurize a structure and direct smoke, heat, and gases toward a designated exhaust opening."
+    },
+    {
+      "id": "bfd-om-c14-008",
+      "front": "When should Positive Pressure Ventilation be considered?",
+      "back": "PPV should be considered when it can support fire attack, search operations, and removal of smoke from the structure."
+    },
+    {
+      "id": "bfd-om-c14-009",
+      "front": "What must be identified or created before initiating PPV?",
+      "back": "An exit for the pressurized air must be identified or created before initiating positive pressure ventilation."
+    },
+    {
+      "id": "bfd-om-c14-010",
+      "front": "Where should the PPV fan be placed?",
+      "back": "The fan should be placed at the point of entry on the unburned side of the structure."
+    },
+    {
+      "id": "bfd-om-c14-011",
+      "front": "How far should a PPV fan be positioned from the entry point?",
+      "back": "The fan should generally be positioned 12 to 15 feet from the entry point to create a pressurized seal around the doorway."
+    },
+    {
+      "id": "bfd-om-c14-012",
+      "front": "How should multiple PPV fans be arranged?",
+      "back": "Two or more fans should be placed in a tandem position when additional airflow is needed."
+    },
+    {
+      "id": "bfd-om-c14-013",
+      "front": "How is airflow controlled during PPV operations?",
+      "back": "Airflow is controlled by opening and closing windows and doors to direct smoke and gases from specific areas."
+    },
+    {
+      "id": "bfd-om-c14-014",
+      "front": "Where should the PPV exhaust opening ideally be located?",
+      "back": "The exhaust opening should be located in the burned area of the structure."
+    },
+    {
+      "id": "bfd-om-c14-015",
+      "front": "What can happen if the PPV exhaust opening is not in the burned area?",
+      "back": "The fire may be pushed into an unburned portion of the structure."
+    },
+    {
+      "id": "bfd-om-c14-016",
+      "front": "What is the 'blow torch effect' associated with PPV?",
+      "back": "The blow torch effect occurs when fire is forced far out of an exhaust opening due to pressurized airflow."
+    },
+    {
+      "id": "bfd-om-c14-017",
+      "front": "What additional hazard can result from the blow torch effect?",
+      "back": "Adjacent exposures may become threatened and require protection."
+    },
+    {
+      "id": "bfd-om-c14-018",
+      "front": "Should fire streams be directed into an operating PPV exhaust opening?",
+      "back": "No. Fire streams should not be directed into an operating PPV exhaust opening."
+    },
+    {
+      "id": "bfd-om-c14-019",
+      "front": "What must be checked when PPV is used?",
+      "back": "All concealed spaces must be checked for fire extension."
+    },
+    {
+      "id": "bfd-om-c14-020",
+      "front": "What atmospheric hazard is created by gas-powered PPV fans?",
+      "back": "Gas-powered fans produce carbon monoxide."
+    },
+    {
+      "id": "bfd-om-c14-021",
+      "front": "When may breathing apparatus be required during PPV operations?",
+      "back": "Breathing apparatus may be required when PPV is used during overhaul operations."
+    },
+    {
+      "id": "bfd-om-c14-022",
+      "front": "What is vertical ventilation?",
+      "back": "Vertical ventilation involves opening the roof or existing roof openings to allow heat, smoke, and gases to escape from the structure."
+    },
+    {
+      "id": "bfd-om-c14-023",
+      "front": "When should vertical ventilation be considered?",
+      "back": "Vertical ventilation should be considered when PPV cannot effectively ventilate the structure."
+    },
+    {
+      "id": "bfd-om-c14-024",
+      "front": "Where is a vertical ventilation opening most effective?",
+      "back": "It is most effective when placed as close as possible to, or directly above, the seat of the fire."
+    },
+    {
+      "id": "bfd-om-c14-025",
+      "front": "Why should ventilation openings be placed above the fire?",
+      "back": "Because heat and smoke are at their highest concentration above the seat of the fire."
+    },
+    {
+      "id": "bfd-om-c14-026",
+      "front": "Why does lightweight roof construction require special caution?",
+      "back": "Lightweight roof systems have a history of early collapse when exposed to fire."
+    },
+    {
+      "id": "bfd-om-c14-027",
+      "front": "What should firefighters assume if fire is present in the attic of a lightweight roof structure?",
+      "back": "Extreme caution must be exercised before assigning personnel to operate on the roof."
+    },
+    {
+      "id": "bfd-om-c14-028",
+      "front": "What protective equipment is required for roof ventilation crews?",
+      "back": "Full protective clothing, SCBA, and connected face pieces must be worn at all times."
+    },
+    {
+      "id": "bfd-om-c14-029",
+      "front": "How many ladders should generally be placed for roof operations?",
+      "back": "A minimum of two ladders should be strategically placed."
+    },
+    {
+      "id": "bfd-om-c14-030",
+      "front": "Why are two ladders recommended during roof operations?",
+      "back": "They provide safe access, emergency egress, and support for defensive operations if needed."
+    },
+    {
+      "id": "bfd-om-c14-031",
+      "front": "What must the first firefighter reaching the roof do?",
+      "back": "The firefighter must evaluate conditions and determine whether the roof is structurally sound."
+    },
+    {
+      "id": "bfd-om-c14-032",
+      "front": "What should roof crews continually evaluate while moving across a roof?",
+      "back": "They should continually evaluate their route of travel and roof conditions."
+    },
+    {
+      "id": "bfd-om-c14-033",
+      "front": "When should roof ladders be used?",
+      "back": "Roof ladders should be used when roof pitch creates operating difficulties or when crews cannot effectively operate from aerial ladders."
+    },
+    {
+      "id": "bfd-om-c14-034",
+      "front": "What should roof crews determine before cutting ventilation openings?",
+      "back": "They should determine a safe working area for ventilation operations."
+    },
+    {
+      "id": "bfd-om-c14-035",
+      "front": "What protection should be provided to roof crews whenever possible?",
+      "back": "A hose line should be available for the protection of roof ventilation personnel."
+    },
+    {
+      "id": "bfd-om-c14-036",
+      "front": "Why must roof ventilation be coordinated with interior crews?",
+      "back": "To ensure ventilation supports fire attack and does not worsen interior conditions."
+    },
+    {
+      "id": "bfd-om-c14-037",
+      "front": "What is the minimum recommended ventilation hole size?",
+      "back": "A minimum ventilation opening of 4 feet by 4 feet should be completed."
+    },
+    {
+      "id": "bfd-om-c14-038",
+      "front": "What should roof crews monitor after completing ventilation openings?",
+      "back": "They should continue monitoring roof structure conditions and fire behavior."
+    },
+    {
+      "id": "bfd-om-c14-039",
+      "front": "What communication responsibility do roof crews have?",
+      "back": "They should provide regular progress reports to Command."
+    },
+    {
+      "id": "bfd-om-c14-040",
+      "front": "What is horizontal or natural ventilation?",
+      "back": "Horizontal ventilation removes heat, smoke, and gases through wall openings such as doors and windows."
+    },
+    {
+      "id": "bfd-om-c14-041",
+      "front": "How does horizontal ventilation differ from vertical ventilation?",
+      "back": "Horizontal ventilation does not release smoke and gases from the highest point of the structure."
+    },
+    {
+      "id": "bfd-om-c14-042",
+      "front": "What risk exists with horizontal ventilation?",
+      "back": "Rising heated gases may ignite upper portions of the building if conditions are not controlled."
+    },
+    {
+      "id": "bfd-om-c14-043",
+      "front": "When is horizontal ventilation particularly useful?",
+      "back": "It is particularly useful when wind speeds exceed 6 to 8 miles per hour."
+    },
+    {
+      "id": "bfd-om-c14-044",
+      "front": "Why can strong winds affect ventilation strategy?",
+      "back": "Higher winds can overpower hydraulic and mechanical ventilation methods."
+    },
+    {
+      "id": "bfd-om-c14-045",
+      "front": "What is the overall goal of ventilation operations?",
+      "back": "The overall goal is to improve interior conditions while supporting life safety, search, rescue, and fire attack operations."
+    }
+  ]
+}

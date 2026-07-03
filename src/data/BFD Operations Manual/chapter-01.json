@@ -1,0 +1,213 @@
+{
+  "id": "bfd-operations-manual-chapter-1",
+  "title": "Operations Manual - Chapter 1 Risk Management",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 1 Risk Management",
+  "cards": [
+    {
+      "id": "bfd-om-c01-001",
+      "front": "What is the purpose of the Risk Management guideline?",
+      "back": "To balance the need to protect life and property while providing a framework for operational risk decisions."
+    },
+    {
+      "id": "bfd-om-c01-002",
+      "front": "What supersedes other operational guidelines when a conflict exists?",
+      "back": "The Risk Management guideline."
+    },
+    {
+      "id": "bfd-om-c01-003",
+      "front": "What level of risk is recognized during routine efforts to save lives and property?",
+      "back": "A basic level of risk in a measured and controlled manner."
+    },
+    {
+      "id": "bfd-om-c01-004",
+      "front": "When are risks not acceptable?",
+      "back": "When there is no potential to save lives or property."
+    },
+    {
+      "id": "bfd-om-c01-005",
+      "front": "When is a higher level of risk acceptable?",
+      "back": "When there is a realistic potential to save known endangered lives."
+    },
+    {
+      "id": "bfd-om-c01-006",
+      "front": "What is the Incident Commander's responsibility regarding risk assessment?",
+      "back": "To evaluate the level of risk in every situation."
+    },
+    {
+      "id": "bfd-om-c01-007",
+      "front": "What should Command's risk evaluation include?",
+      "back": "Presence, survivability, and rescue potential of occupants."
+    },
+    {
+      "id": "bfd-om-c01-008",
+      "front": "What should firefighters not be committed to when there is no potential benefit?",
+      "back": "Operations presenting elevated risk."
+    },
+    {
+      "id": "bfd-om-c01-009",
+      "front": "Is risk assessment a one-time event?",
+      "back": "No, it is continuous throughout the incident."
+    },
+    {
+      "id": "bfd-om-c01-010",
+      "front": "What authority does Command have regarding Safety Officers?",
+      "back": "Command may establish as many Safety Officers as needed."
+    },
+    {
+      "id": "bfd-om-c01-011",
+      "front": "How is the fireground perimeter defined?",
+      "back": "An area established based on safety considerations and foreseeable hazards."
+    },
+    {
+      "id": "bfd-om-c01-012",
+      "front": "What is the default fireground perimeter?",
+      "back": "Typically the property line of the incident."
+    },
+    {
+      "id": "bfd-om-c01-013",
+      "front": "Who establishes and communicates perimeter changes?",
+      "back": "Command."
+    },
+    {
+      "id": "bfd-om-c01-014",
+      "front": "At what incidents should a Safety Officer be established?",
+      "back": "Structure fires, hazmat incidents, rescue incidents, and others deemed necessary."
+    },
+    {
+      "id": "bfd-om-c01-015",
+      "front": "What is Command's principal responsibility regarding structural collapse?",
+      "back": "Determine if the structure remains tenable for operations."
+    },
+    {
+      "id": "bfd-om-c01-016",
+      "front": "What factors should be considered when evaluating collapse risk?",
+      "back": "Construction type, fire location, fire duration, fuel load, and structural indicators."
+    },
+    {
+      "id": "bfd-om-c01-017",
+      "front": "Is time alone a reliable predictor of collapse?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-c01-018",
+      "front": "What modern construction feature may fail rapidly under fire conditions?",
+      "back": "Lightweight roof systems."
+    },
+    {
+      "id": "bfd-om-c01-019",
+      "front": "What must be established when a structure is at risk of collapse?",
+      "back": "A collapse zone or safety perimeter."
+    },
+    {
+      "id": "bfd-om-c01-020",
+      "front": "What is required of personnel operating in an aerial platform basket?",
+      "back": "They must be properly secured with safety restraints."
+    },
+    {
+      "id": "bfd-om-c01-021",
+      "front": "What should determine the level of risk taken at an incident?",
+      "back": "The potential benefit of the action."
+    },
+    {
+      "id": "bfd-om-c01-022",
+      "front": "What is the risk management principle regarding known lives?",
+      "back": "Higher risk may be justified when lives can realistically be saved."
+    },
+    {
+      "id": "bfd-om-c01-023",
+      "front": "What is the risk management principle regarding property conservation?",
+      "back": "Measured and controlled risk may be taken to save property."
+    },
+    {
+      "id": "bfd-om-c01-024",
+      "front": "What is the risk management principle regarding unsavable conditions?",
+      "back": "Do not take risk when lives or property cannot be saved."
+    },
+    {
+      "id": "bfd-om-c01-025",
+      "front": "Why must Command continually reassess risk?",
+      "back": "Because conditions change rapidly."
+    },
+    {
+      "id": "bfd-om-c01-026",
+      "front": "What role do Safety Officers play in risk management?",
+      "back": "Monitor conditions, identify hazards, and provide recommendations."
+    },
+    {
+      "id": "bfd-om-c01-027",
+      "front": "Does assigning a Safety Officer remove safety responsibility from Command?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-c01-028",
+      "front": "Why is a fireground perimeter established?",
+      "back": "To protect personnel from hazards."
+    },
+    {
+      "id": "bfd-om-c01-029",
+      "front": "What factors influence perimeter size?",
+      "back": "Incident type, hazards, building conditions, and foreseeable dangers."
+    },
+    {
+      "id": "bfd-om-c01-030",
+      "front": "When should perimeter changes be communicated?",
+      "back": "Whenever conditions change or the perimeter differs from the default."
+    },
+    {
+      "id": "bfd-om-c01-031",
+      "front": "What is Command's responsibility regarding structural stability?",
+      "back": "Continuous evaluation of the structure."
+    },
+    {
+      "id": "bfd-om-c01-032",
+      "front": "What are indicators of structural compromise?",
+      "back": "Sagging, bowing, cracking, deformation, or other failure signs."
+    },
+    {
+      "id": "bfd-om-c01-033",
+      "front": "Why are lightweight roof systems a significant concern?",
+      "back": "They can fail rapidly under fire conditions."
+    },
+    {
+      "id": "bfd-om-c01-034",
+      "front": "Should collapse concerns be based solely on elapsed time?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-c01-035",
+      "front": "When should a collapse zone be established?",
+      "back": "When structural failure is reasonably possible."
+    },
+    {
+      "id": "bfd-om-c01-036",
+      "front": "What is the purpose of a collapse zone?",
+      "back": "To keep personnel and equipment out of danger."
+    },
+    {
+      "id": "bfd-om-c01-037",
+      "front": "Who is responsible for enforcing collapse zones?",
+      "back": "Command with assistance from Safety Officers and supervisors."
+    },
+    {
+      "id": "bfd-om-c01-038",
+      "front": "What is one of the Incident Commander's most important responsibilities?",
+      "back": "Balancing operational objectives with firefighter safety."
+    },
+    {
+      "id": "bfd-om-c01-039",
+      "front": "What should Command evaluate before committing crews to high-risk operations?",
+      "back": "The likelihood of successfully saving lives or property."
+    },
+    {
+      "id": "bfd-om-c01-040",
+      "front": "What is the overall goal of risk management on the fireground?",
+      "back": "To achieve objectives while minimizing unnecessary risk to personnel."
+    },
+    {
+      "id": "bfd-om-c01-041",
+      "front": "What is the foundation of the Operations Manual?",
+      "back": "The Incident Management System (IMS)."
+    }
+  ]
+}

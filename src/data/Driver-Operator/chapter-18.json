@@ -1,0 +1,248 @@
+{
+  "id": "chapter-18",
+  "title": "Chapter 18",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 18 – Operating Aerial Apparatus",
+  "cards": [
+    {
+      "id": "c18-001",
+      "front": "What are the standard hand signal commands used for aerial device movement?",
+      "back": "Raise boom; lower boom; rotate boom clockwise (right); rotate boom counterclockwise (left); extend boom; retract boom; stop all actions."
+    },
+    {
+      "id": "c18-002",
+      "front": "Why must caution be used when giving commands like “rotate right” or “rotate left”?",
+      "back": "Because they may be misinterpreted depending on the viewpoint of the person giving commands and the operator."
+    },
+    {
+      "id": "c18-003",
+      "front": "From whose perspective should all aerial device hand signals be given?",
+      "back": "From the operator’s perspective."
+    },
+    {
+      "id": "c18-004",
+      "front": "Where is a spotter typically positioned?",
+      "back": "On the far side of the device from the operator."
+    },
+    {
+      "id": "c18-005",
+      "front": "What is an important safety rule when using multiple spotters?",
+      "back": "Only one spotter should give directions at a time."
+    },
+    {
+      "id": "c18-006",
+      "front": "Where are the primary aerial control positions typically located?",
+      "back": "At the lower controls near the turntable."
+    },
+    {
+      "id": "c18-007",
+      "front": "What are the two basic types of aerial control systems?",
+      "back": "Hydraulic and electric-over-hydraulic."
+    },
+    {
+      "id": "c18-008",
+      "front": "How do electric-over-hydraulic controls operate an aerial device?",
+      "back": "By using switches that activate solenoids to control hydraulic valves."
+    },
+    {
+      "id": "c18-009",
+      "front": "What are the operator’s responsibilities when using the primary control position?",
+      "back": "Monitor personnel, equipment, and load limits; maintain two-way communication; observe personnel at the tip/platform; keep personnel clear of the apparatus during movement."
+    },
+    {
+      "id": "c18-010",
+      "front": "Where are secondary aerial controls typically located?",
+      "back": "At the tip of the ladder or platform."
+    },
+    {
+      "id": "c18-011",
+      "front": "When are secondary controls typically used?",
+      "back": "For final positioning and fine control of the aerial device."
+    },
+    {
+      "id": "c18-012",
+      "front": "Why might operators prefer secondary controls in some situations?",
+      "back": "Because they provide better visibility due to fewer blind spots."
+    },
+    {
+      "id": "c18-013",
+      "front": "What does NFPA 1910 require regarding load charts on aerial devices?",
+      "back": "NFPA 1910 requires a load limit indicator (load chart) in the form of an instruction plate or indicator that shows the operator’s position and displays the recommended safe load at any combination of aerial extension and elevation."
+    },
+    {
+      "id": "c18-014",
+      "front": "In what order should an aerial device be operated during movement?",
+      "back": "Elevated, rotated, extended, and lowered—in that order."
+    },
+    {
+      "id": "c18-015",
+      "front": "What are the general operating limits for a detachable ladder pipe?",
+      "back": "For safe operation, the aerial should be raised to a steep angle (75–80°) to reduce stress, extended no more than about 80% of its total length, and operated at a maximum of 80 psi (560 kPa) nozzle pressure for a smooth bore tip. These limits help maintain stability and prevent overloading the aerial device."
+    },
+    {
+      "id": "c18-016",
+      "front": "How should ladder pipes be positioned relative to ladder rungs, and what is the lateral movement limit?",
+      "back": "They should be perpendicular to the rungs, with a maximum of 15° lateral movement to either side."
+    },
+    {
+      "id": "c18-017",
+      "front": "What swivel capability should a detachable waterway monitor have?",
+      "back": "It should be capable of swiveling at least 135° downward."
+    },
+    {
+      "id": "c18-018",
+      "front": "What additional protective features are included in aerial apparatus breathing air systems?",
+      "back": "A heat shield (required by NFPA 1900) and a protective cover."
+    },
+    {
+      "id": "c18-019",
+      "front": "How does cold weather affect aerial apparatus operation?",
+      "back": "It increases fluid viscosity, which can slow overall machine operation."
+    },
+    {
+      "id": "c18-020",
+      "front": "What structural effect can cold weather have on aerial devices?",
+      "back": "It can cause physical changes in metal structural members, affecting performance."
+    },
+    {
+      "id": "c18-021",
+      "front": "How should aerial devices be operated in extreme cold conditions?",
+      "back": "In a way that minimizes or eliminates shock loading to structural members."
+    },
+    {
+      "id": "c18-022",
+      "front": "What does NFPA 1900 require regarding lowering an aerial device to the bedded position?",
+      "back": "It must be possible using the emergency power unit (EPU)."
+    },
+    {
+      "id": "c18-023",
+      "front": "What functions may the emergency power unit (EPU) perform on an aerial device?",
+      "back": "It may allow unlocking, retracting, rotating, and lowering the aerial device."
+    },
+    {
+      "id": "c18-024",
+      "front": "Why are three-boom articulating aerial platforms well suited for below-grade rescue operations?",
+      "back": "Because they can reach out, down, and under the surface on which the apparatus is parked."
+    },
+    {
+      "id": "c18-025",
+      "front": "What does NFPA 2500 require regarding personnel operating from an aerial platform?",
+      "back": "Personnel must use a belt and tether when operating from the platform."
+    },
+    {
+      "id": "c18-026",
+      "front": "What is the minimum clearance between an aerial device and energized overhead power lines?",
+      "back": "10 feet (3 m)."
+    },
+    {
+      "id": "c18-027",
+      "front": "What clearance is required for high-voltage transmission lines?",
+      "back": "50 feet (15 m)."
+    },
+    {
+      "id": "c18-028",
+      "front": "What must apparatus driver/operators do before proceeding through an intersection?",
+      "back": "Fully stop and account for vehicles in all lanes of traffic."
+    },
+    {
+      "id": "c18-029",
+      "front": "What standard supports the requirement to fully stop at intersections during emergency response?",
+      "back": "NFPA 1550 (Standard for Emergency Responder Health and Safety, 2024 Edition)."
+    },
+    {
+      "id": "c18-030",
+      "front": "What are the two types of controls on an aerial device?",
+      "back": "Primary (lower) controls and secondary (tip/platform) controls."
+    },
+    {
+      "id": "c18-031",
+      "front": "What precaution must be taken when using tip controls on an aerial device?",
+      "back": "The operator must ensure personnel are secure and aware of movement at the ladder tip/platform."
+    },
+    {
+      "id": "c18-032",
+      "front": "What is a load chart?",
+      "back": "A chart that shows safe operating loads based on aerial extension and elevation."
+    },
+    {
+      "id": "c18-033",
+      "front": "What is a level chart?",
+      "back": "A chart used to determine safe operation based on apparatus leveling conditions."
+    },
+    {
+      "id": "c18-034",
+      "front": "What are the three categories of elevated water delivery systems?",
+      "back": "Pre-piped systems, telescoping waterways, and detachable ladder pipes."
+    },
+    {
+      "id": "c18-035",
+      "front": "How can the driver/operator determine wind speeds at the location of aerial device operation?",
+      "back": "By using weather reports or on-scene indicators."
+    },
+    {
+      "id": "c18-036",
+      "front": "What are the obvious signs of heat damage to an aerial device?",
+      "back": "Discoloration, warping, or structural deformation."
+    },
+    {
+      "id": "c18-037",
+      "front": "What are the signs of aerial device mechanical trouble?",
+      "back": "Unusual noises, slow or erratic movement, or hydraulic issues."
+    },
+    {
+      "id": "c18-038",
+      "front": "What are the keys to operating an aerial device on a slope or grade?",
+      "back": "Proper leveling, stabilizer use, and staying within load limits."
+    },
+    {
+      "id": "c18-039",
+      "front": "What is the purpose of a tractor-drawn aerial (TDA)?",
+      "back": "To provide improved maneuverability and access in tight areas."
+    },
+    {
+      "id": "c18-040",
+      "front": "What actions should be taken when performing aerial device checks?",
+      "back": "Conduct visual and operational inspections to ensure safe operation."
+    },
+    {
+      "id": "c18-041",
+      "front": "What is auxiliary hydraulic power?",
+      "back": "A system that allows emergency operation of the aerial device if the main hydraulic system fails."
+    },
+    {
+      "id": "c18-042",
+      "front": "What is ice shrugging?",
+      "back": "Slowly extending and retracting the aerial device to remove accumulated ice."
+    },
+    {
+      "id": "c18-043",
+      "front": "What is a knuckle in an articulating aerial device?",
+      "back": "The joint between two boom sections."
+    },
+    {
+      "id": "c18-044",
+      "front": "What is a load limit indicator?",
+      "back": "A device that displays safe operating limits based on load, water flow, extension, and elevation."
+    },
+    {
+      "id": "c18-045",
+      "front": "What is nondestructive testing?",
+      "back": "A method of testing materials without causing damage."
+    },
+    {
+      "id": "c18-046",
+      "front": "What is over-tillering?",
+      "back": "Overcorrecting by the tiller operator, causing the trailer to misalign with the tractor."
+    },
+    {
+      "id": "c18-047",
+      "front": "What is a pinch effect in a tractor-drawn aerial (TDA)?",
+      "back": "The danger area between the rear of the tractor and the front of the trailer during turns."
+    },
+    {
+      "id": "c18-048",
+      "front": "What is a waterway mode?",
+      "back": "A position where a ladder-mounted master stream device operates at the tip for maximum reach."
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "id": "chapter-16",
+  "title": "Chapter 16",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 16 – Positioning Aerial Apparatus",
+  "cards": [
+    {
+      "id": "c16-001",
+      "front": "Why should long aerial extensions at low angles be avoided when possible?",
+      "back": "Because they place maximum stress on the aerial device and reduce its load-carrying capacity."
+    },
+    {
+      "id": "c16-002",
+      "front": "What should the driver/operator (D/O) aim to do when positioning an aerial device?",
+      "back": "Avoid long extensions at low angles by getting as close to the objective as safely possible."
+    },
+    {
+      "id": "c16-003",
+      "front": "Why is preplanning important for aerial apparatus positioning?",
+      "back": "Because every building is different, requiring specific considerations for safe and effective positioning."
+    },
+    {
+      "id": "c16-004",
+      "front": "How do access issues affect aerial apparatus positioning?",
+      "back": "Narrow streets, restricted travel lanes, and obstacles can limit maneuverability and access around buildings."
+    },
+    {
+      "id": "c16-005",
+      "front": "Why must building age and construction be considered during aerial apparatus positioning?",
+      "back": "Older or poorly maintained buildings may be more prone to collapse, affecting operational decisions."
+    },
+    {
+      "id": "c16-006",
+      "front": "What structural indicators may signal a potential collapse risk?",
+      "back": "Reinforcement rods, cracks, fallen bricks, water damage, and leaning walls."
+    },
+    {
+      "id": "c16-007",
+      "front": "How should collapse risk affect aerial apparatus operations?",
+      "back": "The IC may withdraw personnel and apparatus, and preplanning should identify collapse zones."
+    },
+    {
+      "id": "c16-008",
+      "front": "How do security concerns impact aerial apparatus positioning?",
+      "back": "High-security areas (e.g., government buildings) can restrict apparatus setup."
+    },
+    {
+      "id": "c16-009",
+      "front": "How do steep grades affect aerial apparatus operations?",
+      "back": "They can limit safe setup and operation, requiring reference to manufacturer specifications."
+    },
+    {
+      "id": "c16-010",
+      "front": "What is the priority when positioning aerial apparatus at a scene?",
+      "back": "To place it correctly the first time to support incident operations."
+    },
+    {
+      "id": "c16-011",
+      "front": "What is a key positioning strategy for aerial apparatus?",
+      "back": "Position the turntable as close to the building as possible."
+    },
+    {
+      "id": "c16-012",
+      "front": "Why is initial aerial apparatus placement critical?",
+      "back": "Because repositioning later can disrupt operations and staging may be required."
+    },
+    {
+      "id": "c16-013",
+      "front": "What determines aerial apparatus operational strategies at a scene?",
+      "back": "The fire department’s chosen operational strategies and incident priorities."
+    },
+    {
+      "id": "c16-014",
+      "front": "How should aerial apparatus and engines typically be positioned at buildings up to 60 feet (20 m)?",
+      "back": "Engines park on the side closest to the building, and aerial apparatus park on the outside of the engines."
+    },
+    {
+      "id": "c16-015",
+      "front": "How should apparatus be positioned at buildings five stories or more (over 60 feet)?",
+      "back": "Engines take the outside position, and aerial apparatus park next to the building."
+    },
+    {
+      "id": "c16-016",
+      "front": "What is a scrub area in aerial apparatus operations?",
+      "back": "The portion of a building or structure that can be reached with the tip of the aerial device."
+    },
+    {
+      "id": "c16-017",
+      "front": "What clearance does OSHA require between aerial devices and overhead power lines under 350 kilovolts?",
+      "back": "20 feet (6 m)."
+    },
+    {
+      "id": "c16-018",
+      "front": "What clearance does OSHA require for overhead power lines over 350 kilovolts?",
+      "back": "50 feet (15 m)."
+    },
+    {
+      "id": "c16-019",
+      "front": "Are overhead power lines insulated?",
+      "back": "No—most are not insulated, even if they appear to be."
+    },
+    {
+      "id": "c16-020",
+      "front": "How far can electricity arc from overhead power lines?",
+      "back": "As far as 20 feet (6 m) depending on voltage."
+    },
+    {
+      "id": "c16-021",
+      "front": "Why should aerial devices stay clear of overhead power lines?",
+      "back": "Because electricity can arc across gaps and cause serious hazards."
+    },
+    {
+      "id": "c16-022",
+      "front": "What defines a rear-mount aerial apparatus?",
+      "back": "Its reach extends from the rear of the apparatus."
+    },
+    {
+      "id": "c16-023",
+      "front": "What is an advantage of rear-mount aerial apparatus when positioning?",
+      "back": "They make backing into a scene very effective and efficient."
+    },
+    {
+      "id": "c16-024",
+      "front": "What is a key limitation of rear-mount aerial apparatus compared to mid-mount?",
+      "back": "Less side reach due to the vehicle chassis getting in the way."
+    },
+    {
+      "id": "c16-025",
+      "front": "How does tail swing differ between rear-mount and mid-mount aerial apparatus?",
+      "back": "Rear-mount apparatus have less tail swing than mid-mount apparatus."
+    },
+    {
+      "id": "c16-026",
+      "front": "Why do mid-mount aerial apparatus have greater tail swing?",
+      "back": "Because the apparatus bed extends farther behind the cab, creating a longer turning arc."
+    },
+    {
+      "id": "c16-027",
+      "front": "What is a key advantage of mid-mount aerial apparatus related to height?",
+      "back": "They have a lower overall travel height."
+    },
+    {
+      "id": "c16-028",
+      "front": "Why do mid-mount aerial apparatus have a lower center of gravity?",
+      "back": "Because of lower turntable height due to chassis components underneath it."
+    },
+    {
+      "id": "c16-029",
+      "front": "How does a lower center of gravity affect aerial apparatus performance?",
+      "back": "It allows for better handling and stability."
+    },
+    {
+      "id": "c16-030",
+      "front": "What is a limitation of mid-mount aerial apparatus regarding scrub area?",
+      "back": "They can provide a limited scrub area."
+    },
+    {
+      "id": "c16-031",
+      "front": "How can positioning be adjusted to improve reach when operating a mid-mount aerial apparatus?",
+      "back": "By angling the apparatus about 15 degrees outward instead of positioning it perfectly parallel to the building."
+    },
+    {
+      "id": "c16-032",
+      "front": "Where is an aerial device most stable during operation?",
+      "back": "When it operates directly over the front or rear of the vehicle."
+    },
+    {
+      "id": "c16-033",
+      "front": "How does increasing the aerial device angle affect tip load weight?",
+      "back": "It decreases the tip load weight that can be carried safely."
+    },
+    {
+      "id": "c16-034",
+      "front": "In what position can aerial devices operate with maximum tip loads at all angles and extensions?",
+      "back": "At 360 degrees when properly leveled and stabilized."
+    },
+    {
+      "id": "c16-035",
+      "front": "What limitation may affect aerial device operation on real incidents?",
+      "back": "Scene conditions may restrict positioning, making ideal configurations impossible."
+    },
+    {
+      "id": "c16-036",
+      "front": "How should aerial apparatus ideally approach a scene?",
+      "back": "From the rear of the truck."
+    },
+    {
+      "id": "c16-037",
+      "front": "Why should the aerial apparatus approach from the rear when possible?",
+      "back": "So the operator can operate the aerial device from the rear of the truck."
+    },
+    {
+      "id": "c16-038",
+      "front": "What is an alternative positioning method if operating from the rear is not possible?",
+      "back": "Stop short of the building and operate over the cab."
+    },
+    {
+      "id": "c16-039",
+      "front": "What is the ideal positioning on a grade when operating an aerial apparatus?",
+      "back": "Position the truck uphill with the aerial device in line to reduce stress."
+    },
+    {
+      "id": "c16-040",
+      "front": "What is an emergency in ARFF operations?",
+      "back": "A sudden or unexpected event (or group of events) requiring immediate action to mitigate, such as situations declared before landing."
+    },
+    {
+      "id": "c16-041",
+      "front": "What is an incident in ARFF operations?",
+      "back": "An occurrence (other than an accident) associated with aircraft operation that affects or could affect operational safety; for example, an aircraft with no brakes."
+    },
+    {
+      "id": "c16-042",
+      "front": "What is an accident in ARFF operations?",
+      "back": "An occurrence involving aircraft operation resulting in death, serious injury, or substantial damage, such as an aircraft crash."
+    },
+    {
+      "id": "c16-043",
+      "front": "How are ARFF responses classified?",
+      "back": "As emergencies, incidents, or accidents, which may be declared before or after aircraft operations."
+    },
+    {
+      "id": "c16-044",
+      "front": "What is achieved through initial size-up for aerial apparatus positioning?",
+      "back": "Proper placement and operational planning based on scene conditions."
+    },
+    {
+      "id": "c16-045",
+      "front": "What procedures should be used to position aerial apparatus assigned to the initial response?",
+      "back": "Follow preplanned positioning practices and department SOPs."
+    },
+    {
+      "id": "c16-046",
+      "front": "What are the general aerial apparatus positioning considerations?",
+      "back": "Access, building construction, security, steep grades, and scene conditions."
+    },
+    {
+      "id": "c16-047",
+      "front": "What should the driver/operator (D/O) consider when approaching and positioning an aerial apparatus?",
+      "back": "Scene access, hazards, building conditions, and positioning for effective operation."
+    },
+    {
+      "id": "c16-048",
+      "front": "What conditions may dictate aerial apparatus placement at structural incidents?",
+      "back": "Building height, fire location, access, collapse potential, and available space."
+    },
+    {
+      "id": "c16-049",
+      "front": "What traffic incidents may the D/O encounter?",
+      "back": "Limited space, obstructed lanes, and hazards from vehicles or road conditions."
+    },
+    {
+      "id": "c16-050",
+      "front": "What does the proper positioning of aerial apparatus depend on at a scene?",
+      "back": "Incident type, building characteristics, and operational priorities."
+    },
+    {
+      "id": "c16-051",
+      "front": "What guidelines should be followed when aerial apparatus operate from a bridge?",
+      "back": "Follow manufacturer guidelines and ensure safe load limits and positioning."
+    },
+    {
+      "id": "c16-052",
+      "front": "How should aerial apparatus be positioned when operating at storage tank fires?",
+      "back": "Positioned to maximize reach and maintain safe distance from hazards."
+    },
+    {
+      "id": "c16-053",
+      "front": "What is aerial reach?",
+      "back": "The functional part of the aerial device that allows for operations."
+    },
+    {
+      "id": "c16-054",
+      "front": "What are dynamic loads on an aerial device?",
+      "back": "Loads that involve motion, such as wind, moving vehicles, earthquakes, vibrations, or falling objects."
+    },
+    {
+      "id": "c16-055",
+      "front": "What is jackknifing in a tractor-trailer apparatus?",
+      "back": "When the tractor and trailer form a 90-degree angle or less, reducing stability."
+    },
+    {
+      "id": "c16-056",
+      "front": "What is short-jacking?",
+      "back": "Setting stabilizers on one side shorter than the other when full stabilization is restricted."
+    },
+    {
+      "id": "c16-057",
+      "front": "What is spotting in aerial apparatus operations?",
+      "back": "Positioning the apparatus for the most efficient operation to reach an object or person."
+    },
+    {
+      "id": "c16-058",
+      "front": "What are vault surfaces?",
+      "back": "Ground areas above underground structures like basements or culverts that may not support apparatus weight."
+    }
+  ]
+}

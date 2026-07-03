@@ -1,0 +1,388 @@
+{
+  "id": "building-construction-chapter-12",
+  "title": "Chapter 12",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 12 – Special Structures and Design Features",
+  "cards": [
+    {
+      "id": "building-construction-chapter-12-card-1",
+      "front": "What is a high-rise building?",
+      "back": "A building with an occupied floor more than 75 feet (23 m) above the lowest level of fire department vehicle access."
+    },
+    {
+      "id": "building-construction-chapter-12-card-2",
+      "front": "What exterior-access challenge is associated with high-rise buildings?",
+      "back": "Exterior access is not possible at heights beyond the reach of aerial equipment."
+    },
+    {
+      "id": "building-construction-chapter-12-card-3",
+      "front": "What access challenge is associated with high-rise buildings?",
+      "back": "Access to the staging and fire floors takes more time."
+    },
+    {
+      "id": "building-construction-chapter-12-card-4",
+      "front": "What incident-management challenge is associated with high-rise buildings?",
+      "back": "Incidents with more resources and personnel require greater operational coordination."
+    },
+    {
+      "id": "building-construction-chapter-12-card-5",
+      "front": "What occupancy-related challenge is associated with high-rise buildings?",
+      "back": "Larger buildings typically contain a greater number of exposures, occupants, and activities, increasing the likelihood of emergency response calls."
+    },
+    {
+      "id": "building-construction-chapter-12-card-6",
+      "front": "What two developments made high-rise buildings practical at the end of the 19th century?",
+      "back": "Steel-frame construction and elevators."
+    },
+    {
+      "id": "building-construction-chapter-12-card-7",
+      "front": "Why did early high-rise buildings require operable windows throughout the building?",
+      "back": "Because HVAC systems were not a common utility."
+    },
+    {
+      "id": "building-construction-chapter-12-card-8",
+      "front": "Why were open stairwells and elevator shafts a hazard in early high-rise buildings?",
+      "back": "They allowed smoke and fire to travel vertically throughout the building."
+    },
+    {
+      "id": "building-construction-chapter-12-card-9",
+      "front": "What construction type are high-rise buildings typically classified as?",
+      "back": "Type I construction."
+    },
+    {
+      "id": "building-construction-chapter-12-card-10",
+      "front": "What structural systems are commonly used in high-rise buildings?",
+      "back": "Reinforced concrete or a protected steel frame."
+    },
+    {
+      "id": "building-construction-chapter-12-card-11",
+      "front": "What fire-resistance rating do model building codes typically require for the structural frame of a high-rise building?",
+      "back": "Two- or three-hour fire resistance, depending on the number of stories and occupancy."
+    },
+    {
+      "id": "building-construction-chapter-12-card-12",
+      "front": "What fire-resistance rating do model building codes typically require for floor construction in a high-rise building?",
+      "back": "Two-hour fire resistance."
+    },
+    {
+      "id": "building-construction-chapter-12-card-13",
+      "front": "Which fire-protection systems were not commonly provided in high-rise buildings until the last quarter of the 20th century?",
+      "back": "Automatic sprinkler systems and communication systems."
+    },
+    {
+      "id": "building-construction-chapter-12-card-14",
+      "front": "What unavoidable problem exists with standpipe systems in high-rise buildings?",
+      "back": "Pressure in the lower portion of a standpipe riser can make handling hoselines difficult and dangerous."
+    },
+    {
+      "id": "building-construction-chapter-12-card-15",
+      "front": "How does NFPA 14 address excessive pressure in standpipe systems?",
+      "back": "It mandates the use of pressure-reducing valves that can be set according to the jurisdiction's needs."
+    },
+    {
+      "id": "building-construction-chapter-12-card-16",
+      "front": "Since when have building codes routinely required high-rise buildings to be equipped with automatic sprinkler systems and standpipe systems?",
+      "back": "Since the mid-1970s."
+    },
+    {
+      "id": "building-construction-chapter-12-card-17",
+      "front": "Why do model building codes require high-rise evacuation systems to be programmed to evacuate only the floor of origin, the floor above, and the floor below?",
+      "back": "To prevent congestion and backup in stairwells caused by trying to evacuate the entire building at the same time."
+    },
+    {
+      "id": "building-construction-chapter-12-card-18",
+      "front": "What additional capability do high-rise evacuation systems typically provide?",
+      "back": "Voice override capability to broadcast further instructions."
+    },
+    {
+      "id": "building-construction-chapter-12-card-19",
+      "front": "What type of stair enclosures are required by model building codes for stairs serving floors 75 feet (23 m) or higher?",
+      "back": "Smokeproof exit enclosures."
+    },
+    {
+      "id": "building-construction-chapter-12-card-20",
+      "front": "How must smokeproof stairways be entered?",
+      "back": "Through an open balcony or a pressurized vestibule."
+    },
+    {
+      "id": "building-construction-chapter-12-card-21",
+      "front": "Where is a fire command center/control station typically located in a high-rise building?",
+      "back": "On the first floor or level of fire department access."
+    },
+    {
+      "id": "building-construction-chapter-12-card-22",
+      "front": "What fire-resistance rating is typically required for a fire command center/control station?",
+      "back": "A one-hour fire-rated separation from the rest of the building."
+    },
+    {
+      "id": "building-construction-chapter-12-card-23",
+      "front": "What emergency communication feature is typically located in a fire command center?",
+      "back": "An emergency voice alarm system."
+    },
+    {
+      "id": "building-construction-chapter-12-card-24",
+      "front": "What communication system is typically located in a fire command center?",
+      "back": "A fire department communication system."
+    },
+    {
+      "id": "building-construction-chapter-12-card-25",
+      "front": "What fire-detection information is typically available in a fire command center?",
+      "back": "A fire detection and fire alarm system annunciator panel."
+    },
+    {
+      "id": "building-construction-chapter-12-card-26",
+      "front": "What elevator information is typically available in a fire command center?",
+      "back": "Elevator location and status panels."
+    },
+    {
+      "id": "building-construction-chapter-12-card-27",
+      "front": "What sprinkler-system information is typically available in a fire command center?",
+      "back": "Sprinkler valve and waterflow annunciation."
+    },
+    {
+      "id": "building-construction-chapter-12-card-28",
+      "front": "What power-system information is typically available in a fire command center?",
+      "back": "Emergency and standby power status indicators and controls."
+    },
+    {
+      "id": "building-construction-chapter-12-card-29",
+      "front": "What smoke-control feature is typically located in a fire command center?",
+      "back": "A central/status panel for smoke management systems."
+    },
+    {
+      "id": "building-construction-chapter-12-card-30",
+      "front": "What stairway control feature is typically located in a fire command center?",
+      "back": "Controls for unlocking stairway doors."
+    },
+    {
+      "id": "building-construction-chapter-12-card-31",
+      "front": "What fire pump information is typically available in a fire command center?",
+      "back": "Fire pump status indicators."
+    },
+    {
+      "id": "building-construction-chapter-12-card-32",
+      "front": "What planning information may be located in a fire command center when applicable?",
+      "back": "Hazmat management plans."
+    },
+    {
+      "id": "building-construction-chapter-12-card-33",
+      "front": "What document does NFPA 101 require high-rise buildings to maintain?",
+      "back": "Building plans on the work table in the fire command center/control station."
+    },
+    {
+      "id": "building-construction-chapter-12-card-34",
+      "front": "What does ASME A17, Safety Code for Elevators and Escalators, require when an elevator hoistway or elevator room is protected by automatic sprinklers?",
+      "back": "A shunt trip that shuts down power to the elevator before a sprinkler discharges water on the elevator equipment."
+    },
+    {
+      "id": "building-construction-chapter-12-card-35",
+      "front": "What are the characteristics and advantages of underground buildings?",
+      "back": "Underground buildings have occupancy areas 30 feet (9 m) or lower than their primary exit and offer the advantages of security, relatively constant temperatures, and smaller visual impact."
+    },
+    {
+      "id": "building-construction-chapter-12-card-36",
+      "front": "What is probably the greatest single challenge in controlling fires in underground buildings?",
+      "back": "The difficulty in venting heat and smoke."
+    },
+    {
+      "id": "building-construction-chapter-12-card-37",
+      "front": "Why are smokeproof enclosures required in underground buildings with levels more than 30 feet (9 m) below the level of exit discharge?",
+      "back": "To prevent stairwells from filling with smoke from a fire below."
+    },
+    {
+      "id": "building-construction-chapter-12-card-38",
+      "front": "How does structural damage from fire in underground buildings compare to aboveground buildings?",
+      "back": "Structural damage may still occur when a fire has been burning for more than four hours."
+    },
+    {
+      "id": "building-construction-chapter-12-card-39",
+      "front": "Why is fire burning longer than four hours a serious threat in underground buildings?",
+      "back": "Because the maximum available fire-resistance protection is typically four hours."
+    },
+    {
+      "id": "building-construction-chapter-12-card-40",
+      "front": "What construction type is typically required for the underground portion of a building?",
+      "back": "Type I construction."
+    },
+    {
+      "id": "building-construction-chapter-12-card-41",
+      "front": "How may underground buildings with floor levels more than 60 feet (18 m) below the level of exit discharge be subdivided?",
+      "back": "Each level may be separated into two approximately equal-sized compartments."
+    },
+    {
+      "id": "building-construction-chapter-12-card-42",
+      "front": "What door-control feature may be required in detention and correctional facilities?",
+      "back": "Remote release of door locks."
+    },
+    {
+      "id": "building-construction-chapter-12-card-43",
+      "front": "What compartmentation feature may be required in detention and correctional facilities?",
+      "back": "Smoke compartments."
+    },
+    {
+      "id": "building-construction-chapter-12-card-44",
+      "front": "What refuge feature may be required in detention and correctional facilities?",
+      "back": "Areas of refuge on either side of smoke barriers."
+    },
+    {
+      "id": "building-construction-chapter-12-card-45",
+      "front": "What automatic fire-suppression system may be required in detention and correctional facilities?",
+      "back": "Automatic sprinklers."
+    },
+    {
+      "id": "building-construction-chapter-12-card-46",
+      "front": "What smoke-management feature may be required in detention and correctional facilities?",
+      "back": "Smoke control systems."
+    },
+    {
+      "id": "building-construction-chapter-12-card-47",
+      "front": "What fire-detection and notification systems may be required in detention and correctional facilities?",
+      "back": "Manual and automatic fire alarm systems."
+    },
+    {
+      "id": "building-construction-chapter-12-card-48",
+      "front": "Why can firefighting operations in air-supported and air-inflated structures be particularly hazardous?",
+      "back": "Because fire protection systems are difficult to install due to the flexible nature of the membrane and structural supports."
+    },
+    {
+      "id": "building-construction-chapter-12-card-49",
+      "front": "Why is conventional ventilation difficult in air-inflated and air-supported buildings?",
+      "back": "Even a small opening in the roof impairs the structural supports."
+    },
+    {
+      "id": "building-construction-chapter-12-card-50",
+      "front": "What can happen if the air supply to an air-supported structure is interrupted or the membrane is cut?",
+      "back": "The roof may eventually collapse."
+    },
+    {
+      "id": "building-construction-chapter-12-card-51",
+      "front": "Why are air-inflated and air-supported structures generally limited to one story in height?",
+      "back": "Because they cannot be used where fire-rated construction is required."
+    },
+    {
+      "id": "building-construction-chapter-12-card-52",
+      "front": "What fire-performance characteristics are required for the membrane material used in air-inflated and air-supported structures?",
+      "back": "It must have a low flame spread and low smoke propagation."
+    },
+    {
+      "id": "building-construction-chapter-12-card-53",
+      "front": "Which type of membrane structure is more commonly used: cable-and-frame membrane structures or air-inflated/air-supported structures?",
+      "back": "Cable-and-frame membrane structures are more commonly used."
+    },
+    {
+      "id": "building-construction-chapter-12-card-54",
+      "front": "Why can't cable-and-frame membrane structures be used where fire-rated construction is required?",
+      "back": "Because the membranes do not have a fire-resistance rating."
+    },
+    {
+      "id": "building-construction-chapter-12-card-55",
+      "front": "Why may a long enough hose lay be a challenge when fighting fires in a mall?",
+      "back": "Smaller stores may be located far from mall entrances, requiring long hose lays."
+    },
+    {
+      "id": "building-construction-chapter-12-card-56",
+      "front": "What hose-outlet requirements do codes place on covered malls?",
+      "back": "Fire department hose outlets are required in stairs, at major entrances to the mall, and at entrances from the mall to corridors and passageways."
+    },
+    {
+      "id": "building-construction-chapter-12-card-57",
+      "front": "What are anchor buildings in a mall?",
+      "back": "Large, well-known perimeter stores around which the mall is designed."
+    },
+    {
+      "id": "building-construction-chapter-12-card-58",
+      "front": "What types of occupancies are commonly used as anchor buildings?",
+      "back": "Nationally known retailers and hotels."
+    },
+    {
+      "id": "building-construction-chapter-12-card-59",
+      "front": "What is the purpose of anchor buildings in a mall?",
+      "back": "To heighten the overall perception and attraction of the mall."
+    },
+    {
+      "id": "building-construction-chapter-12-card-60",
+      "front": "What construction types are commonly found in covered malls?",
+      "back": "Type II or Type V construction."
+    },
+    {
+      "id": "building-construction-chapter-12-card-61",
+      "front": "What construction type do current codes require for covered malls?",
+      "back": "Type I construction."
+    },
+    {
+      "id": "building-construction-chapter-12-card-62",
+      "front": "What fire-resistance separation is required between individual stores within a shopping mall?",
+      "back": "Individual stores must have 1-hour fire-resistance separations from each other."
+    },
+    {
+      "id": "building-construction-chapter-12-card-63",
+      "front": "Are individual storefronts required to be separated from the mall itself?",
+      "back": "No. Individual storefronts are not required to be separated from the mall itself."
+    },
+    {
+      "id": "building-construction-chapter-12-card-64",
+      "front": "How much separation may exist between pedestrian areas and storefronts in a shopping mall?",
+      "back": "As little as a security gap."
+    },
+    {
+      "id": "building-construction-chapter-12-card-65",
+      "front": "What do NFPA 101 and the International Building Code (IBC) provide information about?",
+      "back": "Locking doors in schools."
+    },
+    {
+      "id": "building-construction-chapter-12-card-66",
+      "front": "What factors determine the venting method used in an atrium?",
+      "back": "The venting method depends on when the building was built."
+    },
+    {
+      "id": "building-construction-chapter-12-card-67",
+      "front": "In atriums with ceilings more than 55 feet (16.5 m) above the floor, are sprinklers always required?",
+      "back": "No. Sprinklers may or may not be used, depending on local requirements."
+    },
+    {
+      "id": "building-construction-chapter-12-card-68",
+      "front": "In what types of occupancies are internal explosions a design consideration?",
+      "back": "Specialized industrial occupancies where flammable liquids are processed or combustible dusts are produced."
+    },
+    {
+      "id": "building-construction-chapter-12-card-69",
+      "front": "How can structural damage from an explosion be mitigated?",
+      "back": "Through containment and/or venting of the explosion forces."
+    },
+    {
+      "id": "building-construction-chapter-12-card-70",
+      "front": "Why are elevator lobbies often designated as areas of refuge?",
+      "back": "To utilize an elevator as an accessible means of egress."
+    },
+    {
+      "id": "building-construction-chapter-12-card-71",
+      "front": "Why are elevator lobbies and enclosed exit stair landings logical locations for areas of refuge?",
+      "back": "Because of the construction features already required in those areas."
+    },
+    {
+      "id": "building-construction-chapter-12-card-72",
+      "front": "What significant hazard do courts present to firefighters?",
+      "back": "Courts can act as chimneys that allow smoke, heat, and fire to spread vertically through a building."
+    },
+    {
+      "id": "building-construction-chapter-12-card-73",
+      "front": "What unique fire protection problems are created by rack storage?",
+      "back": "Rack storage can permit rapid vertical and horizontal fire spread through densely stored combustible materials."
+    },
+    {
+      "id": "building-construction-chapter-12-card-74",
+      "front": "What is a cable-membrane structure?",
+      "back": "A freestanding structure that uses suspension cables for support. Also known as a cable-covered structure."
+    },
+    {
+      "id": "building-construction-chapter-12-card-75",
+      "front": "What is a frame-membrane structure?",
+      "back": "A structure supported primarily by a frame or skeleton rather than by load-bearing walls. Also known as a frame-covered structure."
+    },
+    {
+      "id": "building-construction-chapter-12-card-76",
+      "front": "What is a court?",
+      "back": "An exterior area in the center of a building, similar to a courtyard, but usually covered by a skylight to allow natural light and ventilation to interior rooms."
+    }
+  ]
+}

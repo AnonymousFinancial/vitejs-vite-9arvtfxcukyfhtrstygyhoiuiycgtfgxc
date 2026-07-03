@@ -1,0 +1,263 @@
+{
+  "id": "chapter-19",
+  "title": "Chapter 19",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 19 – Aerial Apparatus Strategies and Tactics",
+  "cards": [
+    {
+      "id": "c19-001",
+      "front": "What is investigative mode in fireground operations?",
+      "back": "When personnel investigate the scene to determine the type of strategy needed for mitigation when no obvious fire is present."
+    },
+    {
+      "id": "c19-002",
+      "front": "Who typically determines investigative fire mode?",
+      "back": "The first-arriving company officer."
+    },
+    {
+      "id": "c19-003",
+      "front": "What must the driver/operator (D/O) consider when using an aerial master stream?",
+      "back": "Water volume, stream type, and placement."
+    },
+    {
+      "id": "c19-004",
+      "front": "Why is water supply important when operating an aerial master stream?",
+      "back": "Because insufficient supply can make the stream ineffective and limit water usage at the tip."
+    },
+    {
+      "id": "c19-005",
+      "front": "When should aerial master streams NOT be used during fire operations?",
+      "back": "When fire crews are operating inside the building."
+    },
+    {
+      "id": "c19-006",
+      "front": "Why are external master stream operations dangerous to interior crews?",
+      "back": "Because they pose a serious safety threat to firefighters inside the structure."
+    },
+    {
+      "id": "c19-007",
+      "front": "How much weight does water add to a structure during fire operations?",
+      "back": "About 2,000 pounds for every 250 gpm (1,000 kg per 100 L/min)."
+    },
+    {
+      "id": "c19-008",
+      "front": "Why is water weight a concern during fire operations?",
+      "back": "Because it can contribute to structural collapse, especially in already compromised buildings."
+    },
+    {
+      "id": "c19-009",
+      "front": "Why might a driver/operator (D/O) position the aerial apparatus on the unburned side of a building?",
+      "back": "To keep fire and convection heat away from the unburned portion using the master stream."
+    },
+    {
+      "id": "c19-010",
+      "front": "When is using an aerial device as an exterior standpipe effective?",
+      "back": "When there is no operable standpipe system available."
+    },
+    {
+      "id": "c19-011",
+      "front": "In what situations is using an aerial device as an exterior standpipe effective?",
+      "back": "Parking garage fires; building roof fires; fires on bridges and overpasses; fires in buildings under construction without a standpipe system."
+    },
+    {
+      "id": "c19-012",
+      "front": "Why should victims be lowered from an aerial device instead of jumping?",
+      "back": "Because jumping can create a dynamic load and increase the risk of device failure and injury."
+    },
+    {
+      "id": "c19-013",
+      "front": "Why should firefighters avoid allowing victims to jump onto an aerial ladder or platform?",
+      "back": "Because it can cause catastrophic failure and result in serious injury or death."
+    },
+    {
+      "id": "c19-014",
+      "front": "Who determines if occupants are in immediate danger during an incident?",
+      "back": "The incident commander (IC), company officer, or aerial apparatus D/O."
+    },
+    {
+      "id": "c19-015",
+      "front": "Which occupants are typically in the greatest danger during a fire?",
+      "back": "Those located on or immediately above the fire floor."
+    },
+    {
+      "id": "c19-016",
+      "front": "What is the main objective when using aerial apparatus for rescue?",
+      "back": "To reach as many victims or points of egress as possible with minimal aerial movements."
+    },
+    {
+      "id": "c19-017",
+      "front": "What is the correct priority order for victim rescue using aerial apparatus?",
+      "back": "1. Most severely threatened by hazard conditions; 2. Largest number of people; 3. People remaining in the hazard area; 4. People in exposed areas."
+    },
+    {
+      "id": "c19-018",
+      "front": "How should an aerial ladder be positioned for roof rescue?",
+      "back": "It should be placed so that at least 6 feet (2 m) extends above the edge of the roof."
+    },
+    {
+      "id": "c19-019",
+      "front": "How should an aerial platform be positioned for roof rescue?",
+      "back": "The bottom of the platform should be just above and over the edge of the roof."
+    },
+    {
+      "id": "c19-020",
+      "front": "Why are articulating aerial devices sometimes advantageous over telescoping devices?",
+      "back": "Because they can reach over parapet walls and set a platform down at roof level."
+    },
+    {
+      "id": "c19-021",
+      "front": "What type of articulating aerial devices are especially effective for reaching over obstacles like parapet walls?",
+      "back": "Three-section (also called knuckle or dual-knuckle) articulating devices."
+    },
+    {
+      "id": "c19-022",
+      "front": "Why are solar panels dangerous during fire operations?",
+      "back": "Because they can continue generating electricity when exposed to light, creating shock hazards."
+    },
+    {
+      "id": "c19-023",
+      "front": "Why can’t firefighters fully control electrical current from solar panels during a fire?",
+      "back": "Because light continues to generate electricity, even if power is shut off inside the structure."
+    },
+    {
+      "id": "c19-024",
+      "front": "Why is water application dangerous on solar panel fires?",
+      "back": "Electrical current can travel back down the water stream and cause electrocution."
+    },
+    {
+      "id": "c19-025",
+      "front": "Why can damaged solar panels remain hazardous after a fire?",
+      "back": "Because they may still produce electricity even after flames are extinguished."
+    },
+    {
+      "id": "c19-026",
+      "front": "How does pooling water affect solar panel hazards?",
+      "back": "It can increase the risk of electrical shock."
+    },
+    {
+      "id": "c19-027",
+      "front": "What is the recommended safe distance when operating near solar panels?",
+      "back": "15 feet (5 m) with a straight stream; 20 feet (6 m) with a solid stream."
+    },
+    {
+      "id": "c19-028",
+      "front": "What is the “knee seat” position during ladder rescue?",
+      "back": "A position where the firefighter and victim face each other, with the firefighter kneeling and one foot placed one rung above the other."
+    },
+    {
+      "id": "c19-029",
+      "front": "What must be considered when using rope and hardware with lifting eyes?",
+      "back": "They must be appropriate for the load being lifted."
+    },
+    {
+      "id": "c19-030",
+      "front": "What standard must rope and hardware comply with when used with lifting eyes?",
+      "back": "NFPA 2500 (Standard for Operations and Training for Technical Search and Rescue Incidents and Life Safety Rope and Equipment for Emergency Services, 2022 Edition)."
+    },
+    {
+      "id": "c19-031",
+      "front": "Who should rig rope and hardware used with lifting eyes?",
+      "back": "An individual trained in proper rope rescue techniques."
+    },
+    {
+      "id": "c19-032",
+      "front": "Where should the working end of a lowering line be anchored when lifting objects with an aerial device?",
+      "back": "To a lower section of the ladder."
+    },
+    {
+      "id": "c19-033",
+      "front": "How does the rope move when attached to a lower ladder section during lifting operations?",
+      "back": "It is raised when the device extends and lowered when the device retracts."
+    },
+    {
+      "id": "c19-034",
+      "front": "What happens if the rope passes through a pulley and the working end is anchored to the ground?",
+      "back": "The load on the aerial device increases with the weight of the load and the tension in the rope."
+    },
+    {
+      "id": "c19-035",
+      "front": "Why is anchoring a rope to the ground during aerial lifting dangerous?",
+      "back": "It can multiply the load and cause device damage, tipping, or collapse."
+    },
+    {
+      "id": "c19-036",
+      "front": "What types of water rescues involving aerial apparatus are typically discouraged?",
+      "back": "Removing vehicles from high water across roadways; rescuing victims trapped on trees or elevated objects during flooding."
+    },
+    {
+      "id": "c19-037",
+      "front": "What are the two safety reasons aerial devices are limited to light- and medium-duty use in water rescues?",
+      "back": "1. Difficulty finding a suitable location to stabilize the apparatus; 2. Risk of the aerial device contacting swift-moving water, which can exert dangerous forces."
+    },
+    {
+      "id": "c19-038",
+      "front": "Why is selecting a suitable location critical when using aerial apparatus for water rescue?",
+      "back": "To ensure the apparatus can be properly stabilized."
+    },
+    {
+      "id": "c19-039",
+      "front": "Why is swift water dangerous when operating an aerial device?",
+      "back": "Because it can exert strong forces on the apparatus if it contacts the water, increasing risk of instability or damage."
+    },
+    {
+      "id": "c19-040",
+      "front": "How should aerial apparatus be positioned to maximize access around a building?",
+      "back": "It should be set up on a corner of the building, allowing access to two sides."
+    },
+    {
+      "id": "c19-041",
+      "front": "Which factors must be considered to determine what type of fire attack is possible?",
+      "back": "Building conditions, fire location, resources available, and risk to personnel."
+    },
+    {
+      "id": "c19-042",
+      "front": "What is a defensive fire attack?",
+      "back": "An attack made from the exterior when interior operations are unsafe."
+    },
+    {
+      "id": "c19-043",
+      "front": "How does wind influence fire behavior?",
+      "back": "It can increase fire spread, intensity, and direction of fire movement."
+    },
+    {
+      "id": "c19-044",
+      "front": "How can fire conditions create their own wind?",
+      "back": "Through heat and convection currents drawing air into the fire."
+    },
+    {
+      "id": "c19-045",
+      "front": "In an ideal situation, what is the best rescue approach using aerial apparatus?",
+      "back": "To rescue the greatest number of victims with the least amount of aerial movement."
+    },
+    {
+      "id": "c19-046",
+      "front": "What are the three advantages of positioning aerial apparatus at a corner?",
+      "back": "Access to two sides of the building; improved reach and flexibility; better positioning options for operations."
+    },
+    {
+      "id": "c19-047",
+      "front": "When multiple groups of victims are in danger, which group should be prioritized?",
+      "back": "The group in the greatest immediate danger."
+    },
+    {
+      "id": "c19-048",
+      "front": "What should the driver/operator (D/O) do first when maneuvering to reach a victim in an elevated position?",
+      "back": "Position the aerial device properly before extending or operating it."
+    },
+    {
+      "id": "c19-049",
+      "front": "How many firefighters are typically required to move unconscious victims using aerial platforms?",
+      "back": "At least two firefighters."
+    },
+    {
+      "id": "c19-050",
+      "front": "Where should aerial apparatus be positioned for roof ventilation operations?",
+      "back": "To provide safe and effective access to the roof area."
+    },
+    {
+      "id": "c19-051",
+      "front": "What factors contribute to successful communication during aerial operations?",
+      "back": "Clear signals, consistent commands, and coordination between personnel."
+    }
+  ]
+}

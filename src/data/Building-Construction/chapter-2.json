@@ -1,0 +1,1043 @@
+{
+  "id": "building-construction-chapter-2",
+  "title": "Chapter 2",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 2 – Building Construction Types and Occupancies",
+  "cards": [
+    {
+      "id": "building-construction-chapter-2-card-1",
+      "front": "What are the five building construction types?",
+      "back": "Type I — Fire-Resistive\nType II — Noncombustible or Protected Combustible\nType III — Ordinary\nType IV — Mass Timber\nType V — Wood Frame"
+    },
+    {
+      "id": "building-construction-chapter-2-card-2",
+      "front": "What is the structural frame material in Type II construction?",
+      "back": "Noncombustible."
+    },
+    {
+      "id": "building-construction-chapter-2-card-3",
+      "front": "What are the bearing walls and floor/ceiling assemblies made of in Type II construction?",
+      "back": "Noncombustible materials."
+    },
+    {
+      "id": "building-construction-chapter-2-card-4",
+      "front": "What type of structural frame is used in Type I fire-resistive construction?",
+      "back": "Protected noncombustible."
+    },
+    {
+      "id": "building-construction-chapter-2-card-5",
+      "front": "What type of bearing walls are used in Type I fire-resistive construction?",
+      "back": "Protected noncombustible."
+    },
+    {
+      "id": "building-construction-chapter-2-card-6",
+      "front": "What type of floor/ceiling assemblies are used in Type I fire-resistive construction?",
+      "back": "Protected noncombustible."
+    },
+    {
+      "id": "building-construction-chapter-2-card-7",
+      "front": "What type of bearing walls are used in Type III ordinary construction?",
+      "back": "Exterior noncombustible walls and interior combustible walls."
+    },
+    {
+      "id": "building-construction-chapter-2-card-8",
+      "front": "What type of structural frame is used in Type III ordinary construction?",
+      "back": "Combustible."
+    },
+    {
+      "id": "building-construction-chapter-2-card-9",
+      "front": "What type of floor/ceiling assemblies are used in Type III ordinary construction?",
+      "back": "Combustible."
+    },
+    {
+      "id": "building-construction-chapter-2-card-10",
+      "front": "What type of structural frame is used in Type IV mass timber construction?",
+      "back": "Combustible."
+    },
+    {
+      "id": "building-construction-chapter-2-card-11",
+      "front": "What type of bearing walls are used in Type IV mass timber construction?",
+      "back": "Combustible/mass timber."
+    },
+    {
+      "id": "building-construction-chapter-2-card-12",
+      "front": "What type of floor/ceiling assemblies are used in Type IV mass timber construction?",
+      "back": "Combustible."
+    },
+    {
+      "id": "building-construction-chapter-2-card-13",
+      "front": "What type of structural frame is used in Type V wood-frame construction?",
+      "back": "Combustible."
+    },
+    {
+      "id": "building-construction-chapter-2-card-14",
+      "front": "What type of bearing walls are used in Type V wood-frame construction?",
+      "back": "Combustible."
+    },
+    {
+      "id": "building-construction-chapter-2-card-15",
+      "front": "What type of floor/ceiling assemblies are used in Type V wood-frame construction?",
+      "back": "Combustible."
+    },
+    {
+      "id": "building-construction-chapter-2-card-16",
+      "front": "Why is lightweight construction not listed as its own construction type?",
+      "back": "Because it is not a construction type itself, but forms components of other construction types."
+    },
+    {
+      "id": "building-construction-chapter-2-card-17",
+      "front": "Which construction type has the highest fire-resistance requirements?",
+      "back": "Type I construction."
+    },
+    {
+      "id": "building-construction-chapter-2-card-18",
+      "front": "What do the numbers in building construction types represent?",
+      "back": "The required fire-resistance rating in hours."
+    },
+    {
+      "id": "building-construction-chapter-2-card-19",
+      "front": "What do the digits in Type I construction classifications represent?",
+      "back": "First digit: Exterior bearing walls\nSecond digit: Structural frame/columns/girders supporting loads\nThird digit: Floor construction"
+    },
+    {
+      "id": "building-construction-chapter-2-card-20",
+      "front": "What does the first digit in a Type I construction classification indicate?",
+      "back": "The fire-resistance rating of exterior bearing walls."
+    },
+    {
+      "id": "building-construction-chapter-2-card-21",
+      "front": "What does the second digit in a Type I construction classification indicate?",
+      "back": "The fire-resistance rating of structural frames, columns, and girders supporting loads."
+    },
+    {
+      "id": "building-construction-chapter-2-card-22",
+      "front": "What does the third digit in a Type I construction classification indicate?",
+      "back": "The fire-resistance rating of floor construction."
+    },
+    {
+      "id": "building-construction-chapter-2-card-23",
+      "front": "How are fire-resistance ratings measured in construction classifications?",
+      "back": "In hours of fire resistance."
+    },
+    {
+      "id": "building-construction-chapter-2-card-24",
+      "front": "What is NFPA 5000?",
+      "back": "NFPA 5000, Building Construction and Safety Code, is a model code that establishes building construction and fire-resistance requirements."
+    },
+    {
+      "id": "building-construction-chapter-2-card-25",
+      "front": "In a Type I construction classification such as 4-2-2, what do the numbers represent?",
+      "back": "4 = exterior bearing walls fire-resistance rating\n2 = structural frame/columns/girders fire-resistance rating\n2 = floor construction fire-resistance rating\nAll ratings are measured in hours of fire resistance."
+    },
+    {
+      "id": "building-construction-chapter-2-card-26",
+      "front": "What is a hazard associated with dropped ceilings in older buildings?",
+      "back": "They may be installed without proper permits after occupancy and conceal combustible materials."
+    },
+    {
+      "id": "building-construction-chapter-2-card-27",
+      "front": "Why can dropped ceilings create fire hazards?",
+      "back": "Because they may hide combustible wiring, concealed spaces, and combustible materials."
+    },
+    {
+      "id": "building-construction-chapter-2-card-28",
+      "front": "How can dropped ceilings affect sprinkler systems?",
+      "back": "They can delay sprinkler activation by preventing heat from reaching sprinkler heads."
+    },
+    {
+      "id": "building-construction-chapter-2-card-29",
+      "front": "How can dropped ceilings affect fire spread?",
+      "back": "Fire may travel undetected through concealed spaces to other parts of the building."
+    },
+    {
+      "id": "building-construction-chapter-2-card-30",
+      "front": "Why can firefighting be more difficult in buildings with dropped ceilings?",
+      "back": "Water application from traditional suppression methods may be less effective."
+    },
+    {
+      "id": "building-construction-chapter-2-card-31",
+      "front": "What materials are most commonly used in Type I buildings?",
+      "back": "Protected steel frames and reinforced concrete."
+    },
+    {
+      "id": "building-construction-chapter-2-card-32",
+      "front": "How do noncombustible and limited-combustible materials affect fire in Type I buildings?",
+      "back": "They help control the combustibility of the materials in the building."
+    },
+    {
+      "id": "building-construction-chapter-2-card-33",
+      "front": "What contributes most of the fuel for a fire in Type I construction?",
+      "back": "The contents of the building."
+    },
+    {
+      "id": "building-construction-chapter-2-card-34",
+      "front": "Why do fire-resistive components in Type I construction collect heat from a fire?",
+      "back": "Because they are designed to absorb and transfer heat."
+    },
+    {
+      "id": "building-construction-chapter-2-card-35",
+      "front": "What fire-resistance property does unprotected steel have?",
+      "back": "No fire resistance."
+    },
+    {
+      "id": "building-construction-chapter-2-card-36",
+      "front": "How is steel protected in Type I construction?",
+      "back": "By using it in combination with fire-resistive materials."
+    },
+    {
+      "id": "building-construction-chapter-2-card-37",
+      "front": "What combustible materials may be permitted in Type I construction?",
+      "back": "Limited amounts of combustible materials, such as fire-retardant-treated wood (FRTW)."
+    },
+    {
+      "id": "building-construction-chapter-2-card-38",
+      "front": "Where may fire-retardant-treated wood (FRTW) be allowed in Type I construction?",
+      "back": "In roofs or interior partitions."
+    },
+    {
+      "id": "building-construction-chapter-2-card-39",
+      "front": "What minimum fire-resistance rating is required for structural components in protected noncombustible construction?",
+      "back": "A minimum one-hour fire-resistance rating."
+    },
+    {
+      "id": "building-construction-chapter-2-card-40",
+      "front": "How does Type II protected noncombustible construction compare to Type I fire-resistive construction?",
+      "back": "It provides a degree of structural fire protection similar to Type I, but with lower fire-resistance requirements."
+    },
+    {
+      "id": "building-construction-chapter-2-card-41",
+      "front": "What is a major hazard of unprotected noncombustible construction?",
+      "back": "Structural components have no fire resistance."
+    },
+    {
+      "id": "building-construction-chapter-2-card-42",
+      "front": "Can unprotected noncombustible buildings be expected to provide structural stability under fire conditions?",
+      "back": "No."
+    },
+    {
+      "id": "building-construction-chapter-2-card-43",
+      "front": "What factors affect how quickly unprotected steel members fail during a fire?",
+      "back": "Ceiling height of the building\nSize of the unprotected steel members\nIntensity and duration of the fire"
+    },
+    {
+      "id": "building-construction-chapter-2-card-44",
+      "front": "What roof-construction exception may building codes allow in Type II noncombustible construction?",
+      "back": "The roof may be allowed to have no more than a 20-foot (6.1 m) above-floor limit omission of a fire-resistive rating."
+    },
+    {
+      "id": "building-construction-chapter-2-card-45",
+      "front": "Why can Type II noncombustible buildings be dangerous to firefighters during a fire?",
+      "back": "Because they may appear similar to Type I fire-resistive buildings even though they have lower fire resistance."
+    },
+    {
+      "id": "building-construction-chapter-2-card-46",
+      "front": "How can a high fuel load affect the roof construction in a Type II noncombustible building?",
+      "back": "The roof construction can fail if exposed to fire with a high fuel load."
+    },
+    {
+      "id": "building-construction-chapter-2-card-47",
+      "front": "What is another name for Type III construction?",
+      "back": "Ordinary construction."
+    },
+    {
+      "id": "building-construction-chapter-2-card-48",
+      "front": "What materials are commonly used for exterior walls in Type III ordinary construction?",
+      "back": "Masonry\nConcrete block\nConcrete slab\nStone"
+    },
+    {
+      "id": "building-construction-chapter-2-card-49",
+      "front": "What are the two subclassifications of Type III construction?",
+      "back": "Protected and unprotected."
+    },
+    {
+      "id": "building-construction-chapter-2-card-50",
+      "front": "What does the IBC call protected Type III construction?",
+      "back": "Type III-A construction."
+    },
+    {
+      "id": "building-construction-chapter-2-card-51",
+      "front": "What does the IBC call unprotected Type III construction?",
+      "back": "Type III-B construction."
+    },
+    {
+      "id": "building-construction-chapter-2-card-52",
+      "front": "What does the NFPA call protected Type III construction?",
+      "back": "Type III (211)."
+    },
+    {
+      "id": "building-construction-chapter-2-card-53",
+      "front": "What does the NFPA call unprotected Type III construction?",
+      "back": "Type III (200)."
+    },
+    {
+      "id": "building-construction-chapter-2-card-54",
+      "front": "How may unprotected steel be used in Type III unprotected construction?",
+      "back": "To support combustible members, such as combustible roof decks."
+    },
+    {
+      "id": "building-construction-chapter-2-card-55",
+      "front": "What combustible material may the IBC permit in Type III construction exterior wall assemblies?",
+      "back": "Fire-retardant-treated wood framing and sheathing."
+    },
+    {
+      "id": "building-construction-chapter-2-card-56",
+      "front": "What fire-resistance rating must fire-retardant-treated wood framing and sheathing have to comply in Type III exterior wall assemblies?",
+      "back": "A two-hour fire-resistance rating or less."
+    },
+    {
+      "id": "building-construction-chapter-2-card-57",
+      "front": "When were many legacy Type III construction buildings built?",
+      "back": "From the late 1800s through the mid-1900s."
+    },
+    {
+      "id": "building-construction-chapter-2-card-58",
+      "front": "Why can legacy Type III buildings pose a danger to firefighters?",
+      "back": "Because renovations, occupancy changes, and hidden void spaces can create serious fire hazards."
+    },
+    {
+      "id": "building-construction-chapter-2-card-59",
+      "front": "Why may legacy Type III buildings have both increased fire danger and collapse hazards?",
+      "back": "Because of void spaces, age, remodeling, and deteriorated structural components."
+    },
+    {
+      "id": "building-construction-chapter-2-card-60",
+      "front": "What are common collapse hazards in legacy Type III construction?",
+      "back": "Fire cuts in beams and girders supporting floors and ceilings\nUnsupported ornamental parapet walls"
+    },
+    {
+      "id": "building-construction-chapter-2-card-61",
+      "front": "What is another name for Type IV construction?",
+      "back": "Mass timber or heavy timber (HT) construction."
+    },
+    {
+      "id": "building-construction-chapter-2-card-62",
+      "front": "What size lumber characterizes Type IV mass timber construction?",
+      "back": "Large-dimension timber greater than 4 inches (100 mm) on all sides."
+    },
+    {
+      "id": "building-construction-chapter-2-card-63",
+      "front": "What materials are exterior walls made of in Type IV construction?",
+      "back": "Noncombustible materials."
+    },
+    {
+      "id": "building-construction-chapter-2-card-64",
+      "front": "What type of wood framing is permitted within interior wall assemblies in Type IV construction?",
+      "back": "Fire-retardant-treated wood framing."
+    },
+    {
+      "id": "building-construction-chapter-2-card-65",
+      "front": "What fire-resistance feature do wood floors and roofs in Type IV construction provide?",
+      "back": "They provide a means for fire to travel."
+    },
+    {
+      "id": "building-construction-chapter-2-card-66",
+      "front": "What minimum fire-resistance rating must non-wood materials used in Type IV construction have?",
+      "back": "At least a one-hour fire-resistance rating."
+    },
+    {
+      "id": "building-construction-chapter-2-card-67",
+      "front": "Why are Type IV structures considered stable and resistant to collapse during fire conditions?",
+      "back": "Because the heavy timber structural elements have an insulating effect that slows heat penetration."
+    },
+    {
+      "id": "building-construction-chapter-2-card-68",
+      "front": "What is glulam lumber?",
+      "back": "A structural member created by gluing together large-dimension lumber into a glued laminated (glulam) beam."
+    },
+    {
+      "id": "building-construction-chapter-2-card-69",
+      "front": "Where are glulam beams commonly used?",
+      "back": "In churches, auditoriums, and other large vaulted facilities."
+    },
+    {
+      "id": "building-construction-chapter-2-card-70",
+      "front": "What Type IV construction subclassifications has the IBC added?",
+      "back": "Type IV-A\nType IV-B\nType IV-C\nType IV-HT"
+    },
+    {
+      "id": "building-construction-chapter-2-card-71",
+      "front": "What are the Type IV construction subclassifications based on?",
+      "back": "The required fire-resistance rating and the size of the timber elements, including cross-laminated timber."
+    },
+    {
+      "id": "building-construction-chapter-2-card-72",
+      "front": "What is another name for Type V construction?",
+      "back": "Wood-frame or frame construction."
+    },
+    {
+      "id": "building-construction-chapter-2-card-73",
+      "front": "What structural components are combustible in Type V construction?",
+      "back": "Bearing walls\nNonbearing walls\nFloors\nRoofs\nColumns\nPartitions"
+    },
+    {
+      "id": "building-construction-chapter-2-card-74",
+      "front": "What provides fire resistance to noncombustible coverings in Type V construction?",
+      "back": "Gypsum board or other fire-resistive materials."
+    },
+    {
+      "id": "building-construction-chapter-2-card-75",
+      "front": "What is the primary structural support method in Type V construction?",
+      "back": "Using a wood frame."
+    },
+    {
+      "id": "building-construction-chapter-2-card-76",
+      "front": "How are many Type V structures required to achieve a one-hour fire-resistance rating?",
+      "back": "Through the addition of plaster or fire-rated gypsum board."
+    },
+    {
+      "id": "building-construction-chapter-2-card-77",
+      "front": "What construction method uses a light-frame construction system with wood?",
+      "back": "Type V wood-frame construction."
+    },
+    {
+      "id": "building-construction-chapter-2-card-78",
+      "front": "When was light-frame construction introduced in the United States?",
+      "back": "In the 1830s."
+    },
+    {
+      "id": "building-construction-chapter-2-card-79",
+      "front": "What structural elements did light-frame construction eliminate?",
+      "back": "Heavy posts and beams."
+    },
+    {
+      "id": "building-construction-chapter-2-card-80",
+      "front": "What structural components replaced heavy posts and beams in light-frame construction?",
+      "back": "Smaller studs, joists, and rafters."
+    },
+    {
+      "id": "building-construction-chapter-2-card-81",
+      "front": "What types of buildings commonly use light-frame construction today?",
+      "back": "Small residential and commercial buildings."
+    },
+    {
+      "id": "building-construction-chapter-2-card-82",
+      "front": "When does mixed construction occur?",
+      "back": "When a new structure is added to an existing structure of a different construction type."
+    },
+    {
+      "id": "building-construction-chapter-2-card-83",
+      "front": "Why can mixed construction present challenges for emergency responders?",
+      "back": "Because the different construction types may behave differently under fire conditions."
+    },
+    {
+      "id": "building-construction-chapter-2-card-84",
+      "front": "What is one concern when a building addition uses a different construction type?",
+      "back": "The addition may exceed the height restrictions for one of the construction types already present in the building."
+    },
+    {
+      "id": "building-construction-chapter-2-card-85",
+      "front": "What do NFPA 101 and NFPA 5000 require for openings in fire walls?",
+      "back": "Protective assemblies, such as doors and windows."
+    },
+    {
+      "id": "building-construction-chapter-2-card-86",
+      "front": "What is the purpose of fire tests such as NFPA 252, NFPA 257, and NFPA 258?",
+      "back": "To determine a fire protection rating."
+    },
+    {
+      "id": "building-construction-chapter-2-card-87",
+      "front": "What does NFPA 252 test?",
+      "back": "Fire doors and opening protectives."
+    },
+    {
+      "id": "building-construction-chapter-2-card-88",
+      "front": "What does NFPA 257 test?",
+      "back": "Fire tests of window and glass block assemblies."
+    },
+    {
+      "id": "building-construction-chapter-2-card-89",
+      "front": "What criteria does NFPA 258 provide?",
+      "back": "Fire test criteria for door assemblies."
+    },
+    {
+      "id": "building-construction-chapter-2-card-90",
+      "front": "What are the only standardized fire test methods universally accepted by building codes?",
+      "back": "ASTM E119, Standard Test Methods for Fire Tests of Building Construction and Materials, and ANSI/UL 263."
+    },
+    {
+      "id": "building-construction-chapter-2-card-91",
+      "front": "What do ASTM E119 and ANSI/UL 263 evaluate?",
+      "back": "Fire tests of building construction and materials."
+    },
+    {
+      "id": "building-construction-chapter-2-card-92",
+      "front": "What is the purpose of a calorimeter in fire resistance testing?",
+      "back": "To measure the heat during a fire resistance rating test in a controlled lab."
+    },
+    {
+      "id": "building-construction-chapter-2-card-93",
+      "front": "When was ASTM E119 first published?",
+      "back": "1918."
+    },
+    {
+      "id": "building-construction-chapter-2-card-94",
+      "front": "What organization published ASTM E119?",
+      "back": "ASTM International."
+    },
+    {
+      "id": "building-construction-chapter-2-card-95",
+      "front": "What is the purpose of the ASTM E119 test?",
+      "back": "To quantify the performance of building materials under controlled conditions of heat and flame."
+    },
+    {
+      "id": "building-construction-chapter-2-card-96",
+      "front": "What does ASTM E119 provide relative to fire resistance ratings?",
+      "back": "A relative comparison between fire-resistant products and assemblies, but not an incorporated all factors that may be present under actual fire conditions."
+    },
+    {
+      "id": "building-construction-chapter-2-card-97",
+      "front": "What does ASTM E119 establish in building codes?",
+      "back": "The required performance standards."
+    },
+    {
+      "id": "building-construction-chapter-2-card-98",
+      "front": "What is the primary means used to determine a fire resistance rating in ASTM E119?",
+      "back": "Subjecting the component to the heat of a fire."
+    },
+    {
+      "id": "building-construction-chapter-2-card-99",
+      "front": "What is the first protocol involved in ASTM E119 testing?",
+      "back": "Exposing a test specimen to a calibrated standard fire."
+    },
+    {
+      "id": "building-construction-chapter-2-card-100",
+      "front": "How is the ASTM E119 test specimen constructed?",
+      "back": "Substantially the same way it would be in the field."
+    },
+    {
+      "id": "building-construction-chapter-2-card-101",
+      "front": "What follows the prescribed time-temperature curve in ASTM E119 testing?",
+      "back": "The standard fire."
+    },
+    {
+      "id": "building-construction-chapter-2-card-102",
+      "front": "What is the ASTM E119 fire load based solely on?",
+      "back": "Wood and paper products."
+    },
+    {
+      "id": "building-construction-chapter-2-card-103",
+      "front": "What has remained unchanged in ASTM E119 testing?",
+      "back": "The fire load based on wood and paper products."
+    },
+    {
+      "id": "building-construction-chapter-2-card-104",
+      "front": "What dictates the required temperature of a specimen at a given time during ASTM E119 testing?",
+      "back": "The standardized time-temperature curve."
+    },
+    {
+      "id": "building-construction-chapter-2-card-105",
+      "front": "What is the acceptance criteria at the end of the first ASTM E119 protocol?",
+      "back": "Heat and smoke must not penetrate through or past the assembly."
+    },
+    {
+      "id": "building-construction-chapter-2-card-106",
+      "front": "When is an ASTM E119 fire test considered a failure?",
+      "back": "If either of the specified failure conditions occurs."
+    },
+    {
+      "id": "building-construction-chapter-2-card-107",
+      "front": "What happens if gases ignite a dry cotton pad during ASTM E119 testing?",
+      "back": "The assembly is considered breached and the test fails."
+    },
+    {
+      "id": "building-construction-chapter-2-card-108",
+      "front": "How far from the surface is the dry cotton pad placed during ASTM E119 testing?",
+      "back": "25 mm (1 in.)."
+    },
+    {
+      "id": "building-construction-chapter-2-card-109",
+      "front": "How long must gas ignition occur on the cotton pad to constitute failure in ASTM E119 testing?",
+      "back": "30 seconds."
+    },
+    {
+      "id": "building-construction-chapter-2-card-110",
+      "front": "What temperature increase on the unexposed surface causes failure in ASTM E119 testing?",
+      "back": "More than 250°F (121°C)."
+    },
+    {
+      "id": "building-construction-chapter-2-card-111",
+      "front": "What occurs in the second ASTM E119 protocol?",
+      "back": "The specimen is exposed to the calibrated standard fire for half the time, not to exceed one hour."
+    },
+    {
+      "id": "building-construction-chapter-2-card-112",
+      "front": "What test follows completion of the ASTM E119 fire test?",
+      "back": "The hose stream test."
+    },
+    {
+      "id": "building-construction-chapter-2-card-113",
+      "front": "What type of nozzle is used in the ASTM E119 hose stream test?",
+      "back": "A smooth bore nozzle."
+    },
+    {
+      "id": "building-construction-chapter-2-card-114",
+      "front": "What nozzle pressure is used during the ASTM E119 hose stream test?",
+      "back": "30 psi (207 kPa)."
+    },
+    {
+      "id": "building-construction-chapter-2-card-115",
+      "front": "How far from the specimen is the hose stream nozzle positioned during ASTM E119 testing?",
+      "back": "20 ft (6 m)."
+    },
+    {
+      "id": "building-construction-chapter-2-card-116",
+      "front": "How is the hose stream test duration determined in ASTM E119 testing?",
+      "back": "By the rating of the wall."
+    },
+    {
+      "id": "building-construction-chapter-2-card-117",
+      "front": "What does acceptance of the hose stream test indicate?",
+      "back": "That passage of water from the hose stream did not penetrate through or past the assembly."
+    },
+    {
+      "id": "building-construction-chapter-2-card-118",
+      "front": "What is an occupancy classification?",
+      "back": "The primary purpose of a building or portion of a building."
+    },
+    {
+      "id": "building-construction-chapter-2-card-119",
+      "front": "Why are many occupancy classifications established?",
+      "back": "Because certain occupancies have higher fire loads and historically greater numbers of occupants than other buildings or spaces."
+    },
+    {
+      "id": "building-construction-chapter-2-card-120",
+      "front": "Why does an elementary school have fewer combustibles than a warehouse storage classification?",
+      "back": "Because it has more occupants than a warehouse storage classification."
+    },
+    {
+      "id": "building-construction-chapter-2-card-121",
+      "front": "What do the AHJs adopt to establish occupancy classifications?",
+      "back": "Building codes."
+    },
+    {
+      "id": "building-construction-chapter-2-card-122",
+      "front": "What are occupancy classifications based on?",
+      "back": "The anticipated use of the space."
+    },
+    {
+      "id": "building-construction-chapter-2-card-123",
+      "front": "What organizations develop the model codes used for most building codes?",
+      "back": "Third-party organizations such as the ICC and NFPA."
+    },
+    {
+      "id": "building-construction-chapter-2-card-124",
+      "front": "What does ICC stand for?",
+      "back": "International Code Council."
+    },
+    {
+      "id": "building-construction-chapter-2-card-125",
+      "front": "What type of construction is most commonly associated with residential occupancies?",
+      "back": "Frame construction, Type V."
+    },
+    {
+      "id": "building-construction-chapter-2-card-126",
+      "front": "What are common hazards associated with residential occupancies?",
+      "back": "Fire loading, truss construction, renovations, and rapid extension in voids."
+    },
+    {
+      "id": "building-construction-chapter-2-card-127",
+      "front": "What type of construction is most commonly associated with commercial occupancies?",
+      "back": "Ordinary construction, Type III."
+    },
+    {
+      "id": "building-construction-chapter-2-card-128",
+      "front": "What are common hazards associated with commercial occupancies?",
+      "back": "Fire loading, truss construction, rapid extension in voids, and unknown occupancy change."
+    },
+    {
+      "id": "building-construction-chapter-2-card-129",
+      "front": "What type of construction is most commonly associated with educational occupancies?",
+      "back": "Noncombustible construction, Type II."
+    },
+    {
+      "id": "building-construction-chapter-2-card-130",
+      "front": "What are common hazards associated with educational occupancies?",
+      "back": "Unprotected structural steel, collapse, and localized high fire load."
+    },
+    {
+      "id": "building-construction-chapter-2-card-131",
+      "front": "What types of construction are most commonly associated with business occupancies?",
+      "back": "Noncombustible Type II and Ordinary Type III."
+    },
+    {
+      "id": "building-construction-chapter-2-card-132",
+      "front": "What are common hazards associated with business occupancies?",
+      "back": "Unknown change of occupancies, difficult to ventilate, and high fire load."
+    },
+    {
+      "id": "building-construction-chapter-2-card-133",
+      "front": "What types of construction are most commonly associated with industrial occupancies?",
+      "back": "Fire-Resistive Type I and Noncombustible Type II."
+    },
+    {
+      "id": "building-construction-chapter-2-card-134",
+      "front": "What are common hazards associated with industrial occupancies?",
+      "back": "Hazardous materials and difficult to ventilate."
+    },
+    {
+      "id": "building-construction-chapter-2-card-135",
+      "front": "What does IBC stand for?",
+      "back": "International Building Code."
+    },
+    {
+      "id": "building-construction-chapter-2-card-136",
+      "front": "According to the ICC, what codes directly govern building occupancy?",
+      "back": "The International Building Code (IBC) and the International Residential Code (IRC)."
+    },
+    {
+      "id": "building-construction-chapter-2-card-137",
+      "front": "What occupancies do IRC provisions apply to?",
+      "back": "One- and two-family dwellings that are less than three stories above grade plane."
+    },
+    {
+      "id": "building-construction-chapter-2-card-138",
+      "front": "What occupancy types do IRC provisions apply to?",
+      "back": "Single-family homes, duplexes, and townhouses."
+    },
+    {
+      "id": "building-construction-chapter-2-card-139",
+      "front": "Why can there be considerable variation in hazards within International Building Code classifications?",
+      "back": "Because there are examples of buildings where IRC provisions apply within IBC classifications."
+    },
+    {
+      "id": "building-construction-chapter-2-card-140",
+      "front": "How many subgroups are contained within the 10 major occupancy classifications in the IBC?",
+      "back": "A total of 26 subgroups."
+    },
+    {
+      "id": "building-construction-chapter-2-card-141",
+      "front": "What is Group A in the IBC occupancy classifications?",
+      "back": "Assembly."
+    },
+    {
+      "id": "building-construction-chapter-2-card-142",
+      "front": "What is Group B in the IBC occupancy classifications?",
+      "back": "Business."
+    },
+    {
+      "id": "building-construction-chapter-2-card-143",
+      "front": "What is Group E in the IBC occupancy classifications?",
+      "back": "Educational."
+    },
+    {
+      "id": "building-construction-chapter-2-card-144",
+      "front": "What is Group F in the IBC occupancy classifications?",
+      "back": "Factory and Industrial."
+    },
+    {
+      "id": "building-construction-chapter-2-card-145",
+      "front": "What is Group H in the IBC occupancy classifications?",
+      "back": "High Hazard."
+    },
+    {
+      "id": "building-construction-chapter-2-card-146",
+      "front": "What is Group I in the IBC occupancy classifications?",
+      "back": "Institutional."
+    },
+    {
+      "id": "building-construction-chapter-2-card-147",
+      "front": "What is Group M in the IBC occupancy classifications?",
+      "back": "Mercantile."
+    },
+    {
+      "id": "building-construction-chapter-2-card-148",
+      "front": "What is Group R in the IBC occupancy classifications?",
+      "back": "Residential."
+    },
+    {
+      "id": "building-construction-chapter-2-card-149",
+      "front": "What is Group S in the IBC occupancy classifications?",
+      "back": "Storage."
+    },
+    {
+      "id": "building-construction-chapter-2-card-150",
+      "front": "What is Group U in the IBC occupancy classifications?",
+      "back": "Utility and Miscellaneous."
+    },
+    {
+      "id": "building-construction-chapter-2-card-151",
+      "front": "What determines the specific requirements for separated mixed-use structures?",
+      "back": "Local building codes."
+    },
+    {
+      "id": "building-construction-chapter-2-card-152",
+      "front": "What can required separations range from in mixed-use structures?",
+      "back": "One to three hours."
+    },
+    {
+      "id": "building-construction-chapter-2-card-153",
+      "front": "How can a sprinklered building affect required occupancy separation?",
+      "back": "The building code may permit a reduction in the required occupancy separation."
+    },
+    {
+      "id": "building-construction-chapter-2-card-154",
+      "front": "What is fuel load?",
+      "back": "The total quantity of combustible material in a compartment."
+    },
+    {
+      "id": "building-construction-chapter-2-card-155",
+      "front": "Why is fuel load important in fire safety?",
+      "back": "It is a critical factor in determining the fire safety requirements of a space."
+    },
+    {
+      "id": "building-construction-chapter-2-card-156",
+      "front": "What materials are included in a building’s fuel load?",
+      "back": "All combustible materials in the building’s construction, including wood framing, floors, ceilings, and furnishings."
+    },
+    {
+      "id": "building-construction-chapter-2-card-157",
+      "front": "What does fuel load contribute to during a fire?",
+      "back": "The calculation of the fire load."
+    },
+    {
+      "id": "building-construction-chapter-2-card-158",
+      "front": "What is fire load?",
+      "back": "The maximum amount of heat that can be released if the fuel is consumed."
+    },
+    {
+      "id": "building-construction-chapter-2-card-159",
+      "front": "How is fire load measured?",
+      "back": "As the energy and heat of the fire when the fuel is consumed."
+    },
+    {
+      "id": "building-construction-chapter-2-card-160",
+      "front": "What is the product of the combustible weight multiplied by its heat of combustion?",
+      "back": "Fire load."
+    },
+    {
+      "id": "building-construction-chapter-2-card-161",
+      "front": "In what units is fire load expressed?",
+      "back": "Pounds per square foot (kg/m²)."
+    },
+    {
+      "id": "building-construction-chapter-2-card-162",
+      "front": "What can fire load be used as an estimate of?",
+      "back": "The total potential heat release or thermal energy to which a building may be subjected when all combustibles become fully involved in fire."
+    },
+    {
+      "id": "building-construction-chapter-2-card-163",
+      "front": "What determines how the fire load varies?",
+      "back": "The heat of combustion."
+    },
+    {
+      "id": "building-construction-chapter-2-card-164",
+      "front": "What do model building codes contain explicit criteria for differentiating between?",
+      "back": "Combustible and noncombustible materials."
+    },
+    {
+      "id": "building-construction-chapter-2-card-165",
+      "front": "What is the most commonly used test for determining combustibility?",
+      "back": "ASTM E136, Standard Test Method for Behavior of Materials in a Vertical Tube Furnace at 750°C."
+    },
+    {
+      "id": "building-construction-chapter-2-card-166",
+      "front": "At what temperature is the ASTM E136 combustibility test conducted?",
+      "back": "750°C."
+    },
+    {
+      "id": "building-construction-chapter-2-card-167",
+      "front": "What does HRR stand for?",
+      "back": "Heat Release Rate."
+    },
+    {
+      "id": "building-construction-chapter-2-card-168",
+      "front": "How does the rate at which fuel burns affect a fire?",
+      "back": "It affects the severity of the fire."
+    },
+    {
+      "id": "building-construction-chapter-2-card-169",
+      "front": "How does available fuel affect HRR?",
+      "back": "The faster the available fuel burns, the greater the HRR."
+    },
+    {
+      "id": "building-construction-chapter-2-card-170",
+      "front": "Besides fuel burn rate, what else affects HRR?",
+      "back": "The rate at which fuel and available oxygen combine."
+    },
+    {
+      "id": "building-construction-chapter-2-card-171",
+      "front": "How do materials with high exposed surface area affect HRR?",
+      "back": "They burn more rapidly and have a correspondingly higher HRR."
+    },
+    {
+      "id": "building-construction-chapter-2-card-172",
+      "front": "Why is it important to understand fuel loads when considering fire load and HRR?",
+      "back": "Because fuel load affects the HRR."
+    },
+    {
+      "id": "building-construction-chapter-2-card-173",
+      "front": "What do fuel load and fire load predict?",
+      "back": "The potential severity of a fire."
+    },
+    {
+      "id": "building-construction-chapter-2-card-174",
+      "front": "What determines the fire load?",
+      "back": "Fuel load."
+    },
+    {
+      "id": "building-construction-chapter-2-card-175",
+      "front": "What does the interdependency between fuel load and fire load mean?",
+      "back": "That a higher fuel load yields a higher fire load."
+    },
+    {
+      "id": "building-construction-chapter-2-card-176",
+      "front": "Are the terms fire load and fuel load often used interchangeably?",
+      "back": "Yes."
+    },
+    {
+      "id": "building-construction-chapter-2-card-177",
+      "front": "What is HRR a measure of?",
+      "back": "The fire’s power and its based on building occupancy and resulting fire load."
+    },
+    {
+      "id": "building-construction-chapter-2-card-178",
+      "front": "In what units is HRR measured?",
+      "back": "Watts (W) or Joules per Second (J/s)."
+    },
+    {
+      "id": "building-construction-chapter-2-card-179",
+      "front": "Why is HRR critical in understanding fire behavior?",
+      "back": "Because it helps determine the severity and growth of a fire."
+    },
+    {
+      "id": "building-construction-chapter-2-card-180",
+      "front": "What are the five major types of building construction?",
+      "back": "Type I Fire-Resistive, Type II Noncombustible, Type III Ordinary, Type IV Heavy Timber, and Type V Wood-Frame."
+    },
+    {
+      "id": "building-construction-chapter-2-card-181",
+      "front": "What are the differences between Type I and Type II construction?",
+      "back": "Type I construction has fire-resistance-rated structural elements, while Type II construction uses noncombustible materials with little or no fire-resistance protection."
+    },
+    {
+      "id": "building-construction-chapter-2-card-182",
+      "front": "What are characteristics of Type III construction?",
+      "back": "Exterior walls are noncombustible while interior structural members may be combustible."
+    },
+    {
+      "id": "building-construction-chapter-2-card-183",
+      "front": "What characterizes Type IV construction?",
+      "back": "Heavy timber structural members and limited concealed spaces."
+    },
+    {
+      "id": "building-construction-chapter-2-card-184",
+      "front": "Which building construction type permits all major structural components to be combustible?",
+      "back": "Type V construction."
+    },
+    {
+      "id": "building-construction-chapter-2-card-185",
+      "front": "How do fire resistance ratings identify?",
+      "back": "The length of time a building component can withstand fire exposure under standardized testing conditions."
+    },
+    {
+      "id": "building-construction-chapter-2-card-186",
+      "front": "How does the ASTM E119 test determine fire resistance?",
+      "back": "By exposing a specimen to a standardized fire and evaluating its ability to prevent heat, smoke, flame, and water penetration."
+    },
+    {
+      "id": "building-construction-chapter-2-card-187",
+      "front": "What is the purpose of occupancy classifications?",
+      "back": "To classify buildings based on their intended use and associated fire and life safety hazards."
+    },
+    {
+      "id": "building-construction-chapter-2-card-188",
+      "front": "What are the International Building Code (IBC) occupancy classifications?",
+      "back": "Assembly (A), Business (B), Educational (E), Factory and Industrial (F), High Hazard (H), Institutional (I), Mercantile (M), Residential (R), Storage (S), and Utility and Miscellaneous (U)."
+    },
+    {
+      "id": "building-construction-chapter-2-card-189",
+      "front": "What are the National Fire Protection Association (NFPA) occupancy classifications?",
+      "back": "NFPA occupancy classifications categorize buildings and spaces according to their use and associated hazards for fire protection purposes."
+    },
+    {
+      "id": "building-construction-chapter-2-card-190",
+      "front": "Define fuel load and fire load.",
+      "back": "Fuel load is the total quantity of combustible material in a compartment, while fire load is the total potential heat energy released if the fuel is consumed."
+    },
+    {
+      "id": "building-construction-chapter-2-card-191",
+      "front": "Why is understanding heat release rate (HRR) critical to determining how severe a fire exposure could be to the building structure?",
+      "back": "Because HRR measures how rapidly energy is released during a fire, helping predict fire growth and severity."
+    },
+    {
+      "id": "building-construction-chapter-2-card-192",
+      "front": "What is ASTM International?",
+      "back": "A voluntary standards-setting organization that sets guidelines on characteristics and performance of materials, products, systems, and services."
+    },
+    {
+      "id": "building-construction-chapter-2-card-193",
+      "front": "What is a compartment in fire terminology?",
+      "back": "Any enclosed space without internal fire barriers."
+    },
+    {
+      "id": "building-construction-chapter-2-card-194",
+      "front": "What is fire load?",
+      "back": "The total energy content of fuel materials in a compartment, expressed in Mega Joules (MJ), similar to Heat of Combustion."
+    },
+    {
+      "id": "building-construction-chapter-2-card-195",
+      "front": "What is fire resistance?",
+      "back": "The ability of a structural assembly or material to maintain its load-bearing ability under fire conditions."
+    },
+    {
+      "id": "building-construction-chapter-2-card-196",
+      "front": "What is a fire resistance rating?",
+      "back": "A rating assigned to a material or assembly after standardized testing indicating the amount of time it will resist a typical fire as measured on a standard time-temperature curve."
+    },
+    {
+      "id": "building-construction-chapter-2-card-197",
+      "front": "What is a fire retardant?",
+      "back": "Any substance, except plain water, that reduces the flammability of fuels or slows the rate of combustion."
+    },
+    {
+      "id": "building-construction-chapter-2-card-198",
+      "front": "What is a fire stop?",
+      "back": "Solid materials used to prevent or limit vertical and horizontal spread of fire and products of combustion."
+    },
+    {
+      "id": "building-construction-chapter-2-card-199",
+      "front": "Where are fire stops commonly installed?",
+      "back": "In hollow walls or floors, above false ceilings, in plumbing or electrical penetrations, penetrations of fire-rated assemblies, and cocklofts or crawl spaces."
+    },
+    {
+      "id": "building-construction-chapter-2-card-200",
+      "front": "What is fuel load?",
+      "back": "The total quantity of fuel material in a compartment, including structural elements, furnishings, and trim, expressed in heat units equivalent to wood."
+    },
+    {
+      "id": "building-construction-chapter-2-card-201",
+      "front": "What is heat of combustion?",
+      "back": "The total amount of thermal energy produced in complete combustion of a fuel."
+    },
+    {
+      "id": "building-construction-chapter-2-card-202",
+      "front": "In what units is heat of combustion commonly measured?",
+      "back": "Kilojoules per gram (kJ/g), megajoules per kilogram, or Btu."
+    },
+    {
+      "id": "building-construction-chapter-2-card-203",
+      "front": "What is heat release rate (HRR)?",
+      "back": "The heat released when a material burns."
+    },
+    {
+      "id": "building-construction-chapter-2-card-204",
+      "front": "In what units is heat release rate expressed?",
+      "back": "Kilowatts, megawatts, or British Thermal Units (Btu)."
+    },
+    {
+      "id": "building-construction-chapter-2-card-205",
+      "front": "What is limited-combustible material?",
+      "back": "A material that has a noncombustible base material and/or a slow HRR."
+    },
+    {
+      "id": "building-construction-chapter-2-card-206",
+      "front": "What is a noncombustible material?",
+      "back": "A material incapable of supporting combustion under normal circumstances."
+    },
+    {
+      "id": "building-construction-chapter-2-card-207",
+      "front": "What is an occupancy?",
+      "back": "A building code classification based on the use to which owners or tenants put buildings or portions of buildings."
+    }
+  ]
+}

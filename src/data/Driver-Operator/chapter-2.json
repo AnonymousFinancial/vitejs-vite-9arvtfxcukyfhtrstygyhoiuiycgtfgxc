@@ -1,0 +1,733 @@
+{
+  "id": "chapter-2",
+  "title": "Chapter 2 - Apparatus Safety and Driving Emergency Vehicles",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 2 - Apparatus Safety and Driving Emergency Vehicles",
+  "cards": [
+    {
+      "id": "c2-001",
+      "front": "What standard establishes minimum qualifications for driver/operators?",
+      "back": "NFPA 1010, Standard on Professional Qualifications for Firefighters, 2024 Edition."
+    },
+    {
+      "id": "c2-002",
+      "front": "What certification is usually required for pumping apparatus and aerial apparatus driver/operators?",
+      "back": "State certification is usually required for pumping apparatus D/Os and aerial apparatus D/Os."
+    },
+    {
+      "id": "c2-003",
+      "front": "What certification does NFPA 1010 require for aerial operators?",
+      "back": "Fire Fighter I certification."
+    },
+    {
+      "id": "c2-004",
+      "front": "How do departments commonly handle the driver/operator role?",
+      "back": "Some make it a promoted position, while others require all firefighters to complete certifications and training to check, drive, and operate apparatus."
+    },
+    {
+      "id": "c2-005",
+      "front": "What licensing requirements must D/O candidates meet?",
+      "back": "They must meet the driver’s license requirements of their country, state or province, and AHJ."
+    },
+    {
+      "id": "c2-006",
+      "front": "Which national agencies establish large-vehicle licensing requirements in the U.S. and Canada?",
+      "back": "The U.S. Department of Transportation/Federal Motor Carrier Safety Administration (DOT/FMCSA) and Transport Canada (TC)."
+    },
+    {
+      "id": "c2-007",
+      "front": "What additional endorsement is required in all Canadian provinces?",
+      "back": "An air-brake endorsement."
+    },
+    {
+      "id": "c2-008",
+      "front": "Can CDL requirements be waived for emergency vehicle apparatus?",
+      "back": "Yes, depending on the state."
+    },
+    {
+      "id": "c2-009",
+      "front": "What must D/Os always exercise while driving?",
+      "back": "Care for the safety of firefighters and civilians."
+    },
+    {
+      "id": "c2-010",
+      "front": "What rules apply to D/Os during nonemergency driving?",
+      "back": "They are subject to all traffic regulations, traffic control devices, and rules of the road."
+    },
+    {
+      "id": "c2-011",
+      "front": "When may emergency vehicles be exempt from driving regulations that apply to the general public?",
+      "back": "When responding to a reported emergency and using audible and visible warning devices."
+    },
+    {
+      "id": "c2-012",
+      "front": "What kinds of exemptions may apply to emergency apparatus?",
+      "back": "Exemptions may include speed limits, direction of travel, direction of turns, and parking statutes or ordinances."
+    },
+    {
+      "id": "c2-013",
+      "front": "How must fire apparatus handle a school bus with flashing red lights?",
+      "back": "The apparatus must stop and proceed only after the bus driver or a police officer gives a safe-to-proceed signal."
+    },
+    {
+      "id": "c2-014",
+      "front": "Who may be held responsible if a D/O negligently crashes apparatus?",
+      "back": "Both the D/O and the jurisdiction represented may be held responsible."
+    },
+    {
+      "id": "c2-015",
+      "front": "When may negligence apply to a D/O?",
+      "back": "When the D/O is found guilty of a gross violation of standing laws, policies, or ordinances."
+    },
+    {
+      "id": "c2-016",
+      "front": "What is an example of gross negligence and recklessness for a D/O?",
+      "back": "Driving under the influence of alcohol."
+    },
+    {
+      "id": "c2-017",
+      "front": "Who else may be implicated in a collision lawsuit if the D/O is under the influence?",
+      "back": "The officers in charge may also be implicated in a criminal or civil lawsuit."
+    },
+    {
+      "id": "c2-018",
+      "front": "What does NFPA 1550 require for everyone riding in a fire apparatus?",
+      "back": "All persons riding in a fire apparatus must wear seat belts."
+    },
+    {
+      "id": "c2-019",
+      "front": "Why is apparatus driving a major firefighter safety issue?",
+      "back": "Vehicle crashes are a major source of firefighter injuries and line-of-duty deaths."
+    },
+    {
+      "id": "c2-020",
+      "front": "How many firefighter LODDs resulted from vehicle crashes in 2020, according to FEMA/USFA?",
+      "back": "Fifteen."
+    },
+    {
+      "id": "c2-021",
+      "front": "How many vehicle-related firefighter fatalities did NFPA report in 2021?",
+      "back": "Sixteen."
+    },
+    {
+      "id": "c2-022",
+      "front": "What side should personnel use when mounting and dismounting whenever possible?",
+      "back": "The side not exposed to oncoming traffic."
+    },
+    {
+      "id": "c2-023",
+      "front": "When may the D/O move the apparatus according to NFPA 1550?",
+      "back": "Only after all riders are secured in a proper seating position with a seat belt."
+    },
+    {
+      "id": "c2-024",
+      "front": "Can persons riding in an enclosed apparatus cab with seat-back protections wear helmets?",
+      "back": "No."
+    },
+    {
+      "id": "c2-025",
+      "front": "When must firefighters wear helmets while riding apparatus?",
+      "back": "When responding in an open cab or open tiller."
+    },
+    {
+      "id": "c2-026",
+      "front": "How can turnout gear interfere with driving?",
+      "back": "Protective coats can restrict steering motions, and boots can get caught between the throttle and brake pedal."
+    },
+    {
+      "id": "c2-027",
+      "front": "What standards establish seat belt requirements on apparatus?",
+      "back": "NFPA 1550 and NFPA 1900."
+    },
+    {
+      "id": "c2-028",
+      "front": "How must seat belt use be confirmed before apparatus moves?",
+      "back": "The D/O must confirm all personnel have fastened seat belts, and firefighters must verify confirmation verbally."
+    },
+    {
+      "id": "c2-029",
+      "front": "What are the three NFPA 1550 exceptions to wearing a seat belt while the apparatus is in motion?",
+      "back": "Medical care, tiller training, and hose loading."
+    },
+    {
+      "id": "c2-030",
+      "front": "What restraint must personnel providing medical care wear if the apparatus is moving?",
+      "back": "Either a seat belt or an appropriate vehicle safety harness."
+    },
+    {
+      "id": "c2-031",
+      "front": "What must fire departments develop if they conduct tiller training with apparatus in motion?",
+      "back": "Written SOPs addressing the safety aspects of the training."
+    },
+    {
+      "id": "c2-032",
+      "front": "What must departments that allow hose loading while moving develop?",
+      "back": "Written SOPs addressing the safety aspects of hose-loading operations."
+    },
+    {
+      "id": "c2-033",
+      "front": "What staffing guideline applies to hose-loading operations?",
+      "back": "At least one crew member, other than the D/O and the hose loaders, should be assigned as a safety observer."
+    },
+    {
+      "id": "c2-034",
+      "front": "What communication must the hose-loading safety observer maintain?",
+      "back": "Constant visual contact with the operation and visual and voice communication with the D/O, typically using a portable radio."
+    },
+    {
+      "id": "c2-035",
+      "front": "How fast may the apparatus travel during hose loading?",
+      "back": "No greater than 5 mph (10 km/h)."
+    },
+    {
+      "id": "c2-036",
+      "front": "How should the D/O position the apparatus during hose loading?",
+      "back": "Drive forward only, straddling or to one side of the hose."
+    },
+    {
+      "id": "c2-037",
+      "front": "Can crew members stand on any portion of the apparatus while it is moving?",
+      "back": "No."
+    },
+    {
+      "id": "c2-038",
+      "front": "Can firefighters ride the tailboard, front bumper, or running boards of a moving apparatus?",
+      "back": "No."
+    },
+    {
+      "id": "c2-039",
+      "front": "At what noise level must firefighters use hearing protection?",
+      "back": "At noise levels greater than 90 decibels (dB)."
+    },
+    {
+      "id": "c2-040",
+      "front": "What are common hearing protection options for a D/O?",
+      "back": "Expandable foam plugs, molded reusable plugs, canal caps, and earmuffs."
+    },
+    {
+      "id": "c2-041",
+      "front": "What caution applies to in-cab intercom headsets?",
+      "back": "They may make it more difficult to hear ambient noise or sirens of other emergency vehicles."
+    },
+    {
+      "id": "c2-042",
+      "front": "What should D/Os remember about their actions while the apparatus is powered on?",
+      "back": "Their actions may be recorded."
+    },
+    {
+      "id": "c2-043",
+      "front": "What information does a vehicle data recorder (VDR) capture?",
+      "back": "Vehicle speed, acceleration, deceleration, engine speed, throttle position, ABS events, occupied seats, seat belt usage, warning device usage, time, and date."
+    },
+    {
+      "id": "c2-044",
+      "front": "What is situational awareness?",
+      "back": "Perception of the surrounding environment and the ability to anticipate future events."
+    },
+    {
+      "id": "c2-045",
+      "front": "Why are downed power lines dangerous even when not touching apparatus?",
+      "back": "They can energize wire fences or other metal objects and create a ground gradient around the contact point."
+    },
+    {
+      "id": "c2-046",
+      "front": "What is a ground gradient?",
+      "back": "The electrical field radiating outward from where current enters the ground, with voltage decreasing as distance increases."
+    },
+    {
+      "id": "c2-047",
+      "front": "How far can a ground gradient extend?",
+      "back": "Several yards or meters, depending on voltage and conditions such as ground moisture."
+    },
+    {
+      "id": "c2-048",
+      "front": "What is the safe action around downed power lines?",
+      "back": "Remain a safe distance away until you are sure the power has been shut off."
+    },
+    {
+      "id": "c2-049",
+      "front": "What are the four typical traffic control zones?",
+      "back": "Advance Warning Area, Transition Areas, Activity Areas, and Termination Zone."
+    },
+    {
+      "id": "c2-050",
+      "front": "What is the purpose of the Advance Warning Area?",
+      "back": "It gives oncoming drivers notice of a temporary traffic change ahead."
+    },
+    {
+      "id": "c2-051",
+      "front": "What is the purpose of Transition Areas?",
+      "back": "They allow oncoming traffic to merge away from the incident and later-arriving responders to slow and merge toward it."
+    },
+    {
+      "id": "c2-052",
+      "front": "What is the purpose of the Activity Area?",
+      "back": "It includes the area where response activities occur and where emergency vehicles position inside the incident safety zone."
+    },
+    {
+      "id": "c2-053",
+      "front": "What is the purpose of the Termination Zone?",
+      "back": "It allows traffic downstream from the incident to merge and return to normal flow or lanes."
+    },
+    {
+      "id": "c2-054",
+      "front": "What system should personnel use to coordinate roadway traffic management?",
+      "back": "Traffic Incident Management System (TIMS) guidelines, typically coordinated with local law enforcement."
+    },
+    {
+      "id": "c2-055",
+      "front": "What additional zones may exist inside a traffic control zone?",
+      "back": "Hot, warm, and cold zones depending on the hazards present."
+    },
+    {
+      "id": "c2-056",
+      "front": "What caution applies when starting a diesel engine?",
+      "back": "Do not rev until oil pressure is normal, and do not exceed the manufacturer’s recommended rpm."
+    },
+    {
+      "id": "c2-057",
+      "front": "Why is excessive idling harmful?",
+      "back": "It wastes fuel and causes carbon buildup in injectors, valves, pistons, engine components, and diesel emission controls."
+    },
+    {
+      "id": "c2-058",
+      "front": "What should a D/O do if a vehicle must idle for an extended period?",
+      "back": "Follow manufacturer recommendations and usually engage high idle."
+    },
+    {
+      "id": "c2-059",
+      "front": "What must the driver do on apparatus without automatic high idle?",
+      "back": "Manually engage and disengage the high-idle setting."
+    },
+    {
+      "id": "c2-060",
+      "front": "What is the purpose of a diesel particulate filter (DPF)?",
+      "back": "It traps diesel particulate matter such as soot and ash and prevents its release into the atmosphere."
+    },
+    {
+      "id": "c2-061",
+      "front": "What does SCR stand for and what does it do?",
+      "back": "Selective Catalytic Reduction; it reduces harmful nitrogen oxides (NOx) in diesel exhaust."
+    },
+    {
+      "id": "c2-062",
+      "front": "What is DEF and how is it used?",
+      "back": "Diesel Exhaust Fluid; it is injected into the exhaust downstream of the DPF in SCR systems to reduce NOx emissions."
+    },
+    {
+      "id": "c2-063",
+      "front": "What is a malfunction indicator lamp (MIL)?",
+      "back": "A dashboard light that illuminates when the onboard diagnostics system detects an emissions control malfunction."
+    },
+    {
+      "id": "c2-064",
+      "front": "What is derating?",
+      "back": "Reducing engine torque output or limiting vehicle speed."
+    },
+    {
+      "id": "c2-065",
+      "front": "What is regeneration (regen)?",
+      "back": "The process of burning particulates more completely to clean the DPF."
+    },
+    {
+      "id": "c2-066",
+      "front": "What are the three types of regeneration?",
+      "back": "Passive, Active (Automatic), and Manual (Parked)."
+    },
+    {
+      "id": "c2-067",
+      "front": "How does passive regeneration occur?",
+      "back": "Engine load and speed create temperatures above 662°F (350°C), burning soot during normal operation."
+    },
+    {
+      "id": "c2-068",
+      "front": "How does active regeneration occur?",
+      "back": "Raw fuel is injected to create the temperatures needed for regeneration in the DPF."
+    },
+    {
+      "id": "c2-069",
+      "front": "How does manual (parked) regeneration occur?",
+      "back": "It occurs only when the vehicle is stationary and requires action by the vehicle operator."
+    },
+    {
+      "id": "c2-070",
+      "front": "Do passive and active regeneration require input from the driver?",
+      "back": "No."
+    },
+    {
+      "id": "c2-071",
+      "front": "What usually causes the check engine light to indicate manual regeneration is needed?",
+      "back": "An extended period of idling."
+    },
+    {
+      "id": "c2-072",
+      "front": "What should the D/O do if the check engine light remains on after activating manual regeneration?",
+      "back": "The apparatus must be serviced at a repair facility."
+    },
+    {
+      "id": "c2-073",
+      "front": "What can happen if manual regeneration is not performed when required?",
+      "back": "The stop-engine light may illuminate and the engine may lose power."
+    },
+    {
+      "id": "c2-074",
+      "front": "Can parked regeneration be performed while connected to an exhaust extraction system?",
+      "back": "No, because it may damage the exhaust extraction system."
+    },
+    {
+      "id": "c2-075",
+      "front": "How often should the DEF tank be topped off?",
+      "back": "At every fuel fill."
+    },
+    {
+      "id": "c2-076",
+      "front": "Why should the DEF tank be kept full?",
+      "back": "To reduce air space, avoid crystal formation, and prevent impaired engine performance."
+    },
+    {
+      "id": "c2-077",
+      "front": "What happens if DEF is neglected until the tank is empty?",
+      "back": "The apparatus may derate and reduce to about 5 mph (10 km/h)."
+    },
+    {
+      "id": "c2-078",
+      "front": "What is a good backup practice for DEF?",
+      "back": "Carry a spare jug of DEF on the apparatus."
+    },
+    {
+      "id": "c2-079",
+      "front": "What does the DPF light indicate?",
+      "back": "Soot has built up in the DPF and regeneration is necessary."
+    },
+    {
+      "id": "c2-080",
+      "front": "What does the DEF indicator show?",
+      "back": "A low DEF tank; it flashes when the DEF tank is low."
+    },
+    {
+      "id": "c2-081",
+      "front": "What does the HEST indicator mean?",
+      "back": "High Exhaust System Temperature, usually because active regeneration is in progress."
+    },
+    {
+      "id": "c2-082",
+      "front": "What does the manual regeneration switch do?",
+      "back": "Allows the D/O to manually initiate an active regeneration to burn off excess soot in the DPF."
+    },
+    {
+      "id": "c2-083",
+      "front": "What does the regeneration inhibit switch do?",
+      "back": "Allows the D/O to prevent the engine from initiating active regeneration."
+    },
+    {
+      "id": "c2-084",
+      "front": "What should always be followed when shutting down the engine?",
+      "back": "Apparatus-specific manufacturer recommendations."
+    },
+    {
+      "id": "c2-085",
+      "front": "When should a D/O never shut down an engine immediately?",
+      "back": "After a full-load operation or when the temperature gauge indicates an overheated engine."
+    },
+    {
+      "id": "c2-086",
+      "front": "How long should a hot engine typically idle before shutdown?",
+      "back": "Three to five minutes."
+    },
+    {
+      "id": "c2-087",
+      "front": "What damage can occur if a hot engine is shut down without cooling?",
+      "back": "Immediate temperature rise, oil film burning, cylinder head and exhaust manifold damage, and turbocharger damage that can result in seizure."
+    },
+    {
+      "id": "c2-088",
+      "front": "What should never be done immediately before shutting down a diesel engine?",
+      "back": "Rev it."
+    },
+    {
+      "id": "c2-089",
+      "front": "Why is shutting off the engine of a moving apparatus dangerous?",
+      "back": "It cuts off injector fuel lubrication and stops transmission lubrication, potentially damaging both systems."
+    },
+    {
+      "id": "c2-090",
+      "front": "What policy should all jurisdictions develop regarding backing?",
+      "back": "A policy for backing fire apparatus that follows SOPs and local ordinances."
+    },
+    {
+      "id": "c2-091",
+      "front": "What are the key universal rules for backing apparatus?",
+      "back": "Use a spotter, illuminate the backing area, back slowly, maintain communication, and do not outpace the spotter."
+    },
+    {
+      "id": "c2-092",
+      "front": "What communications methods can be used during backing?",
+      "back": "Radio, flashlight, and hand signals."
+    },
+    {
+      "id": "c2-093",
+      "front": "Why is voice contact often unreliable during backing?",
+      "back": "Because of engine noise, distance, and local ambient noise."
+    },
+    {
+      "id": "c2-094",
+      "front": "Where should the spotter be positioned whenever possible?",
+      "back": "On the driver’s side."
+    },
+    {
+      "id": "c2-095",
+      "front": "How far behind the apparatus should the spotter usually stand?",
+      "back": "Approximately 8 to 10 feet (2.5 to 3 m) behind and slightly to the left, visible in the driver’s mirror."
+    },
+    {
+      "id": "c2-096",
+      "front": "What must the D/O do if the spotter is lost from sight or the situation feels unsafe?",
+      "back": "Stop, set the parking brake, get out if needed, and make sure everyone understands the backing plan."
+    },
+    {
+      "id": "c2-097",
+      "front": "Should the D/O rely solely on backup cameras?",
+      "back": "No. Spotters are still required."
+    },
+    {
+      "id": "c2-098",
+      "front": "What does the 'back straight' hand signal mean?",
+      "back": "The spotter uses a back-and-forth motion with both arms; the apparatus moves only when the forearms move."
+    },
+    {
+      "id": "c2-099",
+      "front": "What does the 'slow down' hand signal mean?",
+      "back": "Arms outstretched to the sides, palms down, moving the palms up and down."
+    },
+    {
+      "id": "c2-100",
+      "front": "What does the 'stop' hand signal mean?",
+      "back": "The spotter crosses both forearms into a large X."
+    },
+    {
+      "id": "c2-101",
+      "front": "What does 'pull forward and reestablish backing' mean?",
+      "back": "If the operation is not working, stop backing, pull forward, and reset the operation."
+    },
+    {
+      "id": "c2-102",
+      "front": "What should the D/O assume about other motorists during emergency response?",
+      "back": "That they may not see, hear, or respond appropriately to approaching apparatus."
+    },
+    {
+      "id": "c2-103",
+      "front": "What does 'aim high in steering' mean?",
+      "back": "Find a safe path well ahead."
+    },
+    {
+      "id": "c2-104",
+      "front": "What does 'get the big picture' mean?",
+      "back": "Stay back and watch the reactions of other motorists."
+    },
+    {
+      "id": "c2-105",
+      "front": "What is the angle of approach?",
+      "back": "The angle formed by level ground and a line from where the front tires touch the ground to the lowest front projection of the apparatus."
+    },
+    {
+      "id": "c2-106",
+      "front": "What is the angle of departure?",
+      "back": "The angle formed by level ground and a line from where the rear tires touch the ground to the lowest rear projection of the apparatus."
+    },
+    {
+      "id": "c2-107",
+      "front": "What is the breakover angle?",
+      "back": "The angle formed by level ground and a line from the tire contact points to the bottom of the frame at the wheelbase midpoint."
+    },
+    {
+      "id": "c2-108",
+      "front": "What is wheelbase?",
+      "back": "The distance between the front and rear axles of a vehicle."
+    },
+    {
+      "id": "c2-109",
+      "front": "What is tail swing?",
+      "back": "The arc created by the distance between the rear axle and the rear of the vehicle when turning."
+    },
+    {
+      "id": "c2-110",
+      "front": "What tank condition gives the best traction?",
+      "back": "Full onboard water tanks."
+    },
+    {
+      "id": "c2-111",
+      "front": "Why do empty tanks reduce traction?",
+      "back": "They do not provide weight on the axles to improve traction."
+    },
+    {
+      "id": "c2-112",
+      "front": "What is defensive driving?",
+      "back": "Driving practices that allow the D/O to avoid collisions and reduce injuries, losses, and damage."
+    },
+    {
+      "id": "c2-113",
+      "front": "What are key defensive driving tactics?",
+      "back": "Reduce speeds in bad weather, stay calm in emergency and nonemergency driving, and prioritize arriving safely over speed."
+    },
+    {
+      "id": "c2-114",
+      "front": "Can the engine governor control speed downhill?",
+      "back": "No."
+    },
+    {
+      "id": "c2-115",
+      "front": "Why is coasting or freewheeling downhill dangerous?",
+      "back": "It is unsafe, may be illegal, and can damage the transmission while reducing control."
+    },
+    {
+      "id": "c2-116",
+      "front": "What placard does NFPA 1900 require in every apparatus?",
+      "back": "A placard listing vehicle height and weight to emphasize bridge and overpass limits."
+    },
+    {
+      "id": "c2-117",
+      "front": "What is the greatest resistance encountered on slippery roads?",
+      "back": "Driver input from acceleration, braking, or turning."
+    },
+    {
+      "id": "c2-118",
+      "front": "How much greater can stopping distance be on snow and ice than on dry pavement?",
+      "back": "Three to fifteen times greater."
+    },
+    {
+      "id": "c2-119",
+      "front": "Where are collisions most likely to occur involving emergency vehicles?",
+      "back": "At intersections."
+    },
+    {
+      "id": "c2-120",
+      "front": "What does NFPA 1550 require at many intersections before proceeding?",
+      "back": "A full stop and accounting for all lanes of traffic."
+    },
+    {
+      "id": "c2-121",
+      "front": "What is the D/O’s most important responsibility?",
+      "back": "To operate the apparatus safely during routine driving and emergency response."
+    },
+    {
+      "id": "c2-122",
+      "front": "How should a D/O treat emergency vehicle right-of-way?",
+      "back": "Right-of-way is not an excuse for a collision; the D/O should allow others the right-of-way if it reduces collision risk."
+    },
+    {
+      "id": "c2-123",
+      "front": "What five exercises does NFPA 1010 define to develop driving skills?",
+      "back": "Alley Dock Exercise, Three-Point Turn Exercise, Serpentine Exercise, Diminishing Clearance Exercise, and Lane Change Exercise."
+    },
+    {
+      "id": "c2-124",
+      "front": "How much more can a 1,000-gallon tank pumper weigh when full versus empty?",
+      "back": "More than 8,000 pounds (4 000 kg) heavier."
+    },
+    {
+      "id": "c2-125",
+      "front": "What is complacency in apparatus driving?",
+      "back": "A false sense of comfort based on seemingly similar prior experiences."
+    },
+    {
+      "id": "c2-126",
+      "front": "What is the recommended visual lead time?",
+      "back": "Twelve seconds."
+    },
+    {
+      "id": "c2-127",
+      "front": "Why is a 12-second visual lead time important?",
+      "back": "It gives the driver time to identify hazards and make smooth adjustments to speed and position."
+    },
+    {
+      "id": "c2-128",
+      "front": "How does ABS help a D/O?",
+      "back": "It monitors wheel speed and controls brake pressure to help maintain braking ability and steering control."
+    },
+    {
+      "id": "c2-129",
+      "front": "When is steering maintained with ABS?",
+      "back": "As long as the wheels do not lock."
+    },
+    {
+      "id": "c2-130",
+      "front": "What does NFPA 1550 require of non-ABS apparatus carrying 1,000 gallons or more?",
+      "back": "They must respond in nonemergency mode."
+    },
+    {
+      "id": "c2-131",
+      "front": "At what GVWR does NFPA 1900 require an auxiliary braking system?",
+      "back": "36,000 pounds (18 000 kg) or greater."
+    },
+    {
+      "id": "c2-132",
+      "front": "What are the four types of auxiliary brakes?",
+      "back": "Exhaust brakes, engine compression brakes, electromagnetic retarders, and transmission output retarders."
+    },
+    {
+      "id": "c2-133",
+      "front": "Which auxiliary brake is least effective?",
+      "back": "The exhaust brake."
+    },
+    {
+      "id": "c2-134",
+      "front": "Which auxiliary brakes provide the highest level of braking torque?",
+      "back": "Transmission output retarders and electromagnetic retarders."
+    },
+    {
+      "id": "c2-135",
+      "front": "What is an engine compression brake?",
+      "back": "An electronically actuated mechanical system added to the engine valve train to help slow the vehicle."
+    },
+    {
+      "id": "c2-136",
+      "front": "What effect does an engine compression brake have on engine temperature?",
+      "back": "No impact."
+    },
+    {
+      "id": "c2-137",
+      "front": "What is automatic traction control (ATC)?",
+      "back": "A system on many ABS-equipped vehicles that automatically reduces engine torque and applies brakes to slipping wheels to improve traction."
+    },
+    {
+      "id": "c2-138",
+      "front": "How does ATC improve traction on slippery roads?",
+      "back": "By transferring torque to the wheels that still have traction."
+    },
+    {
+      "id": "c2-139",
+      "front": "What is a driver-controlled differential lock (DCDL)?",
+      "back": "A manual feature that locks the differential to improve traction in poor off-road or wet conditions."
+    },
+    {
+      "id": "c2-140",
+      "front": "What type of siren sound tends to get motorists’ attention best?",
+      "back": "Sounds that change pitch, such as short air horn bursts and the oscillation of a mechanical or electronic siren."
+    },
+    {
+      "id": "c2-141",
+      "front": "At what speed may an emergency vehicle outrun its audible warning device?",
+      "back": "Above 50 mph (80 km/h)."
+    },
+    {
+      "id": "c2-142",
+      "front": "How much can increasing apparatus speed by 20 mph reduce audible distance?",
+      "back": "By 250 feet (75 m) or more."
+    },
+    {
+      "id": "c2-143",
+      "front": "How far apart should multiple emergency vehicles on the same response route remain?",
+      "back": "About 300 to 500 feet (90 to 150 m) or more apart."
+    },
+    {
+      "id": "c2-144",
+      "front": "What does TIMS recommend regarding headlights at night?",
+      "back": "Shutting them off to reduce danger for oncoming traffic."
+    },
+    {
+      "id": "c2-145",
+      "front": "What standard should guide all fire apparatus training and testing?",
+      "back": "NFPA 1451, Standard for a Fire and Emergency Service Vehicle Operations Training Program."
+    }
+  ]
+}

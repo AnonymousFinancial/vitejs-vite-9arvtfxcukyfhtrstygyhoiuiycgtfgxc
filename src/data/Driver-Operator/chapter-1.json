@@ -1,0 +1,628 @@
+{
+  "id": "chapter-1",
+  "title": "Chapter 1 - Apparatus Inspection & Maintenance",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 1 - Apparatus Inspection & Maintenance",
+  "cards": [
+    {
+      "id": "c1-001",
+      "front": "Explain the difference between a visual check and an operational check, including examples.",
+      "back": "Visual checks identify visible issues such as leaks, cracks, or damage. Operational checks verify functionality by testing systems such as lights, steering, and warning devices."
+    },
+    {
+      "id": "c1-002",
+      "front": "List and explain NFPA standards relevant to apparatus inspection.",
+      "back": "NFPA 1010: driver/operator requirements. NFPA 1910: inspection and maintenance. NFPA 1581: infection control."
+    },
+    {
+      "id": "c1-003",
+      "front": "What are the four primary goals of apparatus inspection programs?",
+      "back": "Improve reliability, reduce repair costs, minimize downtime, and prevent catastrophic failures."
+    },
+    {
+      "id": "c1-004",
+      "front": "What responsibilities does a driver/operator have during inspections?",
+      "back": "Perform checks, identify problems, report deficiencies, maintain cleanliness, and ensure readiness."
+    },
+    {
+      "id": "c1-005",
+      "front": "What should be done before beginning inspection?",
+      "back": "Speak with the previous operator and review logs for known issues."
+    },
+    {
+      "id": "c1-006",
+      "front": "Define contamination vs exposure.",
+      "back": "Contamination is hazardous material present; exposure is when it enters the body."
+    },
+    {
+      "id": "c1-007",
+      "front": "Why is exposure more dangerous than contamination?",
+      "back": "Contamination can be removed; exposure cannot be reversed."
+    },
+    {
+      "id": "c1-008",
+      "front": "Describe proper decontamination procedures.",
+      "back": "Use PPE, wash surfaces, vacuum interior, avoid compressed air, follow infection control."
+    },
+    {
+      "id": "c1-009",
+      "front": "Why avoid compressed air?",
+      "back": "It spreads contaminants into the air."
+    },
+    {
+      "id": "c1-010",
+      "front": "Why avoid alcohol-based cleaners?",
+      "back": "They increase skin absorption of toxins."
+    },
+    {
+      "id": "c1-011",
+      "front": "What is CDLPMS?",
+      "back": "Cracks, Dents, Leaks, Properly Mounted and Secured."
+    },
+    {
+      "id": "c1-012",
+      "front": "What is a walk-around inspection?",
+      "back": "A 360-degree apparatus inspection."
+    },
+    {
+      "id": "c1-013",
+      "front": "Describe leak classes.",
+      "back": "Class 1: seepage. Class 2: forming drops. Class 3: dripping."
+    },
+    {
+      "id": "c1-014",
+      "front": "Which leaks are out-of-service?",
+      "back": "Class 2 fuel and Class 3 oil leaks."
+    },
+    {
+      "id": "c1-015",
+      "front": "What must be identified when observing leaks?",
+      "back": "Color, amount, location, drip behavior."
+    },
+    {
+      "id": "c1-016",
+      "front": "List systems to inspect.",
+      "back": "Fuel, oil, coolant, brakes, tires, steering, electrical, hydraulics."
+    },
+    {
+      "id": "c1-017",
+      "front": "Battery inspection points?",
+      "back": "Connections, corrosion, fluid levels, mounting."
+    },
+    {
+      "id": "c1-018",
+      "front": "Battery hazards?",
+      "back": "Explosion and freezing damage."
+    },
+    {
+      "id": "c1-019",
+      "front": "When should fluids be checked?",
+      "back": "Before engine start."
+    },
+    {
+      "id": "c1-020",
+      "front": "Fluid check exception?",
+      "back": "Transmission fluid."
+    },
+    {
+      "id": "c1-021",
+      "front": "Why not rely on gauges?",
+      "back": "They may miss gradual issues."
+    },
+    {
+      "id": "c1-022",
+      "front": "Tire standards?",
+      "back": "4/32 steering, 2/32 others, max age 7 years."
+    },
+    {
+      "id": "c1-023",
+      "front": "Low tire pressure effect?",
+      "back": "Edge wear and overheating."
+    },
+    {
+      "id": "c1-024",
+      "front": "High tire pressure effect?",
+      "back": "Center wear."
+    },
+    {
+      "id": "c1-025",
+      "front": "What is GVWR?",
+      "back": "Maximum safe weight."
+    },
+    {
+      "id": "c1-026",
+      "front": "Why is GVWR important?",
+      "back": "Prevents unsafe operation."
+    },
+    {
+      "id": "c1-027",
+      "front": "What is load shedding?",
+      "back": "Automatic shutdown of non-essential systems."
+    },
+    {
+      "id": "c1-028",
+      "front": "What is preventive maintenance?",
+      "back": "Routine servicing to prevent failure."
+    },
+    {
+      "id": "c1-029",
+      "front": "Why keep maintenance records?",
+      "back": "Required and ensures accountability."
+    },
+    {
+      "id": "c1-030",
+      "front": "What is clean cab concept?",
+      "back": "Keeping contaminants out of apparatus interior."
+    },
+    {
+      "id": "c1-031",
+      "front": "What should be inspected in the engine compartment during a visual check?",
+      "back": "Check belts, hoses, fluid leaks, wiring, and mounting of components."
+    },
+    {
+      "id": "c1-032",
+      "front": "What signs indicate worn or damaged belts?",
+      "back": "Cracking, fraying, glazing, or looseness."
+    },
+    {
+      "id": "c1-033",
+      "front": "What should be checked on hoses?",
+      "back": "Cracks, bulges, leaks, and secure connections."
+    },
+    {
+      "id": "c1-034",
+      "front": "Why is coolant system inspection critical?",
+      "back": "Prevents engine overheating and potential engine failure."
+    },
+    {
+      "id": "c1-035",
+      "front": "What does abnormal coolant color indicate?",
+      "back": "Possible contamination or internal engine issues."
+    },
+    {
+      "id": "c1-036",
+      "front": "What should be checked in the fuel system?",
+      "back": "Fuel level, leaks, fuel lines, and cap security."
+    },
+    {
+      "id": "c1-037",
+      "front": "Why are fuel leaks especially dangerous?",
+      "back": "They create fire hazards and require immediate out-of-service action."
+    },
+    {
+      "id": "c1-038",
+      "front": "What should be inspected in the braking system?",
+      "back": "Air pressure, leaks, brake lines, warning devices, and response."
+    },
+    {
+      "id": "c1-039",
+      "front": "What is the purpose of low-air warning devices?",
+      "back": "Alert driver to unsafe braking conditions."
+    },
+    {
+      "id": "c1-040",
+      "front": "Why is moisture dangerous in air brake systems?",
+      "back": "It can freeze or corrode components, causing brake failure."
+    },
+    {
+      "id": "c1-041",
+      "front": "What is the purpose of an air dryer?",
+      "back": "Removes moisture from compressed air."
+    },
+    {
+      "id": "c1-042",
+      "front": "What should be checked in the steering system?",
+      "back": "Steering play, responsiveness, and unusual noises."
+    },
+    {
+      "id": "c1-043",
+      "front": "What is maximum acceptable steering wheel play?",
+      "back": "Approximately 10 degrees."
+    },
+    {
+      "id": "c1-044",
+      "front": "Why is excessive steering play dangerous?",
+      "back": "It reduces control and increases crash risk."
+    },
+    {
+      "id": "c1-045",
+      "front": "What should be inspected in the electrical system?",
+      "back": "Lights, wiring, switches, warning devices, and connections."
+    },
+    {
+      "id": "c1-046",
+      "front": "What does an ammeter indicate?",
+      "back": "Battery charging or discharging status."
+    },
+    {
+      "id": "c1-047",
+      "front": "What does a voltmeter indicate?",
+      "back": "Electrical system voltage level."
+    },
+    {
+      "id": "c1-048",
+      "front": "What is the purpose of an inverter?",
+      "back": "Converts DC power to AC power."
+    },
+    {
+      "id": "c1-049",
+      "front": "Why is inverter inspection important?",
+      "back": "Ensures proper operation of AC-powered equipment."
+    },
+    {
+      "id": "c1-050",
+      "front": "What should be inspected in hydraulic systems?",
+      "back": "Fluid levels, leaks, hoses, and proper operation."
+    },
+    {
+      "id": "c1-051",
+      "front": "Why are hydraulic leaks dangerous?",
+      "back": "They can cause system failure and safety hazards."
+    },
+    {
+      "id": "c1-052",
+      "front": "What should be checked on mounted equipment?",
+      "back": "Proper mounting, securing, and condition."
+    },
+    {
+      "id": "c1-053",
+      "front": "Why is properly secured equipment important?",
+      "back": "Prevents injury and equipment loss during movement."
+    },
+    {
+      "id": "c1-054",
+      "front": "What is the purpose of operational checks?",
+      "back": "To ensure systems function properly under real conditions."
+    },
+    {
+      "id": "c1-055",
+      "front": "Give examples of operational checks.",
+      "back": "Testing lights, sirens, brakes, steering, and warning devices."
+    },
+    {
+      "id": "c1-056",
+      "front": "What should be done if a defect is found?",
+      "back": "Report immediately and follow AHJ procedures."
+    },
+    {
+      "id": "c1-057",
+      "front": "Who determines if apparatus is out-of-service?",
+      "back": "The Authority Having Jurisdiction (AHJ)."
+    },
+    {
+      "id": "c1-058",
+      "front": "Why is early defect detection critical?",
+      "back": "Prevents larger failures and costly repairs."
+    },
+    {
+      "id": "c1-059",
+      "front": "What is the importance of routine inspections?",
+      "back": "Ensures apparatus readiness and operational safety."
+    },
+    {
+      "id": "c1-060",
+      "front": "What is the difference between preventive and corrective maintenance?",
+      "back": "Preventive maintenance prevents issues; corrective maintenance fixes existing problems."
+    },
+    {
+      "id": "c1-061",
+      "front": "Why is apparatus cleanliness important beyond appearance?",
+      "back": "Reduces cancer risk and improves firefighter safety."
+    },
+    {
+      "id": "c1-062",
+      "front": "What should be avoided when cleaning apparatus exterior?",
+      "back": "High-pressure washing that can damage paint."
+    },
+    {
+      "id": "c1-063",
+      "front": "What is the recommended method for washing apparatus?",
+      "back": "Low-pressure water and proper cleaning agents."
+    },
+    {
+      "id": "c1-064",
+      "front": "Why should windshields not be wiped dry?",
+      "back": "It can scratch and damage the surface."
+    },
+    {
+      "id": "c1-065",
+      "front": "What indicates abnormal tire wear patterns?",
+      "back": "Cupping, uneven wear, or bald spots."
+    },
+    {
+      "id": "c1-066",
+      "front": "What do abnormal tire wear patterns indicate?",
+      "back": "Possible suspension or alignment issues."
+    },
+    {
+      "id": "c1-067",
+      "front": "What should be done if unsure about a defect?",
+      "back": "Report it for evaluation."
+    },
+    {
+      "id": "c1-068",
+      "front": "Why is engine hour tracking important?",
+      "back": "It better reflects wear than mileage."
+    },
+    {
+      "id": "c1-069",
+      "front": "What should be checked under the apparatus?",
+      "back": "Leaks, fluid puddles, and unusual conditions."
+    },
+    {
+      "id": "c1-070",
+      "front": "Why is fluid color important?",
+      "back": "Helps identify the type and source of leak."
+    },
+    {
+      "id": "c1-072",
+      "front": "What is the risk of ignoring minor defects?",
+      "back": "Minor defects can escalate into major failures and unsafe conditions."
+    },
+    {
+      "id": "c1-073",
+      "front": "Explain why preventive maintenance is more effective than reactive maintenance.",
+      "back": "Preventive maintenance reduces breakdowns, costs, and downtime, while reactive maintenance occurs after failure."
+    },
+    {
+      "id": "c1-074",
+      "front": "Scenario: You observe a Class 2 fuel leak during inspection. What action should you take?",
+      "back": "Take the apparatus out of service and report immediately due to fire hazard."
+    },
+    {
+      "id": "c1-075",
+      "front": "Scenario: You find a small oil drip forming but not falling. What class is it and action?",
+      "back": "Class 2 leak — monitor and report, but not necessarily out-of-service unless specified by AHJ."
+    },
+    {
+      "id": "c1-076",
+      "front": "Scenario: You see oil actively dripping from the engine. What is the classification and action?",
+      "back": "Class 3 leak — apparatus should be taken out of service."
+    },
+    {
+      "id": "c1-077",
+      "front": "Scenario: You detect uneven tire wear on one side. What does this indicate?",
+      "back": "Possible alignment, suspension, or inflation issue."
+    },
+    {
+      "id": "c1-078",
+      "front": "Scenario: Tire tread is below 4/32 on the steering axle. What action is required?",
+      "back": "Apparatus should be removed from service due to unsafe tire condition."
+    },
+    {
+      "id": "c1-079",
+      "front": "Scenario: You notice corrosion on battery terminals. What should you do?",
+      "back": "Clean corrosion, ensure proper connection, and report if severe."
+    },
+    {
+      "id": "c1-080",
+      "front": "Scenario: You are unsure if a fluid leak is serious. What is the correct action?",
+      "back": "Report it for evaluation — never ignore uncertainty."
+    },
+    {
+      "id": "c1-081",
+      "front": "Why is it important to inspect belts and hoses regularly?",
+      "back": "Failure can lead to engine overheating, loss of systems, or breakdown."
+    },
+    {
+      "id": "c1-082",
+      "front": "What are signs of failing hoses?",
+      "back": "Cracks, bulging, leaks, or loose fittings."
+    },
+    {
+      "id": "c1-083",
+      "front": "Why is proper equipment mounting critical?",
+      "back": "Prevents equipment from becoming a hazard during movement."
+    },
+    {
+      "id": "c1-084",
+      "front": "What is the consequence of unsecured equipment during response?",
+      "back": "Injury risk and equipment damage or loss."
+    },
+    {
+      "id": "c1-085",
+      "front": "Why must operational checks be performed regularly?",
+      "back": "To ensure systems function properly before emergency use."
+    },
+    {
+      "id": "c1-086",
+      "front": "What is the importance of checking warning lights and alarms?",
+      "back": "They provide early detection of system failures."
+    },
+    {
+      "id": "c1-087",
+      "front": "Why should engine noises be monitored?",
+      "back": "Unusual sounds can indicate mechanical problems."
+    },
+    {
+      "id": "c1-088",
+      "front": "What is the risk of ignoring unusual vibrations?",
+      "back": "May indicate serious mechanical issues leading to failure."
+    },
+    {
+      "id": "c1-089",
+      "front": "Why is apparatus readiness critical?",
+      "back": "Ensures immediate response capability during emergencies."
+    },
+    {
+      "id": "c1-090",
+      "front": "What is the role of the AHJ in apparatus maintenance?",
+      "back": "Determines policies, procedures, and out-of-service criteria."
+    },
+    {
+      "id": "c1-091",
+      "front": "Why is documentation essential after inspections?",
+      "back": "Ensures issues are tracked and addressed properly."
+    },
+    {
+      "id": "c1-092",
+      "front": "What is the purpose of inspection checklists?",
+      "back": "Ensures consistent and complete inspections."
+    },
+    {
+      "id": "c1-093",
+      "front": "Why is consistency important in inspections?",
+      "back": "Prevents missed issues and ensures reliability."
+    },
+    {
+      "id": "c1-094",
+      "front": "What is the risk of skipping inspection steps?",
+      "back": "Critical issues may go unnoticed."
+    },
+    {
+      "id": "c1-095",
+      "front": "Why should all defects be reported, even minor ones?",
+      "back": "They may develop into major safety hazards."
+    },
+    {
+      "id": "c1-096",
+      "front": "What is the benefit of systematic inspection methods like CDLPMS?",
+      "back": "Provides structure and reduces missed components."
+    },
+    {
+      "id": "c1-097",
+      "front": "Why is situational awareness important during inspections?",
+      "back": "Helps identify hazards beyond checklist items."
+    },
+    {
+      "id": "c1-098",
+      "front": "What is the purpose of daily inspections?",
+      "back": "Ensure apparatus is safe and ready for immediate response."
+    },
+    {
+      "id": "c1-099",
+      "front": "Why is accountability important in apparatus maintenance?",
+      "back": "Ensures responsibility for safety and readiness."
+    },
+    {
+      "id": "c1-100",
+      "front": "What is the consequence of poor maintenance practices?",
+      "back": "Increased failure risk, unsafe conditions, and potential injury."
+    },
+    {
+      "id": "c1-101",
+      "front": "What is the purpose of an apparatus inspection checklist?",
+      "back": "To ensure consistency, completeness, and that no critical components are missed."
+    },
+    {
+      "id": "c1-102",
+      "front": "Why must inspections be performed in the same order every time?",
+      "back": "To build habit and reduce the chance of missing critical steps."
+    },
+    {
+      "id": "c1-103",
+      "front": "What is the risk of relying on memory instead of a checklist?",
+      "back": "Important inspection steps may be skipped or forgotten."
+    },
+    {
+      "id": "c1-104",
+      "front": "Explain why fluid leaks must always be tracked over time.",
+      "back": "Even small leaks can worsen and indicate larger mechanical issues."
+    },
+    {
+      "id": "c1-105",
+      "front": "Why is location of a leak important?",
+      "back": "It helps identify the system involved and severity of the issue."
+    },
+    {
+      "id": "c1-106",
+      "front": "What is the danger of overfilling fluids?",
+      "back": "Can cause pressure buildup, leaks, and system damage."
+    },
+    {
+      "id": "c1-107",
+      "front": "What is the danger of underfilled fluids?",
+      "back": "Leads to overheating, friction, and component failure."
+    },
+    {
+      "id": "c1-108",
+      "front": "Why should tire pressure be checked when tires are cold?",
+      "back": "Heat increases pressure and gives inaccurate readings."
+    },
+    {
+      "id": "c1-109",
+      "front": "What is the danger of mismatched tire sizes or wear?",
+      "back": "Uneven handling and increased stress on drivetrain."
+    },
+    {
+      "id": "c1-110",
+      "front": "What should be checked on lug nuts?",
+      "back": "Tightness, presence, and signs of loosening."
+    },
+    {
+      "id": "c1-111",
+      "front": "Why is brake response testing critical during operational checks?",
+      "back": "Ensures stopping capability before emergency response."
+    },
+    {
+      "id": "c1-112",
+      "front": "What is brake fade and why is it dangerous?",
+      "back": "Loss of braking power due to overheating, leading to reduced stopping ability."
+    },
+    {
+      "id": "c1-113",
+      "front": "Why must warning devices be checked daily?",
+      "back": "They are critical for safe emergency response and visibility."
+    },
+    {
+      "id": "c1-114",
+      "front": "What is the consequence of a failed warning device?",
+      "back": "Increased risk of collision during response."
+    },
+    {
+      "id": "c1-115",
+      "front": "Why is steering responsiveness critical?",
+      "back": "Ensures driver can maintain control during emergency driving."
+    },
+    {
+      "id": "c1-116",
+      "front": "What should be done if steering feels loose or delayed?",
+      "back": "Report immediately and remove apparatus from service if unsafe."
+    },
+    {
+      "id": "c1-117",
+      "front": "Why is electrical system reliability important?",
+      "back": "Supports all major apparatus functions including lights, pumps, and controls."
+    },
+    {
+      "id": "c1-118",
+      "front": "What is the risk of loose wiring?",
+      "back": "Short circuits, system failure, or fire hazard."
+    },
+    {
+      "id": "c1-119",
+      "front": "Why should hydraulic systems be monitored closely?",
+      "back": "Failure can result in loss of critical functions and safety hazards."
+    },
+    {
+      "id": "c1-120",
+      "front": "What is the consequence of ignoring small hydraulic leaks?",
+      "back": "They can lead to total system failure."
+    },
+    {
+      "id": "c1-121",
+      "front": "Why is proper documentation legally important?",
+      "back": "Provides proof of maintenance and can be used in liability cases."
+    },
+    {
+      "id": "c1-122",
+      "front": "What is the connection between inspection quality and firefighter safety?",
+      "back": "Better inspections directly reduce risk of mechanical failure and injury."
+    },
+    {
+      "id": "c1-123",
+      "front": "Why is apparatus downtime a major concern?",
+      "back": "Reduces emergency response capability and readiness."
+    },
+    {
+      "id": "c1-124",
+      "front": "What is the role of accountability in maintenance programs?",
+      "back": "Ensures responsibility for completing inspections and repairs properly."
+    },
+    {
+      "id": "c1-125",
+      "front": "Why should inspections never be rushed?",
+      "back": "Rushing increases the chance of missing critical safety issues."
+    }
+  ]
+}

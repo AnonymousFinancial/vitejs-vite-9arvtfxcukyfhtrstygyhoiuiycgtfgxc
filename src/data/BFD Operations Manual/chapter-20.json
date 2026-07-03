@@ -1,0 +1,433 @@
+{
+  "id": "bfd-operations-manual-chapter-20",
+  "title": "Chapter 20 - Personnel Accountability",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 20 - Personnel Accountability",
+  "cards": [
+    {
+      "id": "bfd-om-c20-001",
+      "front": "What is the purpose of the Personnel Accountability guideline?",
+      "back": "The purpose of the guideline is to establish the accountability system used during emergency incidents and ensure the safety and coordination of all personnel operating within a hazard zone."
+    },
+    {
+      "id": "bfd-om-c20-002",
+      "front": "To whom does the Personnel Accountability guideline apply?",
+      "back": "The guideline applies to all personnel operating at any emergency incident."
+    },
+    {
+      "id": "bfd-om-c20-003",
+      "front": "What NFPA standard is referenced by the Personnel Accountability guideline?",
+      "back": "NFPA 1561, Standard on Emergency Services Incident Management System and Command Safety."
+    },
+    {
+      "id": "bfd-om-c20-004",
+      "front": "Why is accountability critical on the fireground?",
+      "back": "Accountability is critical because it helps maintain the safety of all firefighters operating at an incident."
+    },
+    {
+      "id": "bfd-om-c20-005",
+      "front": "Who must commit to following accountability procedures?",
+      "back": "Every person operating at the strategic, tactical, or task level of an incident must commit to following accountability procedures."
+    },
+    {
+      "id": "bfd-om-c20-006",
+      "front": "What is Command's primary accountability responsibility?",
+      "back": "Command must maintain positive control of all personnel and functions on the incident at all times."
+    },
+    {
+      "id": "bfd-om-c20-007",
+      "front": "What tool should Command use to track accountability information?",
+      "back": "Command should use a tactical worksheet to record crew locations, assignments, and Division/Group information."
+    },
+    {
+      "id": "bfd-om-c20-008",
+      "front": "What information should Command know about each Division or Group?",
+      "back": "Command should know who is in charge, which crews are assigned, where they are operating, and what tasks they are performing."
+    },
+    {
+      "id": "bfd-om-c20-009",
+      "front": "When should Command request PARs?",
+      "back": "Command should request PARs at tactical benchmarks, after significant events, and whenever accountability must be verified."
+    },
+    {
+      "id": "bfd-om-c20-010",
+      "front": "What factors should Command consider when making assignments?",
+      "back": "Command should consider air levels, work time, and the need for timely crew rotation."
+    },
+    {
+      "id": "bfd-om-c20-011",
+      "front": "What should Command do when accountability issues arise?",
+      "back": "Command should recognize and address issues that prevent accurate crew tracking or communication."
+    },
+    {
+      "id": "bfd-om-c20-012",
+      "front": "What accountability information must be maintained during command transfer?",
+      "back": "The tactical worksheet and accountability information must be kept current and communicated during command transfers."
+    },
+    {
+      "id": "bfd-om-c20-013",
+      "front": "What is the Company Officer's primary accountability responsibility?",
+      "back": "The Company Officer is responsible for maintaining crew integrity and accountability."
+    },
+    {
+      "id": "bfd-om-c20-014",
+      "front": "How should Company Officers manage crew location?",
+      "back": "They must keep crews together and operating within their assigned Division or Group unless directed otherwise."
+    },
+    {
+      "id": "bfd-om-c20-015",
+      "front": "What information should Company Officers communicate?",
+      "back": "They should communicate crew location, assignment, and progress to Command or the Division/Group Supervisor."
+    },
+    {
+      "id": "bfd-om-c20-016",
+      "front": "When should Company Officers conduct PARs?",
+      "back": "PARs should be conducted when requested, at tactical benchmarks, or when conditions change."
+    },
+    {
+      "id": "bfd-om-c20-017",
+      "front": "What conditions should Company Officers monitor for their crews?",
+      "back": "Air levels, work duration, and overall crew condition."
+    },
+    {
+      "id": "bfd-om-c20-018",
+      "front": "What accountability changes must be reported immediately?",
+      "back": "Crew reassignment, separation, or any unaccounted-for member."
+    },
+    {
+      "id": "bfd-om-c20-019",
+      "front": "What passport responsibilities do Company Officers have?",
+      "back": "They must ensure passports are accurate, delivered before entering the hot zone, and retrieved upon exit."
+    },
+    {
+      "id": "bfd-om-c20-020",
+      "front": "What helmet identifier responsibility do Company Officers have?",
+      "back": "They must ensure all crew members have correct helmet identifiers in place."
+    },
+    {
+      "id": "bfd-om-c20-021",
+      "front": "What should Company Officers never allow to outweigh crew safety?",
+      "back": "No task should outweigh crew safety."
+    },
+    {
+      "id": "bfd-om-c20-022",
+      "front": "What are Division/Group Supervisors responsible for tracking?",
+      "back": "All assigned crews, their locations, and their specific tasks."
+    },
+    {
+      "id": "bfd-om-c20-023",
+      "front": "What updates must Division/Group Supervisors provide to Command?",
+      "back": "Crew locations, assignments, progress, and changing conditions."
+    },
+    {
+      "id": "bfd-om-c20-024",
+      "front": "When must Division/Group Supervisors obtain PARs?",
+      "back": "When requested by Command or at tactical benchmarks."
+    },
+    {
+      "id": "bfd-om-c20-025",
+      "front": "What must Division/Group Supervisors do with PAR results?",
+      "back": "Promptly relay the results to Command."
+    },
+    {
+      "id": "bfd-om-c20-026",
+      "front": "How should Division/Group Supervisors manage crew rotation?",
+      "back": "They should coordinate relief, rehab, and rotation before crews reach low-air status."
+    },
+    {
+      "id": "bfd-om-c20-027",
+      "front": "What accountability changes must Division/Group Supervisors report?",
+      "back": "Changes in assignments, locations, or completion of tasks."
+    },
+    {
+      "id": "bfd-om-c20-028",
+      "front": "What should Division/Group Supervisors do about unsafe conditions?",
+      "back": "Take corrective action or notify Command."
+    },
+    {
+      "id": "bfd-om-c20-029",
+      "front": "Why must Division/Group Supervisors manage crew flow?",
+      "back": "To prevent congestion and maintain organized accountability."
+    },
+    {
+      "id": "bfd-om-c20-030",
+      "front": "What is every firefighter's responsibility regarding crew integrity?",
+      "back": "Remain with the assigned crew and operate under supervision."
+    },
+    {
+      "id": "bfd-om-c20-031",
+      "front": "How should firefighters maintain contact in IDLH environments?",
+      "back": "Through voice, vision using a TIC when possible, and touch such as a hose line."
+    },
+    {
+      "id": "bfd-om-c20-032",
+      "front": "What should helmet identifiers reflect?",
+      "back": "The unit to which the member is currently assigned."
+    },
+    {
+      "id": "bfd-om-c20-033",
+      "front": "What must SCBA identification tags match?",
+      "back": "The firefighter's assigned unit and position."
+    },
+    {
+      "id": "bfd-om-c20-034",
+      "front": "What should firefighters do during a PAR?",
+      "back": "Respond promptly and accurately and ensure officers know their location and status."
+    },
+    {
+      "id": "bfd-om-c20-035",
+      "front": "What personal conditions should firefighters monitor?",
+      "back": "Air supply, work time, fatigue, injury, and overall condition."
+    },
+    {
+      "id": "bfd-om-c20-036",
+      "front": "What should firefighters do if separated from the crew?",
+      "back": "Immediately notify their officer."
+    },
+    {
+      "id": "bfd-om-c20-037",
+      "front": "What accountability equipment is used in hazard zones?",
+      "back": "Passports, PATs, helmet identifiers, SCBA identifiers, and hose color identification."
+    },
+    {
+      "id": "bfd-om-c20-038",
+      "front": "What are passports used for?",
+      "back": "Passports are used to track personnel operating in the hot zone."
+    },
+    {
+      "id": "bfd-om-c20-039",
+      "front": "How large are passports?",
+      "back": "Approximately 3 inches by 6 inches."
+    },
+    {
+      "id": "bfd-om-c20-040",
+      "front": "How many passports are assigned to each apparatus?",
+      "back": "Two passports are assigned to each apparatus."
+    },
+    {
+      "id": "bfd-om-c20-041",
+      "front": "Where are apparatus passports located?",
+      "back": "One near the officer's seat and one in the first compartment adjacent to the pump panel."
+    },
+    {
+      "id": "bfd-om-c20-042",
+      "front": "Who should appear on a passport?",
+      "back": "Only personnel operating in the hot zone."
+    },
+    {
+      "id": "bfd-om-c20-043",
+      "front": "Where are passports maintained?",
+      "back": "At the point of entry."
+    },
+    {
+      "id": "bfd-om-c20-044",
+      "front": "Can passports enter the hot zone?",
+      "back": "No, passports shall never enter the hot zone."
+    },
+    {
+      "id": "bfd-om-c20-045",
+      "front": "When are passports retrieved?",
+      "back": "When the crew exits the hot zone."
+    },
+    {
+      "id": "bfd-om-c20-046",
+      "front": "What is a PAT?",
+      "back": "A Personal Accountability Tag used for personnel identification and accountability."
+    },
+    {
+      "id": "bfd-om-c20-047",
+      "front": "What PAT color identifies a Chief?",
+      "back": "White."
+    },
+    {
+      "id": "bfd-om-c20-048",
+      "front": "What PAT color identifies a Lieutenant?",
+      "back": "Red."
+    },
+    {
+      "id": "bfd-om-c20-049",
+      "front": "What PAT color identifies an Apparatus Operator?",
+      "back": "Black."
+    },
+    {
+      "id": "bfd-om-c20-050",
+      "front": "What PAT color identifies a Firefighter?",
+      "back": "Yellow."
+    },
+    {
+      "id": "bfd-om-c20-051",
+      "front": "What PAT color identifies a Probationary Firefighter?",
+      "back": "Green."
+    },
+    {
+      "id": "bfd-om-c20-052",
+      "front": "How many name tags should be on each unit passport?",
+      "back": "One tag for each member currently assigned to the company."
+    },
+    {
+      "id": "bfd-om-c20-053",
+      "front": "What redundancy measure is required for PATs?",
+      "back": "Personnel must keep an extra accountability tag in their coat pocket."
+    },
+    {
+      "id": "bfd-om-c20-054",
+      "front": "What helmet colors identify Chief Officers?",
+      "back": "White helmets with orange/red tetrahedrons."
+    },
+    {
+      "id": "bfd-om-c20-055",
+      "front": "What helmet colors identify Lieutenants?",
+      "back": "Red helmets with yellow/orange tetrahedrons."
+    },
+    {
+      "id": "bfd-om-c20-056",
+      "front": "What helmet colors identify Apparatus Operators?",
+      "back": "Black helmets with yellow tetrahedrons."
+    },
+    {
+      "id": "bfd-om-c20-057",
+      "front": "What helmet colors identify Firefighters?",
+      "back": "Black helmets with yellow tetrahedrons."
+    },
+    {
+      "id": "bfd-om-c20-058",
+      "front": "What helmet colors identify Probationary Firefighters?",
+      "back": "Black helmets with green tetrahedrons."
+    },
+    {
+      "id": "bfd-om-c20-059",
+      "front": "What governs helmet markings?",
+      "back": "NFPA 1972 and written approval from the Fire Chief."
+    },
+    {
+      "id": "bfd-om-c20-060",
+      "front": "How many SCBA identifier bands are required?",
+      "back": "Two bands."
+    },
+    {
+      "id": "bfd-om-c20-061",
+      "front": "Where is the first SCBA identifier band placed?",
+      "back": "On the right shoulder strap."
+    },
+    {
+      "id": "bfd-om-c20-062",
+      "front": "Where is the second SCBA identifier band placed?",
+      "back": "Around the air cylinder."
+    },
+    {
+      "id": "bfd-om-c20-063",
+      "front": "What technology do SCBA identifiers use?",
+      "back": "Photoluminescent technology."
+    },
+    {
+      "id": "bfd-om-c20-064",
+      "front": "What SCBA color identifies officers?",
+      "back": "Orange."
+    },
+    {
+      "id": "bfd-om-c20-065",
+      "front": "What SCBA color identifies operators and firefighters?",
+      "back": "Yellow."
+    },
+    {
+      "id": "bfd-om-c20-066",
+      "front": "Why do Company Officers announce hose color entering an IDLH atmosphere?",
+      "back": "To help Command identify crews and locate firefighters if one becomes lost or distressed."
+    },
+    {
+      "id": "bfd-om-c20-067",
+      "front": "Who is responsible for passport accuracy?",
+      "back": "The Company Officer."
+    },
+    {
+      "id": "bfd-om-c20-068",
+      "front": "How are passports handled with partial crews?",
+      "back": "Tags of members not entering the hot zone must be removed and retained."
+    },
+    {
+      "id": "bfd-om-c20-069",
+      "front": "How do operators indicate they remain outside the hot zone?",
+      "back": "They place their PATs upside down on the accountability board."
+    },
+    {
+      "id": "bfd-om-c20-070",
+      "front": "When is the passport system implemented?",
+      "back": "At any incident requiring SCBA use."
+    },
+    {
+      "id": "bfd-om-c20-071",
+      "front": "When does accountability begin?",
+      "back": "Immediately upon arrival of the first unit."
+    },
+    {
+      "id": "bfd-om-c20-072",
+      "front": "What must the first-arriving company do?",
+      "back": "Provide an Initial Radio Report and assume Command."
+    },
+    {
+      "id": "bfd-om-c20-073",
+      "front": "What accountability information is announced in the follow-up report?",
+      "back": "The accountability apparatus and geographic location."
+    },
+    {
+      "id": "bfd-om-c20-074",
+      "front": "What assignment format does Command use?",
+      "back": "Task-Location-Objective (TLO)."
+    },
+    {
+      "id": "bfd-om-c20-075",
+      "front": "Who serves as the initial Accountability Officer?",
+      "back": "The operator of the attack apparatus until reassigned."
+    },
+    {
+      "id": "bfd-om-c20-076",
+      "front": "What is a PAR?",
+      "back": "A roll call verifying personnel are accounted for and have sufficient air for safe egress."
+    },
+    {
+      "id": "bfd-om-c20-077",
+      "front": "What does a PAR verify for a Division/Group Supervisor?",
+      "back": "The status of all companies and personnel assigned to the division or group."
+    },
+    {
+      "id": "bfd-om-c20-078",
+      "front": "What does a PAR verify for a Company Officer?",
+      "back": "The status and location of all crew members."
+    },
+    {
+      "id": "bfd-om-c20-079",
+      "front": "How should PARs be conducted whenever possible?",
+      "back": "Face-to-face to improve accuracy and reduce radio traffic."
+    },
+    {
+      "id": "bfd-om-c20-080",
+      "front": "What must happen if a crew cannot obtain a PAR?",
+      "back": "Immediately declare a Mayday and provide details to Command."
+    },
+    {
+      "id": "bfd-om-c20-081",
+      "front": "What events require a PAR?",
+      "back": "Missing firefighter reports, strategy changes, hazardous events, resolved Maydays, or whenever Command deems necessary."
+    },
+    {
+      "id": "bfd-om-c20-082",
+      "front": "How long is passport accountability maintained?",
+      "back": "For the duration of the incident."
+    },
+    {
+      "id": "bfd-om-c20-083",
+      "front": "Who decides when to terminate the passport system?",
+      "back": "Command."
+    },
+    {
+      "id": "bfd-om-c20-084",
+      "front": "What must occur when the passport system is terminated?",
+      "back": "Passports and accountability boards must be updated, accurate, and returned to apparatus."
+    },
+    {
+      "id": "bfd-om-c20-085",
+      "front": "What must be done with temporary accountability materials?",
+      "back": "They must be reconciled and replaced before the unit returns to service."
+    }
+  ]
+}

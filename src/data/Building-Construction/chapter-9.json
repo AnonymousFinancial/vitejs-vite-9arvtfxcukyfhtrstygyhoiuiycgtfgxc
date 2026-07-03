@@ -1,0 +1,448 @@
+{
+  "id": "building-construction-chapter-9",
+  "title": "Chapter 9",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 9 – Steel Construction",
+  "cards": [
+    {
+      "id": "building-construction-chapter-9-card-1",
+      "front": "What are the primary elements alloyed in steel and cast iron?",
+      "back": "Iron and carbon."
+    },
+    {
+      "id": "building-construction-chapter-9-card-2",
+      "front": "How much carbon does typical structural steel contain?",
+      "back": "Less than three-tenths of one percent carbon."
+    },
+    {
+      "id": "building-construction-chapter-9-card-3",
+      "front": "How much carbon does cast iron contain?",
+      "back": "Three to four percent carbon."
+    },
+    {
+      "id": "building-construction-chapter-9-card-4",
+      "front": "How does the higher carbon content of cast iron affect its properties?",
+      "back": "It makes cast iron hard but brittle."
+    },
+    {
+      "id": "building-construction-chapter-9-card-5",
+      "front": "Why does cast iron tend to fail more quickly than steel members?",
+      "back": "Because cast iron is brittle and lacks the ductility of steel."
+    },
+    {
+      "id": "building-construction-chapter-9-card-6",
+      "front": "Why are casting defects a concern in cast iron members?",
+      "back": "They can become sources of fractures that lead to failure."
+    },
+    {
+      "id": "building-construction-chapter-9-card-7",
+      "front": "What type of loading commonly causes fractures in cast iron members?",
+      "back": "Impact loading."
+    },
+    {
+      "id": "building-construction-chapter-9-card-8",
+      "front": "During what period was cast iron commonly used in structural framing?",
+      "back": "The 19th century and early 20th century."
+    },
+    {
+      "id": "building-construction-chapter-9-card-9",
+      "front": "Where might cast iron still be found in older buildings today?",
+      "back": "In columns, staircases, and other architectural elements."
+    },
+    {
+      "id": "building-construction-chapter-9-card-10",
+      "front": "Why should firefighters be cautious of older cast-iron facades?",
+      "back": "Failure of their attachment points can cause the facade to collapse."
+    },
+    {
+      "id": "building-construction-chapter-9-card-11",
+      "front": "What is one of the major advantages of steel as a building material?",
+      "back": "It is the strongest of the common building materials."
+    },
+    {
+      "id": "building-construction-chapter-9-card-12",
+      "front": "What properties make steel a durable building material?",
+      "back": "It is resistant to decay and dimensionally stable."
+    },
+    {
+      "id": "building-construction-chapter-9-card-13",
+      "front": "What is a major disadvantage of steel?",
+      "back": "It is susceptible to corrosion (rust)."
+    },
+    {
+      "id": "building-construction-chapter-9-card-14",
+      "front": "What are common methods used to protect steel from corrosion?",
+      "back": "Applying rust-inhibiting paint, coating with zinc or aluminum, and adding rust-resistant alloy elements."
+    },
+    {
+      "id": "building-construction-chapter-9-card-15",
+      "front": "Why is steel more ductile than cast iron?",
+      "back": "Because steel has a lower carbon content."
+    },
+    {
+      "id": "building-construction-chapter-9-card-16",
+      "front": "How does increasing the carbon content of steel affect its properties?",
+      "back": "Steel becomes harder and stronger but also more brittle."
+    },
+    {
+      "id": "building-construction-chapter-9-card-17",
+      "front": "What is cold rolled steel (CRS) commonly used for?",
+      "back": "Nonstructural applications such as floor and roof decking and wall studs."
+    },
+    {
+      "id": "building-construction-chapter-9-card-18",
+      "front": "What is hot rolled steel (HRS) commonly used for?",
+      "back": "Structural members such as beams, columns, and steel frames."
+    },
+    {
+      "id": "building-construction-chapter-9-card-19",
+      "front": "Which is less brittle, hot rolled steel or cold rolled steel?",
+      "back": "Hot rolled steel (HRS)."
+    },
+    {
+      "id": "building-construction-chapter-9-card-20",
+      "front": "How does a higher yield point generally affect steel ductility?",
+      "back": "Higher yield-point steels have less ductility."
+    },
+    {
+      "id": "building-construction-chapter-9-card-21",
+      "front": "What is the linear coefficient of thermal expansion?",
+      "back": "A value used to determine how much a steel member expands when heated."
+    },
+    {
+      "id": "building-construction-chapter-9-card-22",
+      "front": "Why is thermal expansion important during a fire?",
+      "back": "Expanding steel can push on lateral restraints, weaken them, and contribute to structural failure."
+    },
+    {
+      "id": "building-construction-chapter-9-card-23",
+      "front": "Does steel heat uniformly during a fire?",
+      "back": "No."
+    },
+    {
+      "id": "building-construction-chapter-9-card-24",
+      "front": "What can happen when one part of a steel beam is heated more than another?",
+      "back": "Yielding and deformation can occur along the length of the beam."
+    },
+    {
+      "id": "building-construction-chapter-9-card-25",
+      "front": "How can support conditions affect the expansion and deterioration of steel during a fire?",
+      "back": "Restrained members resist failure better than simply supported members."
+    },
+    {
+      "id": "building-construction-chapter-9-card-26",
+      "front": "How much can an unrestrained steel beam measuring 20 feet (6 m) long expand during a fire?",
+      "back": "Approximately 1.4 inches (35 mm)."
+    },
+    {
+      "id": "building-construction-chapter-9-card-27",
+      "front": "What is the most significant characteristic of steel in fire service applications?",
+      "back": "The deterioration of steel strength at elevated temperatures."
+    },
+    {
+      "id": "building-construction-chapter-9-card-28",
+      "front": "What is the approximate density of steel?",
+      "back": "490 pounds per cubic foot (7,850 kg/m³)."
+    },
+    {
+      "id": "building-construction-chapter-9-card-29",
+      "front": "Why can steel withstand significant heat exposure before collapsing?",
+      "back": "Because it is a heavy, dense material."
+    },
+    {
+      "id": "building-construction-chapter-9-card-30",
+      "front": "At approximately what temperature does steel begin to rapidly deform and lose strength?",
+      "back": "Around 930°F (500°C)."
+    },
+    {
+      "id": "building-construction-chapter-9-card-31",
+      "front": "At approximately what temperature does A36 steel retain only 40% of its load-bearing capacity?",
+      "back": "1100°F (600°C)."
+    },
+    {
+      "id": "building-construction-chapter-9-card-32",
+      "front": "At approximately what temperature does A36 steel retain only 20% of its load-bearing capacity?",
+      "back": "1300°F (700°C)."
+    },
+    {
+      "id": "building-construction-chapter-9-card-33",
+      "front": "Does steel strength loss from heat usually occur suddenly?",
+      "back": "No. Steel strength generally deteriorates gradually as temperature increases."
+    },
+    {
+      "id": "building-construction-chapter-9-card-34",
+      "front": "At approximately what temperature does steel strength begin to noticeably decrease?",
+      "back": "Around 570°F (300°C)."
+    },
+    {
+      "id": "building-construction-chapter-9-card-35",
+      "front": "Why is radiant heat important in steel structure fires?",
+      "back": "Large amounts of energy are radiated away from the fire, helping disperse heat into the atmosphere."
+    },
+    {
+      "id": "building-construction-chapter-9-card-36",
+      "front": "What is the theoretical minimum temperature at which a steel beam may fail?",
+      "back": "Approximately 1,100°F (600°C)."
+    },
+    {
+      "id": "building-construction-chapter-9-card-37",
+      "front": "How were steel columns commonly protected in older buildings?",
+      "back": "By encasing them in brick or ordinary concrete."
+    },
+    {
+      "id": "building-construction-chapter-9-card-38",
+      "front": "Why are steel columns often encased in concrete or masonry?",
+      "back": "To provide fire resistance and increase the weight and cost of a structure."
+    },
+    {
+      "id": "building-construction-chapter-9-card-39",
+      "front": "What ASTM standard evaluates the duration of fire resistance for steel structural elements?",
+      "back": "ASTM E119."
+    },
+    {
+      "id": "building-construction-chapter-9-card-40",
+      "front": "How is steel tested under ASTM E119?",
+      "back": "The specimen is exposed to heat for a specified time and may then be subjected to a fire hose test."
+    },
+    {
+      "id": "building-construction-chapter-9-card-41",
+      "front": "What does SFRM stand for?",
+      "back": "Spray-applied fire-resistive material."
+    },
+    {
+      "id": "building-construction-chapter-9-card-42",
+      "front": "Why are SFRMs commonly used for fire protection of steel?",
+      "back": "Because they are efficient and inexpensive."
+    },
+    {
+      "id": "building-construction-chapter-9-card-43",
+      "front": "What materials are most commonly used in SFRMs?",
+      "back": "Mineral fiber and expanded aggregate coatings such as vermiculite and perlite."
+    },
+    {
+      "id": "building-construction-chapter-9-card-44",
+      "front": "What determines the fire resistance provided by an SFRM?",
+      "back": "The material used and the thickness of the application."
+    },
+    {
+      "id": "building-construction-chapter-9-card-45",
+      "front": "What are the two common types of gypsum board used for fire protection?",
+      "back": "Regular gypsum board and Type X gypsum board."
+    },
+    {
+      "id": "building-construction-chapter-9-card-46",
+      "front": "What distinguishes Type X gypsum board from regular gypsum board?",
+      "back": "Type X contains additives that increase its fire resistance and is usually required when a specific fire-resistance rating is needed."
+    },
+    {
+      "id": "building-construction-chapter-9-card-47",
+      "front": "What structural components can gypsum board protect?",
+      "back": "Columns, beams, and other structural members."
+    },
+    {
+      "id": "building-construction-chapter-9-card-48",
+      "front": "What fire-resistance ratings can gypsum board provide?",
+      "back": "From one to four hours."
+    },
+    {
+      "id": "building-construction-chapter-9-card-49",
+      "front": "How can higher fire-resistance ratings be achieved with gypsum board?",
+      "back": "By installing multiple layers."
+    },
+    {
+      "id": "building-construction-chapter-9-card-50",
+      "front": "How are intumescent coatings typically applied?",
+      "back": "Similar to paint."
+    },
+    {
+      "id": "building-construction-chapter-9-card-51",
+      "front": "Why can intumescent coatings be difficult to identify during inspections?",
+      "back": "Because they usually have the appearance of ordinary paint."
+    },
+    {
+      "id": "building-construction-chapter-9-card-52",
+      "front": "What structural members are commonly protected with intumescent coatings?",
+      "back": "Steel beams and columns."
+    },
+    {
+      "id": "building-construction-chapter-9-card-53",
+      "front": "How thick can intumescent coatings be applied?",
+      "back": "From a fraction of a millimeter to over an inch."
+    },
+    {
+      "id": "building-construction-chapter-9-card-54",
+      "front": "What fire-resistance rating can an approved intumescent coating provide?",
+      "back": "Three hours or more."
+    },
+    {
+      "id": "building-construction-chapter-9-card-55",
+      "front": "How do mastic coatings differ from intumescent coatings?",
+      "back": "They use more complex organic materials and heat-reaction processes."
+    },
+    {
+      "id": "building-construction-chapter-9-card-56",
+      "front": "What advantages do intumescent and mastic coatings provide?",
+      "back": "Light weight, adhesion, and durability."
+    },
+    {
+      "id": "building-construction-chapter-9-card-57",
+      "front": "Why are intumescent and mastic coatings commonly used?",
+      "back": "They are often the most aesthetically attractive fire-protection method for steel."
+    },
+    {
+      "id": "building-construction-chapter-9-card-58",
+      "front": "What is a membrane ceiling?",
+      "back": "A ceiling material suspended below the floor or roof supports to protect the structural assembly above."
+    },
+    {
+      "id": "building-construction-chapter-9-card-59",
+      "front": "How are membrane ceilings commonly suspended?",
+      "back": "By wires hung from the steel framework."
+    },
+    {
+      "id": "building-construction-chapter-9-card-60",
+      "front": "Why is the design of connections in steel-frame buildings important?",
+      "back": "Because connections transfer loads between members and determine the rigidity of the basic structure."
+    },
+    {
+      "id": "building-construction-chapter-9-card-61",
+      "front": "How does structural rigidity help a steel-frame building resist wind loads and lateral forces?",
+      "back": "It allows the building to resist deformation and distribute forces throughout the structure."
+    },
+    {
+      "id": "building-construction-chapter-9-card-62",
+      "front": "Why do adjacent sections of a repeating steel frame tend to support each other?",
+      "back": "Because they provide redundancy that reinforces the overall structural strength."
+    },
+    {
+      "id": "building-construction-chapter-9-card-63",
+      "front": "How are beams and columns in steel-frame buildings commonly connected?",
+      "back": "By bolting or welding."
+    },
+    {
+      "id": "building-construction-chapter-9-card-64",
+      "front": "What connection method was commonly used in steel-frame buildings during the first half of the 20th century?",
+      "back": "Riveting."
+    },
+    {
+      "id": "building-construction-chapter-9-card-65",
+      "front": "What is a steel truss?",
+      "back": "A structural member that can carry loads across greater spans more economically than individual members."
+    },
+    {
+      "id": "building-construction-chapter-9-card-66",
+      "front": "Why are steel trusses fabricated in a variety of shapes?",
+      "back": "To meet specific applications."
+    },
+    {
+      "id": "building-construction-chapter-9-card-67",
+      "front": "What is another name for the three-dimensional space frames commonly used in steel construction?",
+      "back": "Delta trusses."
+    },
+    {
+      "id": "building-construction-chapter-9-card-68",
+      "front": "What are two common applications of basic steel trusses?",
+      "back": "Joist girders and open web joists."
+    },
+    {
+      "id": "building-construction-chapter-9-card-69",
+      "front": "What is a joist girder?",
+      "back": "A heavy steel truss used in place of steel beams as part of the primary structural frame."
+    },
+    {
+      "id": "building-construction-chapter-9-card-70",
+      "front": "What is an open web joist?",
+      "back": "A mass-produced steel truss made of up to 6 feet (2 m) long spans and up to 144 feet (45 m) in length."
+    },
+    {
+      "id": "building-construction-chapter-9-card-71",
+      "front": "What are the top and bottom chords of an open web joist commonly made from?",
+      "back": "Two angles, two bars, or a T-shaped member."
+    },
+    {
+      "id": "building-construction-chapter-9-card-72",
+      "front": "What are the diagonal members of an open web joist commonly made from?",
+      "back": "Flat bars welded to the top and bottom chords or continuous round bar bent and welded to the chords. Top of Form"
+    },
+    {
+      "id": "building-construction-chapter-9-card-73",
+      "front": "What is a bar joist?",
+      "back": "An open web joist that uses round bars for the diagonal members."
+    },
+    {
+      "id": "building-construction-chapter-9-card-74",
+      "front": "Where are bar joists commonly used?",
+      "back": "In closely spaced joist systems."
+    },
+    {
+      "id": "building-construction-chapter-9-card-75",
+      "front": "What is the top of a rigid frame called?",
+      "back": "The crown, ridge, or apex."
+    },
+    {
+      "id": "building-construction-chapter-9-card-76",
+      "front": "What are the inclined members that connect to the vertical members in a rigid frame called?",
+      "back": "Knees."
+    },
+    {
+      "id": "building-construction-chapter-9-card-77",
+      "front": "What factors affect the possibility of buckling in an individual column?",
+      "back": "Its length, cross-section, and the method by which the column is supported at its top and bottom."
+    },
+    {
+      "id": "building-construction-chapter-9-card-78",
+      "front": "What is the slenderness ratio of a column?",
+      "back": "The relationship between the load a column can support without buckling and its length."
+    },
+    {
+      "id": "building-construction-chapter-9-card-79",
+      "front": "What does the slenderness ratio compare?",
+      "back": "The unbraced length of a column to the shape and size of its cross-section."
+    },
+    {
+      "id": "building-construction-chapter-9-card-80",
+      "front": "How does an increase in slenderness ratio affect the likelihood of buckling?",
+      "back": "The higher the slenderness ratio, the more likely buckling will occur."
+    },
+    {
+      "id": "building-construction-chapter-9-card-81",
+      "front": "What is commonly poured over corrugated steel decking in steel-frame buildings?",
+      "back": "A minimum thickness of 2 inches (50 mm) of concrete."
+    },
+    {
+      "id": "building-construction-chapter-9-card-82",
+      "front": "What supports the corrugated steel decking in this type of floor system?",
+      "back": "Open web steel joists."
+    },
+    {
+      "id": "building-construction-chapter-9-card-83",
+      "front": "Why are open web joists commonly used in floor systems?",
+      "back": "Because they provide an economical means of supporting concrete or decking."
+    },
+    {
+      "id": "building-construction-chapter-9-card-84",
+      "front": "Besides concrete floors, what other materials can open web joists support?",
+      "back": "Precast concrete panels and wood decking. Top of Form"
+    },
+    {
+      "id": "building-construction-chapter-9-card-85",
+      "front": "What is an alloy?",
+      "back": "A mixture of two or more metals, or a metal and nonmetallic elements, fused together to enhance specific properties."
+    },
+    {
+      "id": "building-construction-chapter-9-card-86",
+      "front": "What is corrosion?",
+      "back": "The chemical or electrochemical oxidation of a material, most commonly metal, resulting in deterioration or destruction."
+    },
+    {
+      "id": "building-construction-chapter-9-card-87",
+      "front": "What does corrugated mean?",
+      "back": "Formed into ridges or grooves; serrated."
+    },
+    {
+      "id": "building-construction-chapter-9-card-88",
+      "front": "What are girders?",
+      "back": "Large horizontal structural members used to support joists and beams at isolated points along their length. Bottom of Form Bottom of Form Top of Form Bottom of Form"
+    }
+  ]
+}

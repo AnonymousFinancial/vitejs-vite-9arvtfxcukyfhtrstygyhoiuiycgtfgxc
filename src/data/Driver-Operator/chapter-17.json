@@ -1,0 +1,213 @@
+{
+  "id": "chapter-17",
+  "title": "Chapter 17",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 17 – Stabilizing the Aerial Apparatus",
+  "cards": [
+    {
+      "id": "c17-001",
+      "front": "Why do stabilizers take on more weight when the aerial device elevates from the cradle?",
+      "back": "Because the center of gravity shifts, transferring more weight to the stabilizers."
+    },
+    {
+      "id": "c17-002",
+      "front": "How does even slight elevation of an aerial device affect the suspension?",
+      "back": "It increases stress on the suspension, even if raised only a few feet."
+    },
+    {
+      "id": "c17-003",
+      "front": "Why are stabilizers lowered before raising the aerial device?",
+      "back": "To eliminate stress on the suspension."
+    },
+    {
+      "id": "c17-004",
+      "front": "Why should stabilizers be used even for minor aerial device movements?",
+      "back": "Because any elevation increases stress, so stabilizers should always support the weight."
+    },
+    {
+      "id": "c17-005",
+      "front": "How is power transferred to the aerial hydraulic system?",
+      "back": "By engaging the power take-off (PTO) or another hydraulic system."
+    },
+    {
+      "id": "c17-006",
+      "front": "What is the function of the power take-off (PTO) in aerial apparatus operation?",
+      "back": "It powers the hydraulic pump, which pressurizes fluid in the hydraulic system."
+    },
+    {
+      "id": "c17-007",
+      "front": "When should the driver/operator engage the PTO?",
+      "back": "After properly positioning the aerial apparatus."
+    },
+    {
+      "id": "c17-008",
+      "front": "When should the PTO be engaged if the aerial device will be used with the apparatus pump?",
+      "back": "Immediately after positioning the apparatus."
+    },
+    {
+      "id": "c17-009",
+      "front": "Why should the aerial device be positioned before activating the pump when possible?",
+      "back": "Because positioning may interrupt hose lines if done after the pump is engaged."
+    },
+    {
+      "id": "c17-010",
+      "front": "What must be done before engaging the hydraulic system PTO while the fire pump is operating?",
+      "back": "Notify personnel on handlines and other nozzles."
+    },
+    {
+      "id": "c17-011",
+      "front": "Why must personnel be notified before engaging the hydraulic system PTO during pump operation?",
+      "back": "Because it can lower water supply to nozzles."
+    },
+    {
+      "id": "c17-012",
+      "front": "What is the ideal surface for stabilizing an aerial apparatus?",
+      "back": "Near-level pavement, approximately within 2 degrees laterally and longitudinally."
+    },
+    {
+      "id": "c17-013",
+      "front": "Why is near-level pavement preferred for stabilizer deployment?",
+      "back": "It allows for proper leveling and maximum stability."
+    },
+    {
+      "id": "c17-014",
+      "front": "Why should a stabilizer never be fully activated alone?",
+      "back": "Due to the risk of chassis and torque box damage."
+    },
+    {
+      "id": "c17-015",
+      "front": "How should stabilizers be deployed?",
+      "back": "In a multiple-step process (side-to-side or front-to-back)."
+    },
+    {
+      "id": "c17-016",
+      "front": "How should stabilizers be operated in a four-jack system?",
+      "back": "In parallel."
+    },
+    {
+      "id": "c17-017",
+      "front": "How much grade can an aerial device generally be set to work below?",
+      "back": "About 5 degrees below the level of the turntable."
+    },
+    {
+      "id": "c17-018",
+      "front": "What is the “5-degree rule” for stabilizing aerial apparatus?",
+      "back": "Stabilizers can overcome about 5 degrees of grade or terrain unevenness."
+    },
+    {
+      "id": "c17-019",
+      "front": "What does it mean for an apparatus to be “kneeling”?",
+      "back": "When the front wheels are off the ground."
+    },
+    {
+      "id": "c17-020",
+      "front": "How does kneeling affect the allowable grade for aerial operation?",
+      "back": "It adds about 10 degrees below the level of the turntable."
+    },
+    {
+      "id": "c17-021",
+      "front": "When must fulcrum-type stabilizers be fully extended?",
+      "back": "They must be fully extended and not used in all obstruction conditions."
+    },
+    {
+      "id": "c17-022",
+      "front": "How do fulcrum-type stabilizers differ from box stabilizers?",
+      "back": "They must be fully extended, unlike box stabilizers which can sometimes be used in tighter spaces."
+    },
+    {
+      "id": "c17-023",
+      "front": "How are fulcrum-type stabilizers initially deployed?",
+      "back": "They are extended to within a few inches of the ground before lowering stabilizer pads."
+    },
+    {
+      "id": "c17-024",
+      "front": "Why are fulcrum-type stabilizers lowered slowly during final placement?",
+      "back": "To ensure the jack plates land properly and are correctly positioned."
+    },
+    {
+      "id": "c17-025",
+      "front": "How much lateral unevenness can most aerial apparatus correct on a grade?",
+      "back": "Up to about 5% grade (5 ft rise over 100 ft)."
+    },
+    {
+      "id": "c17-026",
+      "front": "How should stabilizers be deployed when the apparatus is positioned uphill?",
+      "back": "They should be lowered only until they make solid contact with the ground."
+    },
+    {
+      "id": "c17-027",
+      "front": "How should downhill-side stabilizers be used?",
+      "back": "They only raise the downhill side of the truck to level it."
+    },
+    {
+      "id": "c17-028",
+      "front": "What must the driver/operator do after leveling the apparatus with stabilizers?",
+      "back": "Raise the wheels off the ground as required to properly stabilize the apparatus."
+    },
+    {
+      "id": "c17-029",
+      "front": "What happens to the center of gravity as the aerial device elevates from the cradle?",
+      "back": "It shifts, placing more weight on the stabilizers."
+    },
+    {
+      "id": "c17-030",
+      "front": "As the aerial device rotates while extended, how does the center of gravity change?",
+      "back": "It shifts with the movement of the device, affecting stability."
+    },
+    {
+      "id": "c17-031",
+      "front": "If the driver/operator parks on a lateral grade, what happens to the center of gravity?",
+      "back": "It shifts toward the lower side of the apparatus, reducing stability."
+    },
+    {
+      "id": "c17-032",
+      "front": "What are the transmission types used to power aerial hydraulic systems?",
+      "back": "Power take-off (PTO) systems or other hydraulic drive systems."
+    },
+    {
+      "id": "c17-033",
+      "front": "How are stabilizers set?",
+      "back": "By deploying them in stages and leveling the apparatus before full operation."
+    },
+    {
+      "id": "c17-034",
+      "front": "What parameters of stabilization must the driver/operator know?",
+      "back": "Load limits, grade limits, and manufacturer specifications."
+    },
+    {
+      "id": "c17-035",
+      "front": "What should the driver/operator check before deploying stabilizers?",
+      "back": "Ground conditions, obstacles, overhead hazards, and apparatus position."
+    },
+    {
+      "id": "c17-036",
+      "front": "Where are aerial apparatus stabilizer controls typically located?",
+      "back": "At control panels on the apparatus, often near the stabilizers."
+    },
+    {
+      "id": "c17-037",
+      "front": "What steps should be followed to prepare the aerial device for departure after use?",
+      "back": "Retract the aerial device, secure equipment, and fully retract stabilizers."
+    },
+    {
+      "id": "c17-038",
+      "front": "What is a box stabilizer?",
+      "back": "A two-piece stabilizing device with an extension arm that extends from the vehicle and a lifting jack that reaches the ground."
+    },
+    {
+      "id": "c17-039",
+      "front": "What is cracking pressure?",
+      "back": "The minimum pressure needed for a check valve to open and permit detectable flow."
+    },
+    {
+      "id": "c17-040",
+      "front": "What is a gravity circle in aerial apparatus operations?",
+      "back": "The theoretical safety zone surrounding the center of gravity."
+    },
+    {
+      "id": "c17-041",
+      "front": "What is a stabilizer shoe?",
+      "back": "A flat metal plate attached to the stabilizer to provide firm footing on the ground."
+    }
+  ]
+}

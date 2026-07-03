@@ -1,0 +1,258 @@
+{
+  "id": "bfd-operations-manual-chapter-6",
+  "title": "Chapter 6 - Operational Strategies",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 6 - Operational Strategies",
+  "cards": [
+    {
+      "id": "bfd-om-c06-001",
+      "front": "What is the purpose of Operational Strategies?",
+      "back": "To provide a framework for selecting and implementing the appropriate operational strategy based on incident conditions."
+    },
+    {
+      "id": "bfd-om-c06-002",
+      "front": "What are the four critical factors Command must evaluate?",
+      "back": "Building, Fire, Occupants, and Resources."
+    },
+    {
+      "id": "bfd-om-c06-003",
+      "front": "What building factors should be evaluated?",
+      "back": "Construction, occupancy, size, layout, access, fire protection features, and structural condition."
+    },
+    {
+      "id": "bfd-om-c06-004",
+      "front": "What fire factors should be evaluated?",
+      "back": "Location, extent, stage, spread, heat and smoke conditions, flow paths, and collapse potential."
+    },
+    {
+      "id": "bfd-om-c06-005",
+      "front": "What occupant factors should be evaluated?",
+      "back": "Life hazard, occupant location, ability to self-rescue, and survivability profile."
+    },
+    {
+      "id": "bfd-om-c06-006",
+      "front": "What resource factors should be evaluated?",
+      "back": "Personnel, apparatus, water supply, special resources, and response times."
+    },
+    {
+      "id": "bfd-om-c06-007",
+      "front": "What are the three operational strategies?",
+      "back": "Investigative, Offensive, and Defensive."
+    },
+    {
+      "id": "bfd-om-c06-008",
+      "front": "What strategy is used when no obvious signs of fire or hazardous conditions exist?",
+      "back": "Investigative Strategy."
+    },
+    {
+      "id": "bfd-om-c06-009",
+      "front": "What is the goal of the Investigative Strategy?",
+      "back": "Determine whether a hazard exists and identify the appropriate operational strategy."
+    },
+    {
+      "id": "bfd-om-c06-010",
+      "front": "What strategy uses interior operations to attack the fire and support rescue?",
+      "back": "Offensive Strategy."
+    },
+    {
+      "id": "bfd-om-c06-011",
+      "front": "What are the priorities of the Offensive Strategy?",
+      "back": "Life safety, incident stabilization, and property conservation."
+    },
+    {
+      "id": "bfd-om-c06-012",
+      "front": "What strategy is used when interior operations are unsafe or impractical?",
+      "back": "Defensive Strategy."
+    },
+    {
+      "id": "bfd-om-c06-013",
+      "front": "What is the primary focus of the Defensive Strategy?",
+      "back": "Protect exposures and confine the incident from the exterior."
+    },
+    {
+      "id": "bfd-om-c06-014",
+      "front": "What is the first priority in defensive operations?",
+      "back": "Personnel safety."
+    },
+    {
+      "id": "bfd-om-c06-015",
+      "front": "What is the second priority in defensive operations?",
+      "back": "Exposure protection."
+    },
+    {
+      "id": "bfd-om-c06-016",
+      "front": "What should be established around unsafe structures during defensive operations?",
+      "back": "A collapse zone."
+    },
+    {
+      "id": "bfd-om-c06-017",
+      "front": "What must Command continually evaluate during an incident?",
+      "back": "Whether the current strategy remains appropriate."
+    },
+    {
+      "id": "bfd-om-c06-018",
+      "front": "What is a Strategic Shift?",
+      "back": "A change from one operational strategy to another based on changing conditions."
+    },
+    {
+      "id": "bfd-om-c06-019",
+      "front": "When should Command initiate a Strategic Shift?",
+      "back": "When conditions change and the current strategy is no longer appropriate."
+    },
+    {
+      "id": "bfd-om-c06-020",
+      "front": "What is considered the best practice for stabilizing fire conditions?",
+      "back": "A well-placed and adequately resourced offensive fire attack."
+    },
+    {
+      "id": "bfd-om-c06-021",
+      "front": "What seven sides of a structure should Command consider?",
+      "back": "Alpha, Bravo, Charlie, Delta, Interior, Top, and Bottom."
+    },
+    {
+      "id": "bfd-om-c06-022",
+      "front": "When is the Fire Under Control benchmark transmitted?",
+      "back": "When the main body of fire is extinguished and all seven sides have been checked for extension."
+    },
+    {
+      "id": "bfd-om-c06-023",
+      "front": "Why must all seven sides be checked?",
+      "back": "To ensure no hidden fire extension remains."
+    },
+    {
+      "id": "bfd-om-c06-024",
+      "front": "What is the purpose of evaluating critical factors?",
+      "back": "To support sound strategic and tactical decisions."
+    },
+    {
+      "id": "bfd-om-c06-025",
+      "front": "Can operational strategy change during an incident?",
+      "back": "Yes."
+    },
+    {
+      "id": "bfd-om-c06-026",
+      "front": "What drives strategy selection?",
+      "back": "The critical factors and risk assessment."
+    },
+    {
+      "id": "bfd-om-c06-027",
+      "front": "What should Command identify during defensive operations?",
+      "back": "Hazard zones, collapse zones, exposures, tactical positions, and resource needs."
+    },
+    {
+      "id": "bfd-om-c06-028",
+      "front": "Can offensive operations occur in exposures while the main fire building is defensive?",
+      "back": "Yes, if clearly communicated by Command."
+    },
+    {
+      "id": "bfd-om-c06-029",
+      "front": "Why is continual reassessment important?",
+      "back": "Conditions can change rapidly during emergency operations."
+    },
+    {
+      "id": "bfd-om-c06-030",
+      "front": "What role does Risk Management play in strategy selection?",
+      "back": "It guides strategic and tactical decisions."
+    },
+    {
+      "id": "bfd-om-c06-031",
+      "front": "What is incident stabilization?",
+      "back": "Controlling the emergency and preventing further escalation."
+    },
+    {
+      "id": "bfd-om-c06-032",
+      "front": "What is property conservation?",
+      "back": "Protecting property from fire, smoke, water, and other damage."
+    },
+    {
+      "id": "bfd-om-c06-033",
+      "front": "What is life safety?",
+      "back": "Protecting responders, occupants, and the public from harm."
+    },
+    {
+      "id": "bfd-om-c06-034",
+      "front": "What should Command consider before committing personnel to interior operations?",
+      "back": "Life hazard, fire conditions, building conditions, and available resources."
+    },
+    {
+      "id": "bfd-om-c06-035",
+      "front": "Why are resources considered a critical factor?",
+      "back": "They determine what objectives can be safely accomplished."
+    },
+    {
+      "id": "bfd-om-c06-036",
+      "front": "What is the relationship between strategy and tactics?",
+      "back": "Strategy establishes the overall plan while tactics accomplish the plan."
+    },
+    {
+      "id": "bfd-om-c06-037",
+      "front": "What should happen if offensive operations become unsafe?",
+      "back": "Command should consider a Strategic Shift to defensive operations."
+    },
+    {
+      "id": "bfd-om-c06-038",
+      "front": "What should Command do if resources are insufficient?",
+      "back": "Request additional resources."
+    },
+    {
+      "id": "bfd-om-c06-039",
+      "front": "What is the purpose of exposure protection?",
+      "back": "To prevent fire spread to uninvolved structures or areas."
+    },
+    {
+      "id": "bfd-om-c06-040",
+      "front": "Why is building construction important to strategy selection?",
+      "back": "Construction affects fire behavior and collapse potential."
+    },
+    {
+      "id": "bfd-om-c06-041",
+      "front": "What is a survivability profile?",
+      "back": "An assessment of the likelihood occupants can survive based on conditions."
+    },
+    {
+      "id": "bfd-om-c06-042",
+      "front": "What objective is common to both offensive and defensive strategies?",
+      "back": "Incident stabilization."
+    },
+    {
+      "id": "bfd-om-c06-043",
+      "front": "Who is responsible for selecting the operational strategy?",
+      "back": "The Incident Commander."
+    },
+    {
+      "id": "bfd-om-c06-044",
+      "front": "What should strategy decisions be based on?",
+      "back": "Critical factors, risk assessment, and incident conditions."
+    },
+    {
+      "id": "bfd-om-c06-045",
+      "front": "What benchmark confirms the main body of fire has been extinguished?",
+      "back": "Fire Under Control."
+    },
+    {
+      "id": "bfd-om-c06-046",
+      "front": "What should Command evaluate before transitioning to overhaul?",
+      "back": "Whether fire control has been achieved and extension has been checked."
+    },
+    {
+      "id": "bfd-om-c06-047",
+      "front": "Why are collapse zones important?",
+      "back": "To protect personnel from structural failure hazards."
+    },
+    {
+      "id": "bfd-om-c06-048",
+      "front": "What is the purpose of the Investigative Strategy on alarm activations and smoke checks?",
+      "back": "To determine whether a hazard exists before escalating operations."
+    },
+    {
+      "id": "bfd-om-c06-049",
+      "front": "What should Command forecast during incident operations?",
+      "back": "Potential changes in conditions and resource needs."
+    },
+    {
+      "id": "bfd-om-c06-050",
+      "front": "What is the ultimate goal of operational strategy selection?",
+      "back": "Safe and effective incident control."
+    }
+  ]
+}

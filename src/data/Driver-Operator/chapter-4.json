@@ -1,0 +1,593 @@
+{
+  "id": "chapter-4",
+  "title": "Chapter 4",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 4 - Principles of Water",
+  "cards": [
+    {
+      "id": "c4-1",
+      "front": "How is water generally classified in terms of compressibility?",
+      "back": "Water is considered virtually incompressible."
+    },
+    {
+      "id": "c4-2",
+      "front": "What factor causes water’s weight to vary?",
+      "back": "Temperature."
+    },
+    {
+      "id": "c4-3",
+      "front": "What is water density?",
+      "back": "The weight of water per unit of volume."
+    },
+    {
+      "id": "c4-4",
+      "front": "What units are used to measure water density?",
+      "back": "Pounds per cubic foot (lb/ft³) or kilograms per cubic meter (kg/m³)."
+    },
+    {
+      "id": "c4-5",
+      "front": "What is the standard weight of ordinary fresh water for fire protection purposes?",
+      "back": "62.4 lb/ft³ or 1,000 kg/m³."
+    },
+    {
+      "id": "c4-6",
+      "front": "How much does water weigh per gallon?",
+      "back": "8.3 pounds per gallon."
+    },
+    {
+      "id": "c4-7",
+      "front": "How much does water weigh per liter?",
+      "back": "1 kilogram per liter."
+    },
+    {
+      "id": "c4-8",
+      "front": "What are the primary ways water extinguishes fire?",
+      "back": "By cooling (absorbing heat) and smothering (excluding oxygen)."
+    },
+    {
+      "id": "c4-9",
+      "front": "How does water cool a fire?",
+      "back": "By absorbing heat from the fire."
+    },
+    {
+      "id": "c4-10",
+      "front": "How does water smother a fire?",
+      "back": "By excluding oxygen from the fire."
+    },
+    {
+      "id": "c4-11",
+      "front": "Under what condition can water be used to smother combustible liquid fires?",
+      "back": "When the liquid has a specific gravity greater than 1.0 (heavier than water)."
+    },
+    {
+      "id": "c4-12",
+      "front": "How can steam contribute to fire suppression?",
+      "back": "Steam can smother a fire in a closed space by displacing oxygen."
+    },
+    {
+      "id": "c4-13",
+      "front": "How does surface area affect water’s ability to absorb heat?",
+      "back": "Water absorbs heat more rapidly as its surface area increases."
+    },
+    {
+      "id": "c4-14",
+      "front": "How can firefighters increase water’s surface area for better heat absorption?",
+      "back": "By using a fog stream or deflecting a solid stream off an object."
+    },
+    {
+      "id": "c4-15",
+      "front": "How much does water expand when it converts to steam at 212°F (100°C)?",
+      "back": "Approximately 1,700 times its original volume."
+    },
+    {
+      "id": "c4-16",
+      "front": "Why is the expansion of water into steam useful in fire suppression?",
+      "back": "It helps dissipate heat in a well-ventilated area."
+    },
+    {
+      "id": "c4-17",
+      "front": "How does temperature affect the expansion ratio of water converting to steam?",
+      "back": "The expansion ratio increases at higher temperatures."
+    },
+    {
+      "id": "c4-18",
+      "front": "What can force cause in a substance?",
+      "back": "A change in speed, direction, or shape."
+    },
+    {
+      "id": "c4-19",
+      "front": "What determines the force of water in a given area?",
+      "back": "The weight of the water within that area."
+    },
+    {
+      "id": "c4-20",
+      "front": "What two factors are needed to understand how force is determined in water?",
+      "back": "The weight of the water and the height of the water column."
+    },
+    {
+      "id": "c4-21",
+      "front": "What volume of water does a cube measuring 0.1 m × 0.1 m × 0.1 m hold?",
+      "back": "1 liter of water."
+    },
+    {
+      "id": "c4-22",
+      "front": "What is the weight of 1 liter of water in metric units?",
+      "back": "1 kilogram."
+    },
+    {
+      "id": "c4-23",
+      "front": "How much pressure does a 0.1 m cube of water exert at its base?",
+      "back": "1 kPa."
+    },
+    {
+      "id": "c4-24",
+      "front": "How many liters are contained in 1 cubic meter of water?",
+      "back": "1,000 liters."
+    },
+    {
+      "id": "c4-25",
+      "front": "How much does 1 cubic meter of water weigh?",
+      "back": "1,000 kilograms."
+    },
+    {
+      "id": "c4-26",
+      "front": "How many vertical water columns make up a cubic meter of water in this example?",
+      "back": "100 columns."
+    },
+    {
+      "id": "c4-27",
+      "front": "How tall is each water column in a cubic meter (in this example)?",
+      "back": "10 decimeters (1 meter)."
+    },
+    {
+      "id": "c4-28",
+      "front": "How much pressure does each 10-decimeter column of water exert at its base?",
+      "back": "10 kPa."
+    },
+    {
+      "id": "c4-29",
+      "front": "What is velocity in terms of fluid flow?",
+      "back": "The speed at which a fluid travels through a hose or pipe."
+    },
+    {
+      "id": "c4-30",
+      "front": "What two main factors determine fluid velocity?",
+      "back": "Pressure and the size of the opening (orifice)."
+    },
+    {
+      "id": "c4-31",
+      "front": "Why must D/Os understand pressure principles?",
+      "back": "Because pressure affects fluid movement and firefighting operations."
+    },
+    {
+      "id": "c4-32",
+      "front": "What are the six key factors involved in pressure principles?",
+      "back": "Perpendicular exertion, equal pressure transmission, density, intensity, depth, and shape."
+    },
+    {
+      "id": "c4-33",
+      "front": "What is the first pressure principle (perpendicular exertion)?",
+      "back": "Fluid pressure acts at right angles to any surface it contacts."
+    },
+    {
+      "id": "c4-34",
+      "front": "How does fluid behave in a container due to perpendicular pressure?",
+      "back": "It pushes equally against the sides and moves downward and inward."
+    },
+    {
+      "id": "c4-35",
+      "front": "What is the second pressure principle (intensity)?",
+      "back": "In a resting fluid, pressure intensity is the same in all directions."
+    },
+    {
+      "id": "c4-36",
+      "front": "What is a common example of equal pressure in all directions?",
+      "back": "Hydrostatic hose testing."
+    },
+    {
+      "id": "c4-37",
+      "front": "What is the third pressure principle (equal pressure transmission)?",
+      "back": "Pressure applied to a confined fluid is transmitted equally in all directions."
+    },
+    {
+      "id": "c4-38",
+      "front": "What device commonly demonstrates equal pressure transmission?",
+      "back": "A water pump system."
+    },
+    {
+      "id": "c4-39",
+      "front": "Why might pressure readings differ at different elevations in a system?",
+      "back": "Due to the weight of the water (elevation pressure)."
+    },
+    {
+      "id": "c4-40",
+      "front": "What is the fourth pressure principle (depth)?",
+      "back": "Pressure in a liquid is proportional to its depth."
+    },
+    {
+      "id": "c4-41",
+      "front": "How does increasing depth affect pressure in a liquid?",
+      "back": "As depth increases, pressure increases proportionally."
+    },
+    {
+      "id": "c4-42",
+      "front": "What is the fifth pressure principle (density)?",
+      "back": "Pressure is proportional to the density of the liquid."
+    },
+    {
+      "id": "c4-43",
+      "front": "What does a specific gravity greater than 1.0 indicate about a substance in water?",
+      "back": "It will sink"
+    },
+    {
+      "id": "c4-44",
+      "front": "What is the sixth pressure principle (shape)?",
+      "back": "Pressure at the bottom of a liquid is independent of the container’s shape."
+    },
+    {
+      "id": "c4-45",
+      "front": "What happens to atmospheric pressure as altitude increases?",
+      "back": "It decreases."
+    },
+    {
+      "id": "c4-46",
+      "front": "Where is atmospheric pressure greatest?",
+      "back": "At low altitudes."
+    },
+    {
+      "id": "c4-47",
+      "front": "What is standard atmospheric pressure at sea level?",
+      "back": "14.7 psi (100 kPa)."
+    },
+    {
+      "id": "c4-48",
+      "front": "In the fire service, what does “head” refer to?",
+      "back": "The height of a water supply above the discharge point."
+    },
+    {
+      "id": "c4-49",
+      "front": "What is “head” used to measure?",
+      "back": "Pressure created by the height of a water column."
+    },
+    {
+      "id": "c4-50",
+      "front": "How many feet of head are created by water 100 feet above a discharge?",
+      "back": "100 feet of head."
+    },
+    {
+      "id": "c4-51",
+      "front": "What is the formula to convert head (feet) to pressure (psi)?",
+      "back": "Pressure (psi) = 0.434 × height (ft)."
+    },
+    {
+      "id": "c4-52",
+      "front": "What pressure is produced by 100 feet of head?",
+      "back": "43.4 psi."
+    },
+    {
+      "id": "c4-53",
+      "front": "How do you convert head (meters) to pressure (kPa)?",
+      "back": "Divide the height in meters by 0.1."
+    },
+    {
+      "id": "c4-54",
+      "front": "What pressure is produced by 30 meters of head?",
+      "back": "300 kPa."
+    },
+    {
+      "id": "c4-55",
+      "front": "What type of pressure do pump gauges display?",
+      "back": "Gauge pressure (psig), which excludes atmospheric pressure."
+    },
+    {
+      "id": "c4-56",
+      "front": "What does “psig” stand for?",
+      "back": "Pounds per square inch gauge."
+    },
+    {
+      "id": "c4-57",
+      "front": "What does “psia” stand for?",
+      "back": "Pounds per square inch absolute."
+    },
+    {
+      "id": "c4-58",
+      "front": "What does psia measure?",
+      "back": "Pressure relative to a perfect vacuum (includes atmospheric pressure)."
+    },
+    {
+      "id": "c4-59",
+      "front": "What does psig measure?",
+      "back": "Pressure above atmospheric pressure."
+    },
+    {
+      "id": "c4-60",
+      "front": "What does a gauge reading of 10 psi at sea level actually represent?",
+      "back": "10 psig plus 14.7 psi atmospheric pressure (24.7 psia total)."
+    },
+    {
+      "id": "c4-61",
+      "front": "How does friction loss in older hose compare to new hose?",
+      "back": "It may be up to 50% greater."
+    },
+    {
+      "id": "c4-62",
+      "front": "Are friction loss principles the same in piping systems and fire hose?",
+      "back": "Yes, they are the same."
+    },
+    {
+      "id": "c4-63",
+      "front": "What are common causes of friction loss in piping systems?",
+      "back": "Valves, pipe fittings, inside pipe surface, and movement of water molecules."
+    },
+    {
+      "id": "c4-64",
+      "front": "How does pipe surface roughness affect friction loss?",
+      "back": "The rougher the inner surface, the greater the friction loss."
+    },
+    {
+      "id": "c4-65",
+      "front": "What is the coefficient of friction in piping systems?",
+      "back": "A measure of the roughness of the pipe’s inner surface that affects friction loss."
+    },
+    {
+      "id": "c4-66",
+      "front": "How does friction loss change relative to velocity in fire hose?",
+      "back": "It increases much faster than the change in velocity."
+    },
+    {
+      "id": "c4-67",
+      "front": "How does friction loss change when velocity increases in the same size hose?",
+      "back": "It increases by the square of the velocity (e.g., doubling = 4×, tripling = 9×)."
+    },
+    {
+      "id": "c4-68",
+      "front": "How does the third friction loss principle illustrate the effect of hose diameter on friction loss?",
+      "back": "3⁵ = 243 and 2.5⁵ ≈ 97.66, showing a 2.5-inch hose has about 2.5× the friction loss of a 3-inch hose; increasing hose diameter reduces friction loss."
+    },
+    {
+      "id": "c4-69",
+      "front": "How does hose diameter affect friction loss when flow remains constant?",
+      "back": "Friction loss decreases as hose diameter increases."
+    },
+    {
+      "id": "c4-70",
+      "front": "How does pressure affect friction loss when flow remains the same?",
+      "back": "It does not—friction loss stays the same if flow is unchanged."
+    },
+    {
+      "id": "c4-71",
+      "front": "Why can increasing pressure lead to increased friction loss in real situations?",
+      "back": "Because increasing pressure usually increases flow/velocity, which increases friction loss."
+    },
+    {
+      "id": "c4-72",
+      "front": "How does hose length affect friction loss?",
+      "back": "Friction loss increases as hose length increases."
+    },
+    {
+      "id": "c4-73",
+      "front": "What happens to pressure in a hose line as distance from the water source increases?",
+      "back": "Pressure decreases due to friction loss."
+    },
+    {
+      "id": "c4-74",
+      "front": "How does a nozzle affect pressure and flow in a hose line?",
+      "back": "A nozzle restricts flow, increases velocity, and helps recover usable pressure at the discharge."
+    },
+    {
+      "id": "c4-75",
+      "front": "What type of flow is most desirable in a hose line?",
+      "back": "Laminar flow."
+    },
+    {
+      "id": "c4-76",
+      "front": "What is laminar flow?",
+      "back": "Smooth, orderly water movement with minimal friction loss."
+    },
+    {
+      "id": "c4-77",
+      "front": "What is turbulent flow?",
+      "back": "Chaotic water movement that increases friction loss."
+    },
+    {
+      "id": "c4-78",
+      "front": "What happens when water velocity exceeds critical velocity?",
+      "back": "Flow becomes turbulent and friction loss increases."
+    },
+    {
+      "id": "c4-79",
+      "front": "How can firefighters reduce turbulence and friction loss at high flow rates?",
+      "back": "Use larger diameter hoses, parallel lines, or shorter hose lengths."
+    },
+    {
+      "id": "c4-80",
+      "front": "What do hydrant bonnet colors indicate about flow capacity?",
+      "back": ""
+    },
+    {
+      "id": "c4-81",
+      "front": "What is a direct pumping system?",
+      "back": "A system where pumps move water directly from the source into the distribution system."
+    },
+    {
+      "id": "c4-82",
+      "front": "What is a gravity system for moving water?",
+      "back": "A system where water flows from a higher elevation source to provide pressure."
+    },
+    {
+      "id": "c4-83",
+      "front": "What is a combination system for moving water?",
+      "back": "A system that uses both pumps and gravity, often with storage tanks for reliability."
+    },
+    {
+      "id": "c4-84",
+      "front": "What is a dead-end hydrant?",
+      "back": "A hydrant that receives water from only one direction."
+    },
+    {
+      "id": "c4-85",
+      "front": "What is a looped (grid) system?",
+      "back": "A distribution system where water can flow from two or more directions."
+    },
+    {
+      "id": "c4-86",
+      "front": "What is the purpose of water main valves in a distribution system?",
+      "back": "To control the flow of water through distribution piping."
+    },
+    {
+      "id": "c4-87",
+      "front": "Why are water main valves important for maintenance and emergencies?",
+      "back": "They allow sections of the system to be isolated without affecting the entire system."
+    },
+    {
+      "id": "c4-88",
+      "front": "What is an indicating valve?",
+      "back": "A valve that visually shows whether it is open, partially closed, or fully closed."
+    },
+    {
+      "id": "c4-89",
+      "front": "What are the two common types of indicating valves?",
+      "back": "Post indicator valve (PIV) and outside screw and yoke (OS&Y) valve."
+    },
+    {
+      "id": "c4-90",
+      "front": "How often should water main valves be inspected and operated?",
+      "back": "At least once a year."
+    },
+    {
+      "id": "c4-91",
+      "front": "What systems commonly use indicating valves?",
+      "back": "Fire protection systems."
+    },
+    {
+      "id": "c4-92",
+      "front": "How does an OS&Y valve operate?",
+      "back": "A threaded stem moves in and out of a yoke to open or close the valve."
+    },
+    {
+      "id": "c4-93",
+      "front": "What type of valves are most common in public water distribution systems?",
+      "back": "Non-indicating valves."
+    },
+    {
+      "id": "c4-94",
+      "front": "How are non-indicating valves typically operated in water systems?",
+      "back": "With a special socket wrench on a recessed operating nut."
+    },
+    {
+      "id": "c4-95",
+      "front": "What systems most commonly use OS&Y valves?",
+      "back": "Fire protection systems, such as sprinkler systems."
+    },
+    {
+      "id": "c4-96",
+      "front": "What type of valves are typically used as control valves in public water distribution systems?",
+      "back": "Gate valves."
+    },
+    {
+      "id": "c4-97",
+      "front": "What is the difference between rising stem and non-rising stem gate valves?",
+      "back": "Rising stem valves show whether they are open or closed, while non-rising stem valves do not."
+    },
+    {
+      "id": "c4-98",
+      "front": "What does it indicate if a gate valve is hard to operate or requires extra turns to close?",
+      "back": "It may have debris, be partially open/closed, or have a corroded valve body."
+    },
+    {
+      "id": "c4-99",
+      "front": "What are some characteristics that make water an excellent extinguishing agent?",
+      "back": "It absorbs heat, cools materials, smothers fire by excluding oxygen, and expands when converted to steam."
+    },
+    {
+      "id": "c4-100",
+      "front": "What are some disadvantages of using water as an extinguishing agent?",
+      "back": "It conducts electricity, may spread flammable liquids, and can cause water damage."
+    },
+    {
+      "id": "c4-101",
+      "front": "What is the difference between elevation and altitude?",
+      "back": "Elevation refers to height relative to a reference point (like a water source), while altitude is height above sea level."
+    },
+    {
+      "id": "c4-102",
+      "front": "What organizations must work together to ensure proper water coverage for fire mitigation?",
+      "back": "Fire departments, water utilities, and local government agencies."
+    },
+    {
+      "id": "c4-103",
+      "front": "What are the fundamental components of a public water supply system?",
+      "back": "Water source, treatment facilities, storage, and distribution system."
+    },
+    {
+      "id": "c4-104",
+      "front": "What are the differences between municipal and private water supply systems?",
+      "back": "Municipal systems serve the public with large infrastructure, while private systems serve specific properties or facilities."
+    },
+    {
+      "id": "c4-105",
+      "front": "How is cross-contamination of a municipal water supply system prevented?",
+      "back": "By using backflow prevention devices and proper system maintenance."
+    },
+    {
+      "id": "c4-106",
+      "front": "What is a compound gauge?",
+      "back": "A pressure gauge that measures both positive and negative pressure, commonly used on the intake side of a fire pump."
+    },
+    {
+      "id": "c4-107",
+      "front": "What is the distribution system in a water supply?",
+      "back": "The part of the system that delivers water from the source to the area being served."
+    },
+    {
+      "id": "c4-108",
+      "front": "What is a grid system in water distribution?",
+      "back": "A system that uses lateral feeders to improve water distribution."
+    },
+    {
+      "id": "c4-109",
+      "front": "What is laminar flow?",
+      "back": "Smooth, non-turbulent water flow."
+    },
+    {
+      "id": "c4-110",
+      "front": "What is a pitot tube used for?",
+      "back": "Measuring velocity pressure to determine flow."
+    },
+    {
+      "id": "c4-111",
+      "front": "What is potable water?",
+      "back": "Water that is safe for human consumption."
+    },
+    {
+      "id": "c4-112",
+      "front": "What is residual pressure?",
+      "back": "The pressure remaining in a water system while water is flowing."
+    },
+    {
+      "id": "c4-113",
+      "front": "What is turbulent flow?",
+      "back": "Irregular water movement that increases friction loss."
+    },
+    {
+      "id": "c4-114",
+      "front": "What is a vacuum in fire service terms?",
+      "back": "Pressure lower than atmospheric pressure used to draw water from a source."
+    },
+    {
+      "id": "c4-115",
+      "front": "What is velocity in fluid flow?",
+      "back": "The speed at which water moves in a given direction."
+    },
+    {
+      "id": "c4-116",
+      "front": "What is water hammer?",
+      "back": "A pressure surge caused by rapid stopping or changing of water flow."
+    },
+    {
+      "id": "c4-117",
+      "front": "What is a wetting agent?",
+      "back": "A chemical additive that reduces water’s surface tension to improve penetration."
+    }
+  ]
+}

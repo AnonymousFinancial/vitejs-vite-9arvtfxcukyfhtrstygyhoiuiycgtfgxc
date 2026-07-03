@@ -1,0 +1,558 @@
+{
+  "id": "bfd-operations-manual-chapters-31-33",
+  "title": "Chapters 31-33 Comprehensive Promotional Exam",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapters 31-33 Comprehensive Promotional Exam",
+  "cards": [
+    {
+      "id": "bfd-om-chapters-31-33-001",
+      "front": "What is the purpose of the Carbon Monoxide guideline?",
+      "back": "To establish standardized procedures for response, investigation, and mitigation of carbon monoxide alarms and suspected CO emergencies."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-002",
+      "front": "What is carbon monoxide?",
+      "back": "A colorless, odorless, tasteless toxic gas produced by incomplete combustion."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-003",
+      "front": "Why is carbon monoxide dangerous?",
+      "back": "It binds to hemoglobin with a much greater affinity than oxygen and impairs oxygen delivery to tissues."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-004",
+      "front": "What are common symptoms of CO poisoning?",
+      "back": "Headache, dizziness, weakness, nausea, vomiting, chest pain, confusion, and loss of consciousness."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-005",
+      "front": "Which populations may not recognize CO poisoning symptoms?",
+      "back": "Sleeping, intoxicated, elderly, very young, or medically compromised individuals."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-006",
+      "front": "What does PPM mean?",
+      "back": "Parts per million, the unit used to express CO concentration in air."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-007",
+      "front": "What two monitoring devices does BFD use on CO calls?",
+      "back": "The Q-RAE four-gas monitor and the Sensit Gold G2."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-008",
+      "front": "Which monitor is the primary life-safety monitor?",
+      "back": "The Q-RAE four-gas monitor."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-009",
+      "front": "Which monitor is the secondary confirmatory monitor?",
+      "back": "The Sensit Gold G2."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-010",
+      "front": "At what CO concentration do both monitors alarm?",
+      "back": "35 ppm."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-011",
+      "front": "What four gases does the Q-RAE measure?",
+      "back": "Oxygen, carbon monoxide, hydrogen sulfide, and combustible gases expressed as LEL."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-012",
+      "front": "What gas is the Q-RAE combustible sensor calibrated to?",
+      "back": "Methane."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-013",
+      "front": "What is the Q-RAE used for?",
+      "back": "Initial assessment, entry monitoring, and continuous atmospheric monitoring."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-014",
+      "front": "What is the Sensit Gold G2 used for?",
+      "back": "Rapid screening and pinpoint leak investigation."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-015",
+      "front": "How are CO alarms dispatched?",
+      "back": "As a still alarm."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-016",
+      "front": "When is a medic added to the response?",
+      "back": "When symptoms consistent with CO poisoning are reported."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-017",
+      "front": "When should a CO incident be escalated to HazMat?",
+      "back": "When elevated CO levels, multiple patients, complex occupancies, or unknown sources are encountered."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-018",
+      "front": "What should be established upon arrival?",
+      "back": "Command and an initial size-up."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-019",
+      "front": "What should be assessed immediately?",
+      "back": "Occupants for signs and symptoms of CO poisoning."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-020",
+      "front": "Should patient care be delayed to obtain atmospheric readings?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-021",
+      "front": "When should occupants be evacuated?",
+      "back": "At 100 ppm or greater or when symptoms are present."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-022",
+      "front": "When is SCBA required?",
+      "back": "At 35 ppm or greater, when readings rise, or conditions are unknown."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-023",
+      "front": "When can occupants re-enter?",
+      "back": "When CO is less than 9 ppm and stable."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-024",
+      "front": "What actions are taken below 9 ppm?",
+      "back": "Inspect detector, attempt reset, confirm readings, and advise occupants to call again if it reactivates."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-025",
+      "front": "What actions are taken at 9-34 ppm?",
+      "back": "Ventilate, search for sources, and recommend a qualified technician."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-026",
+      "front": "What actions are taken at 35-100 ppm?",
+      "back": "Evacuate occupants, don SCBA, ventilate, isolate source, and recommend repairs."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-027",
+      "front": "What actions are taken above 100 ppm?",
+      "back": "Immediate evacuation, SCBA, aggressive ventilation, and ATMOS notification."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-028",
+      "front": "What actions are taken above 400 ppm?",
+      "back": "Mandatory evacuation, urgent medical treatment, SCBA, and immediate ATMOS notification."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-029",
+      "front": "Why should monitoring occur at low, mid, and high elevations?",
+      "back": "Because CO disperses throughout enclosed spaces."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-030",
+      "front": "What are common CO sources?",
+      "back": "Gas appliances, vehicles in garages, generators, fireplaces, and venting failures."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-031",
+      "front": "What is the purpose of the Natural Gas Emergencies guideline?",
+      "back": "To establish standardized procedures for responding to natural gas emergencies."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-032",
+      "front": "How are natural gas emergencies dispatched?",
+      "back": "As a still alarm."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-033",
+      "front": "What is natural gas primarily composed of?",
+      "back": "Methane."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-034",
+      "front": "Is methane lighter or heavier than air?",
+      "back": "Lighter than air."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-035",
+      "front": "What are methane's explosive limits?",
+      "back": "Approximately 5% to 15%."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-036",
+      "front": "What is the LEL?",
+      "back": "The minimum concentration at which methane can ignite."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-037",
+      "front": "What is the UEL?",
+      "back": "The maximum concentration at which methane can ignite."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-038",
+      "front": "What is mercaptan?",
+      "back": "The odorant added to natural gas for leak detection."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-039",
+      "front": "What is the hot zone threshold?",
+      "back": "10% LEL or greater."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-040",
+      "front": "What monitors are used on gas leaks?",
+      "back": "The Q-RAE and Sensit Gold G2."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-041",
+      "front": "Which monitor is primary?",
+      "back": "The Q-RAE."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-042",
+      "front": "At what level do the monitors alarm?",
+      "back": "10% of the LEL."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-043",
+      "front": "Do four-gas monitors directly detect natural gas?",
+      "back": "No, they indicate secondary conditions such as LEL and oxygen displacement."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-044",
+      "front": "When should a gas incident be upgraded to HazMat?",
+      "back": "When readings are inconsistent, inconclusive, or hazardous."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-045",
+      "front": "How should apparatus be positioned?",
+      "back": "Upwind and uphill when possible."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-046",
+      "front": "Should apparatus drive over underground utility lines?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-047",
+      "front": "When is SCBA required?",
+      "back": "When gas accumulation is possible or conditions are unstable."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-048",
+      "front": "Who must be notified on confirmed or suspected leaks?",
+      "back": "ATMOS Energy."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-049",
+      "front": "What is required in areas above 10% LEL?",
+      "back": "A hot zone and evacuation."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-050",
+      "front": "What actions are taken at 0-9% LEL?",
+      "back": "Continue monitoring and investigation."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-051",
+      "front": "What actions are taken at 10% LEL or greater?",
+      "back": "Establish hot zone, evacuate, use SCBA, and isolate the source."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-052",
+      "front": "What actions are taken at 40-100% LEL?",
+      "back": "Withdraw personnel and eliminate ignition sources."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-053",
+      "front": "What oxygen level is deficient?",
+      "back": "19.5% or less."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-054",
+      "front": "What oxygen level is enriched?",
+      "back": "Above 23.5%."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-055",
+      "front": "What combination indicates active methane accumulation?",
+      "back": "Rising LEL readings with decreasing oxygen levels."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-056",
+      "front": "Can firefighters plug or crimp damaged gas lines?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-057",
+      "front": "Who may manipulate supply-side infrastructure?",
+      "back": "ATMOS Energy only."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-058",
+      "front": "Should supply-side gas fires be extinguished?",
+      "back": "No, protect exposures and await ATMOS."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-059",
+      "front": "How are interior leaks handled?",
+      "back": "Evacuate occupants, shut off appliance then consumer-side meter, ventilate, and monitor."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-060",
+      "front": "Can gas service be re-established by firefighters?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-061",
+      "front": "What ventilation method is preferred?",
+      "back": "Natural ventilation."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-062",
+      "front": "Can gas-powered PPV fans be used?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-063",
+      "front": "Where can natural gas accumulate despite being lighter than air?",
+      "back": "Attics, basements, voids, and dead-air spaces."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-064",
+      "front": "At what levels should monitoring occur?",
+      "back": "Low, mid, and high levels."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-065",
+      "front": "What ignition sources should be controlled?",
+      "back": "PPV fans, engines, switches, and non-intrinsically safe equipment."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-066",
+      "front": "When can the incident be cleared?",
+      "back": "After ATMOS assumes responsibility and authorizes release."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-067",
+      "front": "What is the purpose of the EOP?",
+      "back": "To provide a scalable framework when incidents exceed routine operational capabilities."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-068",
+      "front": "What system does the EOP align with?",
+      "back": "NIMS."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-069",
+      "front": "What is a Single Large-Scale Incident?",
+      "back": "An event requiring elevated resources or extended operations."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-070",
+      "front": "What are Multiple Working Incidents?",
+      "back": "Two or more simultaneous emergencies creating high demand."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-071",
+      "front": "What is a System-Wide Surge?",
+      "back": "Numerous concurrent incidents taxing response capacity."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-072",
+      "front": "What is an Incident Complex?",
+      "back": "Multiple related incidents managed under one command structure."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-073",
+      "front": "When may severe weather activate the EOP?",
+      "back": "When three or more companies are committed or forecast conditions warrant staging."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-074",
+      "front": "What are EOP activation objectives?",
+      "back": "Mobilize resources, establish Area Command, coordinate with EOC, and maintain continuity of services."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-075",
+      "front": "What ICS principles are emphasized?",
+      "back": "Chain of command, span of control, and common terminology."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-076",
+      "front": "When is Area Command used?",
+      "back": "When multiple incident command posts exist."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-077",
+      "front": "When is an Incident Complex used?",
+      "back": "When nearby incidents can be managed under one command post."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-078",
+      "front": "When is Unified Command used?",
+      "back": "When multiple agencies or jurisdictions are involved."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-079",
+      "front": "What is the EOC?",
+      "back": "The city-level coordination center."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-080",
+      "front": "What is the FD-EOC?",
+      "back": "The fire department's internal coordination element."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-081",
+      "front": "Where do personnel report during activation?",
+      "back": "Station 1 or another designated location."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-082",
+      "front": "Who may activate the EOP?",
+      "back": "The Fire Chief, Deputy Fire Chief, on-duty Battalion Chief, or designee."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-083",
+      "front": "Who is the primary Area Commander?",
+      "back": "The Fire Chief."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-084",
+      "front": "Who are alternates for Area Commander?",
+      "back": "Deputy Fire Chief and Assistant Chiefs."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-085",
+      "front": "Who is the primary Deputy Area Commander/Operations Chief?",
+      "back": "The Deputy Fire Chief."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-086",
+      "front": "Who are alternates for Operations Chief?",
+      "back": "Assistant Chiefs and Battalion Chiefs."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-087",
+      "front": "Who is the primary Planning Section Chief?",
+      "back": "Assistant Chief of Training."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-088",
+      "front": "Who are Planning alternates?",
+      "back": "Battalion Chiefs and Deputy Fire Marshals."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-089",
+      "front": "Who is the primary Logistics Section Chief?",
+      "back": "Assistant Chief of Support Services."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-090",
+      "front": "Who may serve as Logistics alternates?",
+      "back": "Training Specialist, Quartermaster, Battalion Chiefs, and Deputy Fire Marshals."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-091",
+      "front": "Who is the primary Finance/Admin Section Chief?",
+      "back": "Executive Assistant."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-092",
+      "front": "Who are Finance/Admin alternates?",
+      "back": "Administrative Clerk and designated firefighter."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-093",
+      "front": "Who is the primary Intelligence/Investigations Section Chief?",
+      "back": "Fire Marshal."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-094",
+      "front": "Who are Intelligence alternates?",
+      "back": "Chief Deputy Fire Marshal and Deputy Fire Marshal."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-095",
+      "front": "Who is the primary Public Information Officer?",
+      "back": "PIO Specialist."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-096",
+      "front": "Who are PIO alternates?",
+      "back": "Assistant Chiefs and Emergency Management Coordinator."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-097",
+      "front": "Who is the primary Medical and Special Operations Branch Director?",
+      "back": "Assistant Chief of EMS."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-098",
+      "front": "Who are Medical/Special Ops alternates?",
+      "back": "EMS Lieutenants and Battalion Chiefs."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-099",
+      "front": "Who is the primary Functional/Geographical Branch Director?",
+      "back": "Battalion Chief."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-100",
+      "front": "Who may serve as Functional Branch alternates?",
+      "back": "Lieutenants, Battalion Chiefs, and Assistant Chiefs."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-101",
+      "front": "Who is the primary Liaison Officer?",
+      "back": "Emergency Management Coordinator."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-102",
+      "front": "Who are Liaison alternates?",
+      "back": "Assistant Chiefs and Battalion Chiefs."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-103",
+      "front": "Who is the primary Communications Unit Leader?",
+      "back": "Battalion Chief."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-104",
+      "front": "Who are Communications alternates?",
+      "back": "Assistant Fire Marshals and Deputy Fire Marshals."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-105",
+      "front": "Why may off-duty personnel be recalled?",
+      "back": "To staff reserves, address call volume, and support major incidents."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-106",
+      "front": "Who may authorize recall?",
+      "back": "Fire Chief, Deputy Fire Chief, Fire Marshal, or Assistant Chief of Support Services."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-107",
+      "front": "How is recall managed?",
+      "back": "Through approved automated notification systems."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-108",
+      "front": "How may Fire Prevention personnel assist?",
+      "back": "Logistics, transportation, rehab, safety, command support, and investigations."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-109",
+      "front": "Who directs demobilization?",
+      "back": "Area Commander or Incident Commander."
+    },
+    {
+      "id": "bfd-om-chapters-31-33-110",
+      "front": "What review follows major incidents?",
+      "back": "A hot wash and formal After-Action Review."
+    }
+  ]
+}

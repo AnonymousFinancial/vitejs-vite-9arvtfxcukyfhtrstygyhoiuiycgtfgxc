@@ -1,0 +1,378 @@
+{
+  "id": "bfd-operations-manual-chapters-37-39",
+  "title": "Chapters 37-39",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapters 37-39",
+  "cards": [
+    {
+      "id": "bfd-om-chapters-37-39-001",
+      "front": "What is the purpose of the Potentially Violent Incidents guideline?",
+      "back": "To ensure the safety of all Bryan Fire Department personnel when responding to or operating at potentially violent incidents."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-002",
+      "front": "What types of incidents are covered by the guideline?",
+      "back": "Calls initially dispatched as violent and ordinary calls that escalate into threatened or violent scenes."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-003",
+      "front": "How should violent scenes be treated?",
+      "back": "As crime scenes until law enforcement determines otherwise."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-004",
+      "front": "Why must responders remain vigilant at violent incidents?",
+      "back": "To protect themselves, their crew members, and their ability to provide emergency services."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-005",
+      "front": "What examples of violent incidents are specifically listed?",
+      "back": "Assaults, shootings, and stabbings."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-006",
+      "front": "How should BFD units respond to actual or potential violence calls?",
+      "back": "Stage approximately one block away and out of sight until law enforcement secures the scene."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-007",
+      "front": "Who authorizes fire and EMS personnel to enter a violent scene?",
+      "back": "Law enforcement personnel after securing the area."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-008",
+      "front": "Can fire personnel operate at a domestic disturbance without law enforcement present?",
+      "back": "No."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-009",
+      "front": "What should occur if violence erupts after operations begin?",
+      "back": "Request immediate law enforcement protection or withdraw to a safe area."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-010",
+      "front": "Who may order withdrawal from a violent scene?",
+      "back": "The Incident Commander or the Paramedic in charge."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-011",
+      "front": "Can EMS2 or MIH2 operate alone on a violent scene?",
+      "back": "No single-resource unit may operate alone on a violent or potentially violent scene."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-012",
+      "front": "What procedure should personnel follow if they feel threatened?",
+      "back": "Emergency Button procedures outlined in the Radio Procedures guideline."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-013",
+      "front": "How should law-enforcement standby requests be handled?",
+      "back": "Units should stage nearby in a remote location."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-014",
+      "front": "What response mode is used for law enforcement standbys?",
+      "back": "Non-emergency unless requested otherwise."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-015",
+      "front": "What should the Battalion Chief consider if a standby exceeds two hours?",
+      "back": "Rotating crews."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-016",
+      "front": "When can staged crews leave a law-enforcement standby?",
+      "back": "When released by the on-scene police commander."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-017",
+      "front": "What is the purpose of the Response to Terrorist Activity guideline?",
+      "back": "To identify hazards and precautions at incidents where terrorist activity may be involved."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-018",
+      "front": "How is a terrorist incident similar to a hazmat incident?",
+      "back": "Both involve hazardous conditions, but terrorist incidents often aim to create mass casualties."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-019",
+      "front": "Why is extreme caution required at suspicious incidents?",
+      "back": "Because they may involve terrorist activity or secondary hazards."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-020",
+      "front": "What information is critical upon dispatch to a suspected terrorist incident?",
+      "back": "The initial information about the nature of the incident."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-021",
+      "front": "What acronym is used to remember terrorist hazards?",
+      "back": "TRACEM."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-022",
+      "front": "What does the T in TRACEM stand for?",
+      "back": "Thermal hazards such as fire, explosives, and incendiary devices."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-023",
+      "front": "What does the R in TRACEM stand for?",
+      "back": "Radiological hazards including alpha, beta, and gamma radiation."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-024",
+      "front": "What does the A in TRACEM stand for?",
+      "back": "Asphyxiation hazards such as carbon monoxide and simple asphyxiants."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-025",
+      "front": "What does the C in TRACEM stand for?",
+      "back": "Chemical hazards including nerve agents, cyanide, acids, and caustics."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-026",
+      "front": "What does the E in TRACEM stand for?",
+      "back": "Etiological hazards such as bacteria, viruses, and rickettsia."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-027",
+      "front": "What does the M in TRACEM stand for?",
+      "back": "Mechanical trauma from bombs, firearms, and other physical means."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-028",
+      "front": "What major precaution should responders consider at terrorist incidents?",
+      "back": "The possibility of secondary devices targeting responders."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-029",
+      "front": "What three exposure-reduction principles should be used?",
+      "back": "Time, Distance, and Shielding."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-030",
+      "front": "What does Time mean?",
+      "back": "Limit time spent in the hazard area."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-031",
+      "front": "What does Distance mean?",
+      "back": "Maintain the maximum safe distance from the hazard."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-032",
+      "front": "What does Shielding mean?",
+      "back": "Use protective barriers, equipment, vehicles, or terrain between responders and the hazard."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-033",
+      "front": "What is a Mass Casualty Incident (MCI)?",
+      "back": "An event where the number of victims exceeds the capabilities of the first-arriving responders."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-034",
+      "front": "What system should MCI operations align with?",
+      "back": "The Incident Command System (ICS)."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-035",
+      "front": "What are the goals of MCI management?",
+      "back": "Maximize survivability, resource utilization, responder safety, and coordination."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-036",
+      "front": "What is the responsibility of Incident Command during an MCI?",
+      "back": "Overall scene management and coordination of operations, planning, logistics, finance, safety, liaison, and public information."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-037",
+      "front": "What may Incident Command request on extended incidents?",
+      "back": "Representatives from medical facilities."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-038",
+      "front": "What is the Medical Group Officer responsible for?",
+      "back": "Coordination of all medical divisions and groups."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-039",
+      "front": "Where should the Medical Division/Group be established?",
+      "back": "Near the Incident Command Post."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-040",
+      "front": "What units fall under the Medical Division/Group?",
+      "back": "Triage, Treatment, and Transportation Units."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-041",
+      "front": "What three treatment areas may be established?",
+      "back": "Minor, Delayed, and Immediate Treatment Areas."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-042",
+      "front": "When may a Medical Branch be established?",
+      "back": "During incidents of greater complexity or larger patient counts."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-043",
+      "front": "What minimum certification is required for a Triage Officer?",
+      "back": "EMT."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-044",
+      "front": "What triage method is used?",
+      "back": "START (Simple Triage and Rapid Treatment)."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-045",
+      "front": "What minimum certification is required for a Treatment Officer?",
+      "back": "Paramedic."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-046",
+      "front": "Who may also serve as the Treatment Officer?",
+      "back": "The Medical Director."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-047",
+      "front": "What is the responsibility of the Treatment Officer?",
+      "back": "Oversee treatment prior to transport."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-048",
+      "front": "What is the responsibility of the Transportation Officer?",
+      "back": "Coordinate transportation of patients to medical facilities."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-049",
+      "front": "What information must the Transportation Officer document?",
+      "back": "Victim tag number, status, patient information, transporting unit, time transported, and destination facility."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-050",
+      "front": "What is the responsibility of the Recovery Unit?",
+      "back": "Retrieve injured victims from the scene and track rescue teams."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-051",
+      "front": "Where should ambulance crews report upon arrival?",
+      "back": "The designated staging area."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-052",
+      "front": "When should ambulance crews move to the treatment area?",
+      "back": "When requested."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-053",
+      "front": "Should ambulance crews contact hospitals directly?",
+      "back": "No, unless patient condition deteriorates."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-054",
+      "front": "Why is victim accountability important during an MCI?",
+      "back": "For tracking, investigations, post-incident analysis, and family reunification."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-055",
+      "front": "What should be documented for every victim?",
+      "back": "Triage information and transportation information."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-056",
+      "front": "What three parameters are used in START triage?",
+      "back": "Ventilation, Perfusion, and Neurological status."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-057",
+      "front": "How much time should START triage take per patient?",
+      "back": "No more than 60 seconds."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-058",
+      "front": "What treatment is allowed during initial triage?",
+      "back": "Basic airway management only."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-059",
+      "front": "What ventilation finding is Immediate/Critical?",
+      "back": "Respiratory rate greater than 30 or requiring assistance."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-060",
+      "front": "What ventilation finding is Delayed?",
+      "back": "Respiratory rate less than 30."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-061",
+      "front": "What ventilation finding is Dead/Non-salvageable?",
+      "back": "No respiratory effort."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-062",
+      "front": "What perfusion finding is Immediate/Critical?",
+      "back": "Capillary refill greater than 2 seconds or absent radial pulse."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-063",
+      "front": "What perfusion finding is Delayed?",
+      "back": "Capillary refill less than 2 seconds or radial pulse present."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-064",
+      "front": "What perfusion finding is Dead/Non-salvageable?",
+      "back": "No pulse."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-065",
+      "front": "What neurological findings are Immediate/Critical?",
+      "back": "Unconsciousness with pulse/respirations or altered mental status."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-066",
+      "front": "What neurological finding is Delayed?",
+      "back": "Normal level of consciousness."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-067",
+      "front": "Is medical control required to classify a patient as dead/non-salvageable during an MCI?",
+      "back": "No, it is a standing order."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-068",
+      "front": "Where are triage tags placed?",
+      "back": "On the patient's wrist or ankle."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-069",
+      "front": "What color indicates Immediate transport?",
+      "back": "Red."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-070",
+      "front": "What color indicates Delayed transport?",
+      "back": "Yellow."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-071",
+      "front": "What color indicates Minor injuries?",
+      "back": "Green."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-072",
+      "front": "What should happen before transport?",
+      "back": "Life-threatening injuries should be treated."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-073",
+      "front": "What information must be communicated to receiving hospitals?",
+      "back": "Patient injuries, status, transporting unit, and ETA."
+    },
+    {
+      "id": "bfd-om-chapters-37-39-074",
+      "front": "What vehicle may be used as the Transportation Officer work station?",
+      "back": "An ambulance parked at the treatment area."
+    }
+  ]
+}

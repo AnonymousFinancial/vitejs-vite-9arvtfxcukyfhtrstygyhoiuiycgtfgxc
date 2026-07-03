@@ -1,0 +1,183 @@
+{
+  "id": "bfd-operations-manual-chapter-11",
+  "title": "Chapter 11 - Staging",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 11 - Staging",
+  "cards": [
+    {
+      "id": "bfd-om-c11-001",
+      "front": "What is the purpose of the Staging guideline?",
+      "back": "To establish a standardized system for the initial placement of responding apparatus, personnel, and equipment prior to tactical assignment at emergency incidents."
+    },
+    {
+      "id": "bfd-om-c11-002",
+      "front": "Why is staging important?",
+      "back": "It allows Command time to evaluate conditions, develop an initial action plan, assign resources appropriately, reduce apparatus congestion, and position uncommitted resources for efficient deployment."
+    },
+    {
+      "id": "bfd-om-c11-003",
+      "front": "How many levels of staging does the Bryan Fire Department utilize?",
+      "back": "Two levels: Level I Staging and Level II Staging."
+    },
+    {
+      "id": "bfd-om-c11-004",
+      "front": "When is Level I Staging automatically implemented?",
+      "back": "When dispatched to a Box Alarm or Heavy Box Alarm following the initial radio report and establishment of Command."
+    },
+    {
+      "id": "bfd-om-c11-005",
+      "front": "Which units are exempt from Level I Staging unless otherwise directed by Command?",
+      "back": "The first-arriving engine, first-arriving truck, first-arriving medic, and Battalion Chief."
+    },
+    {
+      "id": "bfd-om-c11-006",
+      "front": "When may EMS-2 respond directly to the scene?",
+      "back": "If it will arrive prior to Battalion 1, unless otherwise directed."
+    },
+    {
+      "id": "bfd-om-c11-007",
+      "front": "Where should units position during Level I Staging?",
+      "back": "Approximately one block from the incident scene in their direction of travel."
+    },
+    {
+      "id": "bfd-om-c11-008",
+      "front": "How should apparatus be positioned during Level I Staging?",
+      "back": "To maximize tactical options including access, direction of travel, and water supply."
+    },
+    {
+      "id": "bfd-om-c11-009",
+      "front": "What should Level I staged companies do if they identify an immediate life-safety issue or critical tactical need?",
+      "back": "Notify Command and take appropriate action within their capabilities until otherwise directed."
+    },
+    {
+      "id": "bfd-om-c11-010",
+      "front": "Do responding companies continue to the incident during Level I Staging?",
+      "back": "Yes, unless canceled by Command."
+    },
+    {
+      "id": "bfd-om-c11-011",
+      "front": "When is Level II Staging implemented?",
+      "back": "At large or complex incidents when a greater alarm is requested."
+    },
+    {
+      "id": "bfd-om-c11-012",
+      "front": "What is Level II Staging?",
+      "back": "A formal staging area designated by Command away from the Command Post and immediate emergency scene."
+    },
+    {
+      "id": "bfd-om-c11-013",
+      "front": "What benefits does Level II Staging provide?",
+      "back": "Safe and organized apparatus movement, crew assembly, and resource management."
+    },
+    {
+      "id": "bfd-om-c11-014",
+      "front": "Who coordinates identification of the Level II Staging area?",
+      "back": "Command coordinates with Dispatch."
+    },
+    {
+      "id": "bfd-om-c11-015",
+      "front": "What information does Dispatch provide when Level II Staging is implemented?",
+      "back": "The staging location and assigned tactical channel."
+    },
+    {
+      "id": "bfd-om-c11-016",
+      "front": "Who normally becomes the initial Staging Officer?",
+      "back": "The first arriving engine company officer at the staging area."
+    },
+    {
+      "id": "bfd-om-c11-017",
+      "front": "What happens if a truck company arrives first to Level II Staging?",
+      "back": "The truck company officer temporarily assumes Staging Officer responsibilities until an engine company officer arrives."
+    },
+    {
+      "id": "bfd-om-c11-018",
+      "front": "What is the radio designation of the Staging Officer?",
+      "back": "STAGING."
+    },
+    {
+      "id": "bfd-om-c11-019",
+      "front": "Who communicates directly with Command regarding staging operations?",
+      "back": "The Staging Officer."
+    },
+    {
+      "id": "bfd-om-c11-020",
+      "front": "What radio practice should responding companies follow after staging is established?",
+      "back": "Maintain radio silence unless necessary."
+    },
+    {
+      "id": "bfd-om-c11-021",
+      "front": "Where should companies report after arriving at Level II Staging?",
+      "back": "Notify Dispatch of arrival and then report in person to the Staging Officer."
+    },
+    {
+      "id": "bfd-om-c11-022",
+      "front": "How should companies remain in staging?",
+      "back": "With crews intact, apparatus warning lights off, and ready for assignment."
+    },
+    {
+      "id": "bfd-om-c11-023",
+      "front": "How should apparatus be parked in Level II Staging?",
+      "back": "Appropriately, while keeping streets and access routes clear."
+    },
+    {
+      "id": "bfd-om-c11-024",
+      "front": "What condition must crews maintain while staged?",
+      "back": "Remain ready in full protective clothing with equipment appropriate for the incident."
+    },
+    {
+      "id": "bfd-om-c11-025",
+      "front": "What may the crew of the first-arriving engine at staging do?",
+      "back": "Assist the Staging Officer, join another company, or form a separate company if minimum staffing standards are met."
+    },
+    {
+      "id": "bfd-om-c11-026",
+      "front": "What is the primary responsibility of the Staging Officer?",
+      "back": "Maintain a current list of available companies and apparatus."
+    },
+    {
+      "id": "bfd-om-c11-027",
+      "front": "When must the Staging Officer notify Command regarding resources?",
+      "back": "When staging reaches the pre-established minimum of one company for any vital resource."
+    },
+    {
+      "id": "bfd-om-c11-028",
+      "front": "What resource information must the Staging Officer provide?",
+      "back": "Periodic resource status updates."
+    },
+    {
+      "id": "bfd-om-c11-029",
+      "front": "How are companies assigned from staging?",
+      "back": "By Command request using the Task, Location, and Objective (TLO) format."
+    },
+    {
+      "id": "bfd-om-c11-030",
+      "front": "Who may the Staging Officer coordinate with for traffic control and security?",
+      "back": "Law enforcement."
+    },
+    {
+      "id": "bfd-om-c11-031",
+      "front": "What responsibility does the Staging Officer have regarding incoming apparatus and staff vehicles?",
+      "back": "Ensure they are parked appropriately to maintain access and operational flow."
+    },
+    {
+      "id": "bfd-om-c11-032",
+      "front": "What is meant by 'In Transit'?",
+      "back": "The time it takes for a company to reach its assigned work area after receiving an order."
+    },
+    {
+      "id": "bfd-om-c11-033",
+      "front": "What factors affect in-transit time?",
+      "back": "Distance between staging and the incident, size of the incident, and equipment needed."
+    },
+    {
+      "id": "bfd-om-c11-034",
+      "front": "Who is responsible for accountability while crews are in transit?",
+      "back": "The Company Officer and Command."
+    },
+    {
+      "id": "bfd-om-c11-035",
+      "front": "What format should be used when assigning companies from staging?",
+      "back": "Task, Location, and Objective (TLO)."
+    }
+  ]
+}

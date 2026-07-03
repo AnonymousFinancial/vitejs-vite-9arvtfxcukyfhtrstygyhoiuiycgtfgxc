@@ -1,0 +1,638 @@
+{
+  "id": "chapter-11",
+  "title": "Chapter 11 - Fireground Pump Operations",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 11 - Fireground Pump Operations",
+  "cards": [
+    {
+      "id": "c11-1",
+      "front": "What does NFPA 1010 refer to?",
+      "back": "Standard for Professional Qualifications for Firefighters, 2024 Edition."
+    },
+    {
+      "id": "c11-2",
+      "front": "What are the three priorities used to determine operational strategy at an incident?",
+      "back": "Life safety, incident stabilization, and property conservation."
+    },
+    {
+      "id": "c11-3",
+      "front": "What is the goal of an offensive fire attack strategy?",
+      "back": "To extinguish the fire as quickly and safely as possible."
+    },
+    {
+      "id": "c11-4",
+      "front": "What tactics may be included in an offensive strategy?",
+      "back": "Rescue, interior operations, and transitional attacks."
+    },
+    {
+      "id": "c11-5",
+      "front": "When does rescue take priority during an offensive strategy?",
+      "back": "When victims are trapped or life is at risk."
+    },
+    {
+      "id": "c11-6",
+      "front": "What does a defensive fire strategy indicate?",
+      "back": "That no one is entering the immediately dangerous to life and health (IDLH) environment."
+    },
+    {
+      "id": "c11-7",
+      "front": "What is typically done during a defensive fire strategy?",
+      "back": "Firefighters remain on the exterior and attack the fire from outside."
+    },
+    {
+      "id": "c11-8",
+      "front": "What are the main goals of a defensive strategy?",
+      "back": "Protect exposures, control the spread of fire, and confine the fire to involved structures."
+    },
+    {
+      "id": "c11-9",
+      "front": "What is a direct attack in fireground operations?",
+      "back": "Applying a solid or straight stream directly onto burning fuels until the fire is extinguished."
+    },
+    {
+      "id": "c11-10",
+      "front": "What is an indirect attack?",
+      "back": "Applying water from outside the structure by directing a stream toward the ceiling or walls to cool the area."
+    },
+    {
+      "id": "c11-11",
+      "front": "What is a key characteristic of an indirect attack compared to a direct attack?",
+      "back": "It typically produces more steam and must be coordinated with ventilation."
+    },
+    {
+      "id": "c11-12",
+      "front": "What is a combination attack in fireground operations?",
+      "back": "An attack that combines cooling the hot gas layer with an indirect attack, followed by a direct attack on burning materials."
+    },
+    {
+      "id": "c11-13",
+      "front": "How is water applied during a combination attack?",
+      "back": "Using a Z, T, or rotational nozzle pattern from ceiling to floor."
+    },
+    {
+      "id": "c11-14",
+      "front": "What is a transitional attack?",
+      "back": "An exterior fire attack through an opening used to cool the environment before transitioning to an interior attack."
+    },
+    {
+      "id": "c11-15",
+      "front": "What is the purpose of a transitional attack?",
+      "back": "To reduce fire potential and create a more survivable interior environment."
+    },
+    {
+      "id": "c11-16",
+      "front": "How should water be applied during short applications in fire attack?",
+      "back": "In a side-to-side motion into superheated products of combustion above the fire."
+    },
+    {
+      "id": "c11-17",
+      "front": "When is a straight stream the best nozzle pattern to use?",
+      "back": "In well-involved, unventilated interior fires."
+    },
+    {
+      "id": "c11-18",
+      "front": "How does a straight stream affect thermal layering?",
+      "back": "It disrupts thermal layering less than a fog stream."
+    },
+    {
+      "id": "c11-19",
+      "front": "What advantage does a straight stream have during fire attack?",
+      "back": "It generates less steam and is better at knocking down the body of a fire."
+    },
+    {
+      "id": "c11-20",
+      "front": "Why is friction loss in pipe often considered negligible compared to hose?",
+      "back": "Because pipe friction loss is minimal compared to hose friction loss in fireground hydraulics."
+    },
+    {
+      "id": "c11-21",
+      "front": "What should D/Os understand about automatic sprinkler systems?",
+      "back": "The types of sprinkler systems and their components."
+    },
+    {
+      "id": "c11-22",
+      "front": "What NFPA standard covers the installation of sprinkler systems?",
+      "back": "NFPA 13."
+    },
+    {
+      "id": "c11-23",
+      "front": "What NFPA standard covers sprinkler systems in one- and two-family dwellings and manufactured homes?",
+      "back": "NFPA 13D."
+    },
+    {
+      "id": "c11-24",
+      "front": "What NFPA standard provides recommended practices for fire department operations in sprinkler-protected properties?",
+      "back": "NFPA 13E."
+    },
+    {
+      "id": "c11-25",
+      "front": "What NFPA standard covers sprinkler systems in low-rise residential occupancies?",
+      "back": "NFPA 13R."
+    },
+    {
+      "id": "c11-26",
+      "front": "What determines the flow of sprinklers in a sprinkler system?",
+      "back": "The hazard being protected."
+    },
+    {
+      "id": "c11-27",
+      "front": "What is the design area in a sprinkler system?",
+      "back": "The specific number of sprinklers expected to operate (not all sprinklers)."
+    },
+    {
+      "id": "c11-28",
+      "front": "Why is the design area important?",
+      "back": "It represents the area farthest from the water supply and determines system demand."
+    },
+    {
+      "id": "c11-29",
+      "front": "According to NFPA 13E, what should fire companies do when arriving at a building with an automatic sprinkler system?",
+      "back": "Take prompt action to supply the system by connecting one or more lines to the FDC."
+    },
+    {
+      "id": "c11-30",
+      "front": "What is a common configuration of a fire department connection (FDC)?",
+      "back": "A siamese connection with two 2½ inch (65 mm) female inlets leading to a larger pipe (3–5 inches)."
+    },
+    {
+      "id": "c11-31",
+      "front": "Why should the same diameter hoses be used when pumping into a siamese FDC?",
+      "back": "To maintain equal pressure and volume flow into the system."
+    },
+    {
+      "id": "c11-32",
+      "front": "What can happen if uneven pressures are supplied to a siamese FDC?",
+      "back": "One clapper may close, restricting flow and potentially damaging the FDC."
+    },
+    {
+      "id": "c11-35",
+      "front": "According to NFPA 13E, what is the general guideline for supplying pressure to an FDC when specific system information is not available?",
+      "back": "Supply 150 psi (1,050 kPa) into the FDC."
+    },
+    {
+      "id": "c11-36",
+      "front": "According to NFPA 13E, what is the maximum pressure for a residential sprinkler system?",
+      "back": "It should not be pressurized more than the water main pressure."
+    },
+    {
+      "id": "c11-37",
+      "front": "What NFPA standard covers the installation of standpipe and hose systems?",
+      "back": "NFPA 14."
+    },
+    {
+      "id": "c11-38",
+      "front": "What must be considered when performing hydraulic calculations for supplying an FDC for sprinkler or standpipe systems?",
+      "back": "Pump discharge pressure (PDP)."
+    },
+    {
+      "id": "c11-39",
+      "front": "What variable affects PDP when supplying standpipe systems with flows exceeding 350 gpm?",
+      "back": "Pressure loss (25 psi [175 kPa]) for flows exceeding 350 gpm (1,400 L/min) in the standpipe."
+    },
+    {
+      "id": "c11-40",
+      "front": "At what pressure must pressure-regulating devices be used for 1½ inch hose discharges?",
+      "back": "When discharge pressure exceeds 100 psi (700 kPa)."
+    },
+    {
+      "id": "c11-41",
+      "front": "At what pressure must pressure-regulating devices be used for 2½ inch hose discharges?",
+      "back": "When discharge pressure exceeds 175 psi (1,225 kPa)."
+    },
+    {
+      "id": "c11-42",
+      "front": "Why are pressure-regulating devices important for 1½ inch hose discharges?",
+      "back": "Because 100 psi limits residual pressure to about 500 gpm in two outlets or the most remote discharge."
+    },
+    {
+      "id": "c11-43",
+      "front": "When must pressure-regulating devices be installed for 1½ inch and 2½ inch discharges?",
+      "back": "When static pressure would exceed 175 psi (1,225 kPa)."
+    },
+    {
+      "id": "c11-44",
+      "front": "How much pressure should be added for each floor above the FDC in standpipe operations?",
+      "back": "5 psi (35 kPa) per floor."
+    },
+    {
+      "id": "c11-45",
+      "front": "What is the general PDP limit for standpipe operations?",
+      "back": "Do not exceed 200 psi (1,400 kPa) unless the system is designed for higher pressures."
+    },
+    {
+      "id": "c11-46",
+      "front": "Why must a total pressure loss (TPL) calculation be made when supplying multiple standpipe risers?",
+      "back": "To ensure correct pump discharge pressure (PDP) delivery."
+    },
+    {
+      "id": "c11-47",
+      "front": "How can personnel supply an FDC if the swivel is frozen?",
+      "back": "By using a double male coupling with a double female coupling."
+    },
+    {
+      "id": "c11-48",
+      "front": "How can the standpipe riser be charged at the first-floor level if the FDC is unusable?",
+      "back": "By attaching a double female to a hose valve at the first-floor level."
+    },
+    {
+      "id": "c11-49",
+      "front": "How can personnel access standpipe connections if the building has no protected stairway?",
+      "back": "By advancing hoselines on the fire floor."
+    },
+    {
+      "id": "c11-50",
+      "front": "How should standpipe connections be handled in unprotected areas?",
+      "back": "Connect on the floor below the fire and advance up the nearest stairwell."
+    },
+    {
+      "id": "c11-51",
+      "front": "What is the open relay method used for during relay pumping operations?",
+      "back": "To provide an alternate water supply system using portable drop tanks."
+    },
+    {
+      "id": "c11-52",
+      "front": "What equipment is deployed at each intake when using the open relay method?",
+      "back": "Portable folding drop tanks."
+    },
+    {
+      "id": "c11-53",
+      "front": "What type of hose is used to supply water in the open relay method?",
+      "back": "Hard suction hose."
+    },
+    {
+      "id": "c11-54",
+      "front": "Why should supply hoses be placed at opposite ends of the drop tank?",
+      "back": "To avoid turbulence."
+    },
+    {
+      "id": "c11-55",
+      "front": "What is the purpose of the closed relay method?",
+      "back": "To provide a continuous, uninterrupted water supply system."
+    },
+    {
+      "id": "c11-56",
+      "front": "How does the closed relay method differ from the open relay method?",
+      "back": "It uses hoselines between pumpers instead of drop tanks."
+    },
+    {
+      "id": "c11-57",
+      "front": "Where does the relay typically begin and end in a closed relay system?",
+      "back": "It begins at the water source and ends at the attack pumper."
+    },
+    {
+      "id": "c11-58",
+      "front": "What type of hose is commonly used in closed relay operations?",
+      "back": "Large-diameter hose (LDH)."
+    },
+    {
+      "id": "c11-59",
+      "front": "What is a water supply pumper in relay operations?",
+      "back": "A pumper that takes water from a source and pumps it under pressure to the next apparatus in the relay."
+    },
+    {
+      "id": "c11-60",
+      "front": "What type of apparatus is typically used as the water supply pumper?",
+      "back": "The apparatus with the largest pumping capacity."
+    },
+    {
+      "id": "c11-61",
+      "front": "What is a relay pumper?",
+      "back": "A pumper that receives water from another pumper, increases pressure, and supplies it to the next apparatus in the relay."
+    },
+    {
+      "id": "c11-62",
+      "front": "What is important about the pumping capacity of relay pumpers?",
+      "back": "They should not have a lower pumping capacity than the next pumper in line."
+    },
+    {
+      "id": "c11-63",
+      "front": "What is a fire attack pumper?",
+      "back": "A pumper located at the fire scene that receives water from the relay and supplies it to attack lines."
+    },
+    {
+      "id": "c11-64",
+      "front": "What are the two basic types of intake relief valves (IRVs)?",
+      "back": "An integral part of the pump intake piping and a manually adjustable master intake relief valve (MIRV)."
+    },
+    {
+      "id": "c11-65",
+      "front": "What does NFPA 1900 require regarding intake relief valves (IRVs)?",
+      "back": "That an intake relief valve be present in a pump’s piping to assist when a surge occurs in the supply system."
+    },
+    {
+      "id": "c11-66",
+      "front": "What is the typical pressure setting for intake relief valves (IRVs) in a municipal system?",
+      "back": "About 15 psi (70 kPa) above the expected system pressure."
+    },
+    {
+      "id": "c11-67",
+      "front": "What is the typical pressure setting for intake relief valves (IRVs) in a relay operation?",
+      "back": "20 to 50 psi (140 to 210 kPa) above intake pressure."
+    },
+    {
+      "id": "c11-68",
+      "front": "What happens when incoming pressure exceeds the IRV setting?",
+      "back": "The valve opens and dumps excess pressure to reduce intake pressure."
+    },
+    {
+      "id": "c11-69",
+      "front": "At what level should IRVs be set relative to hose testing pressure?",
+      "back": "At least 10 psi (70 kPa) below the pressure to which the supply hose was tested."
+    },
+    {
+      "id": "c11-70",
+      "front": "What two factors determine the need for relay pumping operations?",
+      "back": "The amount of water required at an incident and the distance between the scene and the water source."
+    },
+    {
+      "id": "c11-71",
+      "front": "Does increasing discharge pressure always increase water flow in relay pumping?",
+      "back": "No, once maximum pump capacity is reached, increasing pressure will not increase flow."
+    },
+    {
+      "id": "c11-72",
+      "front": "At what pressure are centrifugal pumps rated to deliver maximum volume?",
+      "back": "150 psi (1,050 kPa) at draft."
+    },
+    {
+      "id": "c11-73",
+      "front": "How can flow be increased in relay pumping operations?",
+      "back": "By adding additional pumpers to the relay."
+    },
+    {
+      "id": "c11-74",
+      "front": "What determines the maximum distance between pumpers in relay operations?",
+      "back": "Flow rate, hose size, and allowable residual pressure."
+    },
+    {
+      "id": "c11-75",
+      "front": "What residual pressure is typically maintained at the next pumper in relay operations?",
+      "back": "20 to 50 psi (140 to 210 kPa)."
+    },
+    {
+      "id": "c11-76",
+      "front": "What is the general discharge pressure limit for relay pumping operations?",
+      "back": "200 psi (1,400 kPa)."
+    },
+    {
+      "id": "c11-77",
+      "front": "What percentage of maximum flow can fire department pumpers deliver at 200 psi?",
+      "back": "About 70%."
+    },
+    {
+      "id": "c11-78",
+      "front": "What percentage of maximum flow can fire department pumpers deliver at 250 psi?",
+      "back": "About 50%."
+    },
+    {
+      "id": "c11-79",
+      "front": "What formula is used to determine the number of pumpers needed in relay operations?",
+      "back": "P = (R ÷ D) + 1"
+    },
+    {
+      "id": "c11-80",
+      "front": "In the relay distance formula, what does “P” represent?",
+      "back": "Total number of pumpers needed."
+    },
+    {
+      "id": "c11-81",
+      "front": "In the relay distance formula, what does “R” represent?",
+      "back": "Total relay distance."
+    },
+    {
+      "id": "c11-82",
+      "front": "In the relay distance formula, what does “D” represent?",
+      "back": "Distance between pumpers (from relay tables)."
+    },
+    {
+      "id": "c11-83",
+      "front": "How should answers be handled when using the relay distance formula?",
+      "back": "Always round up to the nearest whole number."
+    },
+    {
+      "id": "c11-84",
+      "front": "What pump capacity is required to flow 750 gpm (3,000 L/min) in relay operations?",
+      "back": "A 250 gpm (1,000 L/min) pumper."
+    },
+    {
+      "id": "c11-85",
+      "front": "What pump capacity is required to flow 1,250 gpm (5,000 L/min)?",
+      "back": "A 750 gpm (3,000 L/min) pumper."
+    },
+    {
+      "id": "c11-86",
+      "front": "What pump capacity is required to flow 1,500 gpm (6,000 L/min)?",
+      "back": "A 1,000 gpm (4,000 L/min) pumper."
+    },
+    {
+      "id": "c11-87",
+      "front": "What pump capacity is required to flow 1,750 gpm (7,000 L/min)?",
+      "back": "A 1,250 gpm (5,000 L/min) pumper."
+    },
+    {
+      "id": "c11-88",
+      "front": "What operational adjustment can be made if relay distances are shorter than table values?",
+      "back": "Use smaller pumpers or remove one or more pumpers from the relay."
+    },
+    {
+      "id": "c11-89",
+      "front": "Using a single 3-inch supply line, how many pumpers are needed to supply 1,000 gpm over 1,000 feet?",
+      "back": "6 pumpers (P = 1000 ÷ 225 + 1 = 5.44, rounded up)."
+    },
+    {
+      "id": "c11-90",
+      "front": "How should hose lays be arranged between pumpers during long-distance relay operations?",
+      "back": "As equal as possible between each pumper."
+    },
+    {
+      "id": "c11-91",
+      "front": "Why is RPM mode preferred for source and relay pumpers during relay operations?",
+      "back": "It reduces pressure “whiplash” and provides more stable engine speed."
+    },
+    {
+      "id": "c11-92",
+      "front": "How should intake relief valves (IRVs) be set for relay pumpers?",
+      "back": "10 psi (70 kPa) above the static pressure or 10 psi above the discharge pressure of the previous pumper."
+    },
+    {
+      "id": "c11-93",
+      "front": "What determines the overall capacity of a relay pumping system?",
+      "back": "The smallest pump and the smallest diameter hose used in the relay."
+    },
+    {
+      "id": "c11-94",
+      "front": "How far apart can apparatus be placed during tandem pumping operations?",
+      "back": "Up to 300 feet (90 m)."
+    },
+    {
+      "id": "c11-95",
+      "front": "What NFPA standard provides test pressures for fire hose, couplings, nozzles, and appliances?",
+      "back": "NFPA 1962."
+    },
+    {
+      "id": "c11-96",
+      "front": "What is one method to prevent pump overheating during tandem pumping operations?",
+      "back": "Establish a continuous minimum flow of water."
+    },
+    {
+      "id": "c11-97",
+      "front": "How can a booster line be used to prevent pump overheating?",
+      "back": "Pull a small-diameter booster line and secure it to flow water safely."
+    },
+    {
+      "id": "c11-98",
+      "front": "What should be done with a booster line discharge to prevent issues?",
+      "back": "Direct it away from hazards or back into the water tank."
+    },
+    {
+      "id": "c11-99",
+      "front": "What is another method to prevent overheating besides using a pass circulator?",
+      "back": "Open a discharge drain valve."
+    },
+    {
+      "id": "c11-100",
+      "front": "Why are discharge drain valves especially useful in freezing conditions?",
+      "back": "They help prevent water accumulation and freezing damage."
+    },
+    {
+      "id": "c11-101",
+      "front": "What tank valves can be partially opened to help prevent overheating?",
+      "back": "Tank fill valve or tank-to-pump line."
+    },
+    {
+      "id": "c11-102",
+      "front": "Why does the Incident Commander perform a risk-benefit analysis?",
+      "back": "To determine the safest and most effective operational strategy."
+    },
+    {
+      "id": "c11-103",
+      "front": "What is a standpipe system?",
+      "back": "A fixed piping system in a building that provides water outlets for firefighting operations."
+    },
+    {
+      "id": "c11-104",
+      "front": "Where are standpipe systems typically located?",
+      "back": "Inside buildings, especially in stairwells or vertical shafts."
+    },
+    {
+      "id": "c11-105",
+      "front": "What is an advantage of a horizontal standpipe system?",
+      "back": "It provides water access across large floor areas."
+    },
+    {
+      "id": "c11-106",
+      "front": "What are some variables that affect pump discharge pressure (PDP)?",
+      "back": "Elevation, friction loss, and flow requirements."
+    },
+    {
+      "id": "c11-107",
+      "front": "What should a D/O do if a standpipe system appears unserviceable?",
+      "back": "Use alternative water supply methods such as supplying from another connection or advancing hoselines."
+    },
+    {
+      "id": "c11-108",
+      "front": "What are the two types of relay pumping operations?",
+      "back": "Open relay and closed relay."
+    },
+    {
+      "id": "c11-109",
+      "front": "What is a tender used for in relay pumping operations?",
+      "back": "To assist in supplying water when hydrants or fixed sources are not available."
+    },
+    {
+      "id": "c11-110",
+      "front": "What should be done after establishing a water supply?",
+      "back": "Maintain and monitor the system to ensure continuous and adequate flow."
+    },
+    {
+      "id": "c11-111",
+      "front": "What should the D/O of the attack pumper do once water is flowing at the desired pressure?",
+      "back": "Maintain proper discharge pressure and adjust as needed for operations."
+    },
+    {
+      "id": "c11-112",
+      "front": "What is a tandem pumping operation?",
+      "back": "Two pumpers operating in series to increase pressure."
+    },
+    {
+      "id": "c11-113",
+      "front": "What is the difference between relay pumping and tandem pumping?",
+      "back": "Relay pumping moves water over distance, while tandem pumping increases pressure."
+    },
+    {
+      "id": "c11-114",
+      "front": "What is a dual pumping operation?",
+      "back": "Two pumpers supplying the same attack lines simultaneously."
+    },
+    {
+      "id": "c11-115",
+      "front": "What is bleed in fireground operations?",
+      "back": "The process of releasing liquid or gas under pressure."
+    },
+    {
+      "id": "c11-116",
+      "front": "What is a bleeder valve?",
+      "back": "A valve on a gate intake that allows air to be bled off before water enters the pump."
+    },
+    {
+      "id": "c11-117",
+      "front": "What is a discharge manifold?",
+      "back": "A device that supplies water to multiple discharge outlets."
+    },
+    {
+      "id": "c11-118",
+      "front": "What is a hydrant assist valve?",
+      "back": "A device used to boost pressure at a hydrant without interrupting flow."
+    },
+    {
+      "id": "c11-119",
+      "front": "What does IDLH stand for and mean?",
+      "back": "Immediately Dangerous to Life and Health; an atmosphere that poses immediate danger to life or health."
+    },
+    {
+      "id": "c11-120",
+      "front": "What is the Incident Command System (ICS)?",
+      "back": "A standardized approach to incident management that coordinates multiple agencies."
+    },
+    {
+      "id": "c11-121",
+      "front": "What is a line relief valve?",
+      "back": "A valve placed along a supply hose to protect it from overpressure."
+    },
+    {
+      "id": "c11-122",
+      "front": "What is an offensive strategy?",
+      "back": "A plan to attack the fire directly, often involving interior operations or rescue."
+    },
+    {
+      "id": "c11-123",
+      "front": "What is operational strategy?",
+      "back": "The overall plan for fire attack and control established by the Incident Commander."
+    },
+    {
+      "id": "c11-124",
+      "front": "What is a pressure-reducing valve?",
+      "back": "A valve that limits discharge pressure to a safe level (typically 100 psi)."
+    },
+    {
+      "id": "c11-125",
+      "front": "What is risk-benefit analysis?",
+      "back": "Comparing potential hazards and benefits to determine the best course of action."
+    },
+    {
+      "id": "c11-126",
+      "front": "What is strategy in fireground operations?",
+      "back": "The overall plan developed by the Incident Commander."
+    },
+    {
+      "id": "c11-127",
+      "front": "What are tactics in fireground operations?",
+      "back": "Specific methods used to accomplish strategic objectives."
+    },
+    {
+      "id": "c11-128",
+      "front": "What is a waste line (dump line)?",
+      "back": "A hoseline used to discharge excess water during relay operations."
+    }
+  ]
+}

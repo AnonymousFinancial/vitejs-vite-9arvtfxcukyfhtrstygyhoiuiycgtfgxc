@@ -1,0 +1,133 @@
+{
+  "id": "bfd-operations-manual-chapter-7",
+  "title": "Chapter 7 - Standard Residential Response",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 7 - Standard Residential Response",
+  "cards": [
+    {
+      "id": "bfd-om-c07-001",
+      "front": "What is the purpose of the Standard Residential Response guideline?",
+      "back": "To establish safe and effective procedures for initial operations at working residential structure fires."
+    },
+    {
+      "id": "bfd-om-c07-002",
+      "front": "What are the four strategic objectives for residential structure fires?",
+      "back": "Life Safety, Incident Stabilization, Property Conservation, and Firefighter Safety & Risk Management."
+    },
+    {
+      "id": "bfd-om-c07-003",
+      "front": "What does Life Safety focus on?",
+      "back": "Locating, protecting, and removing occupants from immediate danger through rescue, primary search, and controlled evacuation."
+    },
+    {
+      "id": "bfd-om-c07-004",
+      "front": "What does Incident Stabilization focus on?",
+      "back": "Confining and extinguishing the fire to stop extension, control fire behavior, and stabilize conditions."
+    },
+    {
+      "id": "bfd-om-c07-005",
+      "front": "What does Property Conservation focus on?",
+      "back": "Limiting fire, smoke, and water damage to the involved structure and exposures."
+    },
+    {
+      "id": "bfd-om-c07-006",
+      "front": "What does Firefighter Safety & Risk Management require?",
+      "back": "Continuous evaluation of structural integrity, fire conditions, collapse potential, and adjusting tactics."
+    },
+    {
+      "id": "bfd-om-c07-007",
+      "front": "What should Command do during size-up and reconnaissance?",
+      "back": "Establish and name Command, provide an initial radio report, and conduct a 360° size-up."
+    },
+    {
+      "id": "bfd-om-c07-008",
+      "front": "What fireground functions should be coordinated early?",
+      "back": "Fire attack, primary search/rescue, ventilation, and exposure protection."
+    },
+    {
+      "id": "bfd-om-c07-009",
+      "front": "What crew management objective is required?",
+      "back": "Establish On-Deck crews and ensure a sustained water supply."
+    },
+    {
+      "id": "bfd-om-c07-010",
+      "front": "What must Command continuously evaluate during operations?",
+      "back": "Fire conditions, structural stability, and operational effectiveness."
+    },
+    {
+      "id": "bfd-om-c07-011",
+      "front": "When should interior entry be attempted?",
+      "back": "Only when the structure is tenable, structurally sound, and conditions support an effective interior attack."
+    },
+    {
+      "id": "bfd-om-c07-012",
+      "front": "What is the preferred initial attack line for residential fires?",
+      "back": "A 1¾-inch attack line."
+    },
+    {
+      "id": "bfd-om-c07-013",
+      "front": "When should a 2½-inch line with smooth bore tip be considered?",
+      "back": "When fire volume, building size, or fuel load demands higher flow and penetration."
+    },
+    {
+      "id": "bfd-om-c07-014",
+      "front": "When should ceilings and overhead voids be swept?",
+      "back": "When rollover, high heat, or concealed fire conditions are suspected."
+    },
+    {
+      "id": "bfd-om-c07-015",
+      "front": "What should happen if interior advancement is not possible?",
+      "back": "Transition to defensive operations and protect exposures."
+    },
+    {
+      "id": "bfd-om-c07-016",
+      "front": "What must interior crews maintain?",
+      "back": "Strict air management, accountability, and awareness of structural stability."
+    },
+    {
+      "id": "bfd-om-c07-017",
+      "front": "Why is search and rescue a high priority in residential occupancies?",
+      "back": "Because occupants are often present and may be asleep, impaired, or unable to self-rescue."
+    },
+    {
+      "id": "bfd-om-c07-018",
+      "front": "What areas should be searched first when a life hazard exists?",
+      "back": "Bedrooms, bathrooms, hallways, exit pathways, and common living areas."
+    },
+    {
+      "id": "bfd-om-c07-019",
+      "front": "How should search priorities be adjusted?",
+      "back": "Based on updated information, fire conditions, and searchability profiling."
+    },
+    {
+      "id": "bfd-om-c07-020",
+      "front": "What should all company officers do whenever feasible?",
+      "back": "Perform a 360° walk-around of the structure."
+    },
+    {
+      "id": "bfd-om-c07-021",
+      "front": "What must Command avoid regarding interior operations?",
+      "back": "Overcommitting crews beyond conditions, resources, and safety considerations."
+    },
+    {
+      "id": "bfd-om-c07-022",
+      "front": "Why are additions and remodels a concern?",
+      "back": "They may create multiple occupancies and unexpected floor plans."
+    },
+    {
+      "id": "bfd-om-c07-023",
+      "front": "What hazard do modern fuel loads create?",
+      "back": "Ventilation-limited fires with heavy smoke and explosive conditions when oxygen is introduced."
+    },
+    {
+      "id": "bfd-om-c07-024",
+      "front": "What concealed spaces commonly allow undetected fire extension?",
+      "back": "Attics, soffits, and void spaces."
+    },
+    {
+      "id": "bfd-om-c07-025",
+      "front": "Why is lightweight construction dangerous?",
+      "back": "Trusses, engineered I-joists, and OSB decking can fail rapidly, often within minutes of fire exposure."
+    }
+  ]
+}

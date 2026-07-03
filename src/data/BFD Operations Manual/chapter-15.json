@@ -1,0 +1,198 @@
+{
+  "id": "bfd-operations-manual-chapter-15",
+  "title": "Chapter 15 - Water Supply",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 15 - Water Supply",
+  "cards": [
+    {
+      "id": "bfd-om-c15-001",
+      "front": "What is the purpose of the Water Supply guideline?",
+      "back": "The purpose of the Water Supply guideline is to establish an uninterrupted water supply capable of providing sufficient volume and pressure to safely mitigate incidents through pressurized water sources or water shuttle operations."
+    },
+    {
+      "id": "bfd-om-c15-002",
+      "front": "Who is responsible for ensuring an uninterrupted water supply?",
+      "back": "Command is responsible for ensuring that a dedicated, uninterrupted water supply is established early in the incident based on the required fire flows."
+    },
+    {
+      "id": "bfd-om-c15-003",
+      "front": "What should first-due companies consider when approaching a working fire?",
+      "back": "First-due companies approaching the scene with evidence of a working fire should consider laying their own supply line."
+    },
+    {
+      "id": "bfd-om-c15-004",
+      "front": "Why should engine and medic companies identify nearby hydrants?",
+      "back": "All responding engine and medic companies should identify nearby hydrants so that a reliable water supply can be established quickly."
+    },
+    {
+      "id": "bfd-om-c15-005",
+      "front": "How should Command prioritize hydrants?",
+      "back": "Command should direct apparatus to important tactical positions while taking advantage of hydrants closest to the fire area before laying additional supply lines from more distant hydrants."
+    },
+    {
+      "id": "bfd-om-c15-006",
+      "front": "When may Command direct a tank dump operation?",
+      "back": "Command may direct a tank dump operation when additional water is needed to assist fire suppression or maintain fire flow while an uninterrupted water supply is being established."
+    },
+    {
+      "id": "bfd-om-c15-007",
+      "front": "How is a tank dump operation accomplished?",
+      "back": "A tank dump operation is accomplished by having an additional engine connect a 3-inch supply line to the attack engine’s auxiliary 2½-inch intake and discharge its onboard tank water into the attack engine."
+    },
+    {
+      "id": "bfd-om-c15-008",
+      "front": "What is a forward lay?",
+      "back": "A forward lay is the deployment of large-diameter supply line from the hydrant to the scene."
+    },
+    {
+      "id": "bfd-om-c15-009",
+      "front": "What is a reverse lay?",
+      "back": "A reverse lay is the deployment of large-diameter supply line from the scene to the hydrant."
+    },
+    {
+      "id": "bfd-om-c15-010",
+      "front": "What size hose must be used to connect hydrants to apparatus?",
+      "back": "All supply lines used to connect hydrants to apparatus shall consist of 5-inch large-diameter hose."
+    },
+    {
+      "id": "bfd-om-c15-011",
+      "front": "When are forward lays often best suited?",
+      "back": "Forward lay operations are often best suited for narrow or congested streets and known dead-end areas."
+    },
+    {
+      "id": "bfd-om-c15-012",
+      "front": "What must the officer do when performing a forward lay?",
+      "back": "The company officer shall announce the location of the hydrant to Command and other responding units."
+    },
+    {
+      "id": "bfd-om-c15-013",
+      "front": "What should firefighters consider when laying supply lines?",
+      "back": "Supply lines should be laid with awareness of access issues they may create for apparatus and other responding units."
+    },
+    {
+      "id": "bfd-om-c15-014",
+      "front": "How should supply lines be deployed whenever possible?",
+      "back": "Supply lines should be deployed along the hydrant side of the roadway and crossed over at the fire scene only when necessary."
+    },
+    {
+      "id": "bfd-om-c15-015",
+      "front": "What is the maximum speed when laying supply lines?",
+      "back": "The maximum speed when laying supply lines is 10 mph."
+    },
+    {
+      "id": "bfd-om-c15-016",
+      "front": "Why is the 10 mph speed limit important during hose lays?",
+      "back": "The 10 mph limit prevents excessive hose from being left on the roadway and reduces the risk of hose couplings becoming hung up in the hose bed."
+    },
+    {
+      "id": "bfd-om-c15-017",
+      "front": "Where should apparatus avoid obtaining a hydrant connection?",
+      "back": "Apparatus should not connect to hydrants located so close to the fire building that collapse, structural failure, or fire extension could jeopardize the water supply."
+    },
+    {
+      "id": "bfd-om-c15-018",
+      "front": "What is the safe residual pressure for all relay-pumping operations?",
+      "back": "The safe residual pressure for all relay-pumping operations is 10 psi."
+    },
+    {
+      "id": "bfd-om-c15-019",
+      "front": "What should the pump operator do if residual pressure reaches 20 psi?",
+      "back": "The pump operator shall notify Command that the supply engine is approaching its safe operating limits."
+    },
+    {
+      "id": "bfd-om-c15-020",
+      "front": "What is prohibited regarding residual pressure?",
+      "back": "Under no circumstances shall a supply engine be operated below a residual pressure of 10 psi."
+    },
+    {
+      "id": "bfd-om-c15-021",
+      "front": "What are the steps for connecting to a hydrant during relay operations?",
+      "back": "Position the apparatus to avoid kinks, attach a 2½-inch hydrant valve, operate the pump in Volume Mode, contact the receiving unit before charging the hose, begin discharge pressure at 100 psi, and coordinate final discharge pressure with the receiving apparatus."
+    },
+    {
+      "id": "bfd-om-c15-022",
+      "front": "When may a second supply line be added from the hydrant?",
+      "back": "After water supply has been established, a second 5-inch supply line may be connected when additional water volume is needed."
+    },
+    {
+      "id": "bfd-om-c15-023",
+      "front": "When should a hydrant be maximized?",
+      "back": "A hydrant should be maximized when instructed by Command, when residual pressure drops below 30 psi, during defensive operations, or whenever the pump operator determines it is necessary."
+    },
+    {
+      "id": "bfd-om-c15-024",
+      "front": "When should a water shuttle operation be established?",
+      "back": "A water shuttle operation should be established whenever a hydrant is unavailable or not close enough to provide a pressurized water source."
+    },
+    {
+      "id": "bfd-om-c15-025",
+      "front": "When should a defensive strategy be considered during water shuttle operations?",
+      "back": "A defensive strategy should be considered whenever adequate fire flows cannot be established early in the operation."
+    },
+    {
+      "id": "bfd-om-c15-026",
+      "front": "Why is initial placement critical in water shuttle operations?",
+      "back": "Poor setup cannot be easily corrected once operations are underway, making initial placement and tactical decisions critical."
+    },
+    {
+      "id": "bfd-om-c15-027",
+      "front": "Who should manage a water shuttle operation?",
+      "back": "A designated Water Supply Supervisor should manage water shuttle operations."
+    },
+    {
+      "id": "bfd-om-c15-028",
+      "front": "Why should water shuttle operations use a dedicated radio channel?",
+      "back": "A dedicated tactical channel reduces unnecessary traffic and improves coordination between fill sites, dump sites, and shuttling apparatus."
+    },
+    {
+      "id": "bfd-om-c15-029",
+      "front": "What are the three main components of a water shuttle operation?",
+      "back": "The three main components are the Dump Site, Travel Time, and Fill Site."
+    },
+    {
+      "id": "bfd-om-c15-030",
+      "front": "What is a dump site?",
+      "back": "A dump site is an area where one or more portable water tanks are established at or near the fire scene to support drafting operations."
+    },
+    {
+      "id": "bfd-om-c15-031",
+      "front": "How should portable tanks be positioned at a dump site?",
+      "back": "Portable tanks should be positioned to maximize apparatus access to both the dump site and the fire scene."
+    },
+    {
+      "id": "bfd-om-c15-032",
+      "front": "What responsibility do drafting apparatus have at the dump site?",
+      "back": "Apparatus assigned to draft from portable tanks must maintain uninterrupted water supply to the attack engine."
+    },
+    {
+      "id": "bfd-om-c15-033",
+      "front": "What is travel time in a water shuttle operation?",
+      "back": "Travel time is the total time required for apparatus to shuttle between the dump site and fill site, including the return trip."
+    },
+    {
+      "id": "bfd-om-c15-034",
+      "front": "Why is travel time important?",
+      "back": "Travel time is often the most significant factor in achieving adequate fire flows."
+    },
+    {
+      "id": "bfd-om-c15-035",
+      "front": "What may be required when travel times increase?",
+      "back": "Longer travel times may require additional apparatus in the shuttle rotation to maintain the necessary fire flow."
+    },
+    {
+      "id": "bfd-om-c15-036",
+      "front": "What is a fill site?",
+      "back": "A fill site is the location away from the fire scene where water is obtained."
+    },
+    {
+      "id": "bfd-om-c15-037",
+      "front": "How does fill site location affect achievable fire flows?",
+      "back": "The closer the fill site is to the dump site, the higher the achievable fire flows."
+    },
+    {
+      "id": "bfd-om-c15-038",
+      "front": "What is the priority order for selecting fill sites?",
+      "back": "Fill sites should be prioritized as hydrants near the scene, well pumping stations near the scene, and drafting locations such as ponds, rivers, or lakes."
+    }
+  ]
+}

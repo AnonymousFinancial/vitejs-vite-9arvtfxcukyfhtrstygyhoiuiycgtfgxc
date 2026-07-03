@@ -1,0 +1,163 @@
+{
+  "id": "bfd-operations-manual-chapter-16",
+  "title": "Chapter 16 - Apparatus Placement",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 16 - Apparatus Placement",
+  "cards": [
+    {
+      "id": "bfd-om-c16-001",
+      "front": "What is the purpose of the Apparatus Placement guideline?",
+      "back": "The purpose of the Apparatus Placement guideline is to establish proper procedures for placing apparatus at emergency scenes to ensure organized operations, minimize congestion, maximize apparatus capabilities, improve safety, and enhance incident effectiveness."
+    },
+    {
+      "id": "bfd-om-c16-002",
+      "front": "What should regulate apparatus placement on an emergency scene?",
+      "back": "Apparatus function should regulate apparatus placement because poor placement can limit or eliminate the functions a unit is capable of performing."
+    },
+    {
+      "id": "bfd-om-c16-003",
+      "front": "What factors should influence apparatus placement?",
+      "back": "Apparatus placement should reflect the intended function of the apparatus, staging procedures in effect, direct orders from Command, and conscious decisions based on existing or predictable conditions."
+    },
+    {
+      "id": "bfd-om-c16-004",
+      "front": "When does effective apparatus placement begin?",
+      "back": "Effective apparatus placement begins with the arrival of the first units on the scene."
+    },
+    {
+      "id": "bfd-om-c16-005",
+      "front": "What should the placement of initial arriving units be based on?",
+      "back": "The placement of the initial arriving engine, truck, medic, and Command vehicle should be based on the size-up and overall incident conditions."
+    },
+    {
+      "id": "bfd-om-c16-006",
+      "front": "What are the three primary goals for first-arriving units regarding placement?",
+      "back": "First-arriving units should position for maximum operational advantage, leave room for expansion of the initial plan, and avoid bumper-to-bumper placement that restricts access."
+    },
+    {
+      "id": "bfd-om-c16-007",
+      "front": "How should later-arriving units operate before receiving an assignment?",
+      "back": "Later-arriving units should stage at least one block short of the incident and remain uncommitted until ordered by Command."
+    },
+    {
+      "id": "bfd-om-c16-008",
+      "front": "How are additional alarm companies staged during large incidents?",
+      "back": "Additional alarm companies should be staged in accordance with Level II Staging procedures."
+    },
+    {
+      "id": "bfd-om-c16-009",
+      "front": "Where should the Command Post be located?",
+      "back": "The Command Post should be positioned to provide maximum visibility of the incident scene, surrounding area, and the overall effect of operating companies."
+    },
+    {
+      "id": "bfd-om-c16-010",
+      "front": "What additional considerations apply to Command Post placement?",
+      "back": "The Command Post should be easy for incoming units to identify and should not restrict apparatus movement or interfere with tactical operations."
+    },
+    {
+      "id": "bfd-om-c16-011",
+      "front": "Where should the first-arriving engine generally be positioned?",
+      "back": "The first-arriving engine should generally proceed across the front of the structure and spot on the far side whenever conditions allow."
+    },
+    {
+      "id": "bfd-om-c16-012",
+      "front": "Why is spotting the first engine on the far side beneficial?",
+      "back": "This placement provides visibility of three sides of the structure and preserves the front of the building for aerial apparatus placement."
+    },
+    {
+      "id": "bfd-om-c16-013",
+      "front": "What must engine companies consider when positioning apparatus?",
+      "back": "Engine companies must always consider the placement needs of aerial apparatus."
+    },
+    {
+      "id": "bfd-om-c16-014",
+      "front": "What should engine companies avoid when positioning?",
+      "back": "Engine companies should avoid blocking prime aerial spots and should leave sufficient room for aerial operations."
+    },
+    {
+      "id": "bfd-om-c16-015",
+      "front": "How close should engines be positioned to the structure?",
+      "back": "Engines should be positioned as close to the structure as safely possible to facilitate rapid water application."
+    },
+    {
+      "id": "bfd-om-c16-016",
+      "front": "How should apparatus not assigned a tactical position be handled?",
+      "back": "Units whose apparatus will not be used in a tactical position should be staged out of the way or positioned as directed by Command."
+    },
+    {
+      "id": "bfd-om-c16-017",
+      "front": "How should aerial apparatus be positioned during offensive operations?",
+      "back": "Aerial apparatus should be positioned to maximize reach, scrub area, operational angles, and flexibility for changing conditions."
+    },
+    {
+      "id": "bfd-om-c16-018",
+      "front": "Where should apparatus be positioned during defensive operations?",
+      "back": "Apparatus should be positioned outside potential collapse zones whenever possible."
+    },
+    {
+      "id": "bfd-om-c16-019",
+      "front": "What is the minimum collapse-zone distance for masonry or wood-frame structures?",
+      "back": "Apparatus should be positioned one to one-and-one-half times the height of the structure, with a minimum distance of 30 feet."
+    },
+    {
+      "id": "bfd-om-c16-020",
+      "front": "What collapse-zone distance should be used for tilt-wall structures?",
+      "back": "Apparatus should be positioned at least one-and-one-half times the height of the wall away from tilt-wall structures."
+    },
+    {
+      "id": "bfd-om-c16-021",
+      "front": "Where should aerial apparatus be positioned during defensive operations?",
+      "back": "Aerial apparatus should be positioned at corners of the structure to maximize scrub area, reach, and water application."
+    },
+    {
+      "id": "bfd-om-c16-022",
+      "front": "How should engines be positioned during defensive operations?",
+      "back": "Engines should be positioned to allow the use of apparatus-mounted or ground master streams."
+    },
+    {
+      "id": "bfd-om-c16-023",
+      "front": "What should defensive engine placement take advantage of?",
+      "back": "Defensive engine placement should take advantage of horizontal openings to achieve effective interior water application from exterior positions."
+    },
+    {
+      "id": "bfd-om-c16-024",
+      "front": "How should medic units be positioned?",
+      "back": "Medic units should be positioned to provide effective access for patient treatment and firefighter support while avoiding interference with operations."
+    },
+    {
+      "id": "bfd-om-c16-025",
+      "front": "Why must medic units maintain rapid egress capability?",
+      "back": "Medic units must be able to leave the scene quickly at any time for patient transport."
+    },
+    {
+      "id": "bfd-om-c16-026",
+      "front": "What overhead hazards must apparatus operators consider?",
+      "back": "Apparatus operators must remain alert for power lines, trees, signs, and building features when positioning apparatus."
+    },
+    {
+      "id": "bfd-om-c16-027",
+      "front": "What access lane should be maintained whenever possible?",
+      "back": "An access lane should be maintained down the center of the street to allow late-arriving units to reach assignments."
+    },
+    {
+      "id": "bfd-om-c16-028",
+      "front": "When may a street be blocked by apparatus?",
+      "back": "A street may be blocked when necessary to protect personnel operating on the scene because safety takes precedence."
+    },
+    {
+      "id": "bfd-om-c16-029",
+      "front": "How should firefighters view apparatus during fireground operations?",
+      "back": "Apparatus should be viewed as an expensive exposure that must be protected from fire spread and collapse hazards."
+    },
+    {
+      "id": "bfd-om-c16-030",
+      "front": "What should be considered when protecting apparatus from exposure?",
+      "back": "Placement should account for the extent and location of the fire, potential fire spread, and building collapse hazards."
+    },
+    {
+      "id": "bfd-om-c16-031",
+      "front": "What positioning should be avoided whenever possible?",
+      "back": "Apparatus should not be positioned in locations where it cannot be quickly repositioned, especially where there is only one way in or out."
+    }
+  ]
+}

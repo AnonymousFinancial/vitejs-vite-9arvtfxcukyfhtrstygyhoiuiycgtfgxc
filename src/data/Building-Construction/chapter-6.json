@@ -1,0 +1,348 @@
+{
+  "id": "building-construction-chapter-6",
+  "title": "Chapter 6",
+  "bookTitle": "Building Construction",
+  "chapterTitle": "Chapter 6 – Foundations",
+  "cards": [
+    {
+      "id": "building-construction-chapter-6-card-1",
+      "front": "What factors affect soil assessment for foundations?",
+      "back": "The water table and frost line."
+    },
+    {
+      "id": "building-construction-chapter-6-card-2",
+      "front": "What are two strategies used to assess soil?",
+      "back": "Test pits and test borings."
+    },
+    {
+      "id": "building-construction-chapter-6-card-3",
+      "front": "How deep may test pits be?",
+      "back": "Up to eight feet (2.5 m) deep."
+    },
+    {
+      "id": "building-construction-chapter-6-card-4",
+      "front": "What does a test pit allow engineers to observe?",
+      "back": "Soil strata (layers)."
+    },
+    {
+      "id": "building-construction-chapter-6-card-5",
+      "front": "What additional information may be determined from a test pit depending on depth?",
+      "back": "The level of the water table."
+    },
+    {
+      "id": "building-construction-chapter-6-card-6",
+      "front": "When are test borings used?",
+      "back": "When a test pit may not reach deep enough."
+    },
+    {
+      "id": "building-construction-chapter-6-card-7",
+      "front": "What can a test boring provide information about?",
+      "back": "The bearing capacity of soil."
+    },
+    {
+      "id": "building-construction-chapter-6-card-8",
+      "front": "What tools are used to perform a test boring?",
+      "back": "A small-bore tube and a driving hammer."
+    },
+    {
+      "id": "building-construction-chapter-6-card-9",
+      "front": "What does the number of hammer impacts in a test boring indicate?",
+      "back": "Soil strata information."
+    },
+    {
+      "id": "building-construction-chapter-6-card-10",
+      "front": "What additional information can soil samples from test borings provide?",
+      "back": "Water table and soil sample information."
+    },
+    {
+      "id": "building-construction-chapter-6-card-11",
+      "front": "Why are several test borings usually taken across a site?",
+      "back": "To provide an overview of the site conditions."
+    },
+    {
+      "id": "building-construction-chapter-6-card-12",
+      "front": "Why are grade beams used with deep foundations?",
+      "back": "To help support and distribute the load of a building."
+    },
+    {
+      "id": "building-construction-chapter-6-card-13",
+      "front": "How do piles support a load?",
+      "back": "By transferring the load either through friction with the surrounding soil or through friction with rock or another stable soil layer."
+    },
+    {
+      "id": "building-construction-chapter-6-card-14",
+      "front": "What materials are piles commonly constructed from?",
+      "back": "Wood, steel, and precast concrete."
+    },
+    {
+      "id": "building-construction-chapter-6-card-15",
+      "front": "How are drilled piers constructed?",
+      "back": "By drilling a hole from the top of the foundation to rock or soil capable of supporting the foundation."
+    },
+    {
+      "id": "building-construction-chapter-6-card-16",
+      "front": "What is used to keep a drilled pier hole from collapsing during drilling?",
+      "back": "A casing."
+    },
+    {
+      "id": "building-construction-chapter-6-card-17",
+      "front": "What is done after a drilled pier hole is completed?",
+      "back": "Reinforcement is inserted and the pier is filled with concrete."
+    },
+    {
+      "id": "building-construction-chapter-6-card-18",
+      "front": "What are large drilled piers typically called?",
+      "back": "Caissons."
+    },
+    {
+      "id": "building-construction-chapter-6-card-19",
+      "front": "What is the typical diameter range for caissons?",
+      "back": "Approximately 24 inches (610 mm) or greater."
+    },
+    {
+      "id": "building-construction-chapter-6-card-20",
+      "front": "What are smaller drilled piers called?",
+      "back": "Mini-piles or micro-piles."
+    },
+    {
+      "id": "building-construction-chapter-6-card-21",
+      "front": "What is the typical diameter range for mini-piles or micro-piles?",
+      "back": "Approximately 8–18 inches (203–457 mm)."
+    },
+    {
+      "id": "building-construction-chapter-6-card-22",
+      "front": "How are caissons commonly used in construction?",
+      "back": "With a single pier per column."
+    },
+    {
+      "id": "building-construction-chapter-6-card-23",
+      "front": "How are mini-piles commonly used in construction?",
+      "back": "In groups similar to driven piles."
+    },
+    {
+      "id": "building-construction-chapter-6-card-24",
+      "front": "What are grade beams?",
+      "back": "Concrete beams that span between individual deep foundation elements."
+    },
+    {
+      "id": "building-construction-chapter-6-card-25",
+      "front": "What is the first purpose of grade beams?",
+      "back": "To support the foundation system by tying the individual foundation elements together."
+    },
+    {
+      "id": "building-construction-chapter-6-card-26",
+      "front": "What is the second purpose of grade beams?",
+      "back": "To support loads directly from the ground floor."
+    },
+    {
+      "id": "building-construction-chapter-6-card-27",
+      "front": "How do grade beams help reduce differential settlement?",
+      "back": "By ensuring the entire structure is supported on a deep foundation."
+    },
+    {
+      "id": "building-construction-chapter-6-card-28",
+      "front": "What materials are most commonly used for foundation walls?",
+      "back": "Concrete and mortar or concrete block secured with mortar."
+    },
+    {
+      "id": "building-construction-chapter-6-card-29",
+      "front": "Why are concrete and mortared masonry commonly used for foundation walls?",
+      "back": "Because they are durable against hazards associated with long-term exposure, including moisture and insects."
+    },
+    {
+      "id": "building-construction-chapter-6-card-30",
+      "front": "What is settlement of foundations?",
+      "back": "The sinking or shifting of a building as it settles into the ground."
+    },
+    {
+      "id": "building-construction-chapter-6-card-31",
+      "front": "What are the two common categories of settlement?",
+      "back": "Uniform settlement and differential settlement."
+    },
+    {
+      "id": "building-construction-chapter-6-card-32",
+      "front": "When does uniform settlement occur?",
+      "back": "When the building settles equally across its entire foundation."
+    },
+    {
+      "id": "building-construction-chapter-6-card-33",
+      "front": "When does differential settlement occur?",
+      "back": "When the foundation settles unequally or at a different rate than another portion of the structure."
+    },
+    {
+      "id": "building-construction-chapter-6-card-34",
+      "front": "What can differential settlement cause?",
+      "back": "Structural member stress or collapse of a structure."
+    },
+    {
+      "id": "building-construction-chapter-6-card-35",
+      "front": "What is a major cause of differential settlement?",
+      "back": "Soils of differing composition."
+    },
+    {
+      "id": "building-construction-chapter-6-card-36",
+      "front": "What are some factors that can lead to excessive building settlement?",
+      "back": "Soil with nonuniform conditions, increased load on a foundation, and construction practices."
+    },
+    {
+      "id": "building-construction-chapter-6-card-37",
+      "front": "What construction practices can contribute to settlement problems?",
+      "back": "Footings of different sizes, footings placed at different elevations, and unequal loads on footings."
+    },
+    {
+      "id": "building-construction-chapter-6-card-38",
+      "front": "What does shoring refer to?",
+      "back": "Temporary supports."
+    },
+    {
+      "id": "building-construction-chapter-6-card-39",
+      "front": "What does underpinning refer to?",
+      "back": "Permanent supports."
+    },
+    {
+      "id": "building-construction-chapter-6-card-40",
+      "front": "Why may underpinning an existing foundation be necessary?",
+      "back": "Because of excessive settlement over time."
+    },
+    {
+      "id": "building-construction-chapter-6-card-41",
+      "front": "Why can placement of shoring and underpinning components be dangerous?",
+      "back": "Because it often occurs in confined spaces and unstable conditions."
+    },
+    {
+      "id": "building-construction-chapter-6-card-42",
+      "front": "Why are shoring and underpinning operations sometimes completed with small tools instead of excavation equipment?",
+      "back": "Because they may occur in limited spaces."
+    },
+    {
+      "id": "building-construction-chapter-6-card-43",
+      "front": "What type of rescue operation may occur if a collapse happens during shoring or underpinning work?",
+      "back": "A trench rescue operation."
+    },
+    {
+      "id": "building-construction-chapter-6-card-44",
+      "front": "What do trench rescue operations require?",
+      "back": "Significant caution and coordination."
+    },
+    {
+      "id": "building-construction-chapter-6-card-45",
+      "front": "What are some common shallow foundation systems?",
+      "back": "Spread footings, slab-on-grade foundations, and mat foundations."
+    },
+    {
+      "id": "building-construction-chapter-6-card-46",
+      "front": "What are two methods of constructing deep foundation systems?",
+      "back": "Driven piles and drilled piers."
+    },
+    {
+      "id": "building-construction-chapter-6-card-47",
+      "front": "What are two types of foundation walls?",
+      "back": "Concrete and mortared masonry walls, and wood foundation walls."
+    },
+    {
+      "id": "building-construction-chapter-6-card-48",
+      "front": "What are symptoms of building settlement?",
+      "back": "Cracks in walls or foundations, uneven floors, sticking doors or windows, and structural movement."
+    },
+    {
+      "id": "building-construction-chapter-6-card-49",
+      "front": "What is a column footing?",
+      "back": "A square pad of concrete that supports a column."
+    },
+    {
+      "id": "building-construction-chapter-6-card-50",
+      "front": "What is expanded polystyrene (EPS)?",
+      "back": "A closed-cell foam used for growing medium or building insulation."
+    },
+    {
+      "id": "building-construction-chapter-6-card-51",
+      "front": "What are some properties of expanded polystyrene (EPS)?",
+      "back": "Rigidity, low weight, and formability."
+    },
+    {
+      "id": "building-construction-chapter-6-card-52",
+      "front": "What is a frost line?",
+      "back": "The common depth at which ground water in soil will freeze."
+    },
+    {
+      "id": "building-construction-chapter-6-card-53",
+      "front": "What is heaving?",
+      "back": "Upward deformation of a building’s structural elements."
+    },
+    {
+      "id": "building-construction-chapter-6-card-54",
+      "front": "What is insulating concrete form (ICF) construction?",
+      "back": "Construction using hollow foam blocks with predetermined sizes and shapes that are filled with concrete to form structural supports."
+    },
+    {
+      "id": "building-construction-chapter-6-card-55",
+      "front": "What is lateral displacement?",
+      "back": "Sideways deformation of a building’s structural elements."
+    },
+    {
+      "id": "building-construction-chapter-6-card-56",
+      "front": "What is masonry?",
+      "back": "Bricks, blocks, stones, and unreinforced or reinforced concrete products."
+    },
+    {
+      "id": "building-construction-chapter-6-card-57",
+      "front": "What is a mat slab foundation?",
+      "back": "A thick slab beneath the entire area of a building that is thicker and more reinforced than a simple slab-on-grade foundation."
+    },
+    {
+      "id": "building-construction-chapter-6-card-58",
+      "front": "What is mortar?",
+      "back": "A cement-like liquid material that hardens and bonds individual masonry units into a solid mass."
+    },
+    {
+      "id": "building-construction-chapter-6-card-59",
+      "front": "What is a footing?",
+      "back": "The part of a building in contact with the bearing soil."
+    },
+    {
+      "id": "building-construction-chapter-6-card-60",
+      "front": "How do footings compare in size to columns or foundation walls?",
+      "back": "Footings are thicker and often embedded below the surface of the soil."
+    },
+    {
+      "id": "building-construction-chapter-6-card-61",
+      "front": "What is a foundation wall?",
+      "back": "A vertical element of a foundation resting on the foundation footings."
+    },
+    {
+      "id": "building-construction-chapter-6-card-62",
+      "front": "What materials are foundation walls commonly constructed from?",
+      "back": "Poured concrete or masonry elements such as block, brick, or stone."
+    },
+    {
+      "id": "building-construction-chapter-6-card-63",
+      "front": "What is settlement?",
+      "back": "Downward deformation of a building’s structural elements."
+    },
+    {
+      "id": "building-construction-chapter-6-card-64",
+      "front": "What are examples of individual supports used in shoring?",
+      "back": "Shores, cross braces, and struts."
+    },
+    {
+      "id": "building-construction-chapter-6-card-65",
+      "front": "What are soil properties?",
+      "back": "Physical qualities of the materials at the surface of the earth."
+    },
+    {
+      "id": "building-construction-chapter-6-card-66",
+      "front": "What factors influence soil properties?",
+      "back": "Texture, structure, density, porosity, and consistency."
+    },
+    {
+      "id": "building-construction-chapter-6-card-67",
+      "front": "What is a wall footing?",
+      "back": "A type of shallow foundation with a wide, thick area used to distribute the weight of a wall onto the bearing soil."
+    },
+    {
+      "id": "building-construction-chapter-6-card-68",
+      "front": "What is the water table?",
+      "back": "The highest level of ground water saturation of subsurface materials."
+    }
+  ]
+}

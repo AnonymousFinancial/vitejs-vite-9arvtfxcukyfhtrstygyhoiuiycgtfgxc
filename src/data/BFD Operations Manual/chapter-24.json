@@ -1,0 +1,133 @@
+{
+  "id": "bfd-operations-manual-chapter-24",
+  "title": "Chapter 24 - Emergency Traffic / Emergency Alert Tones",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 24 - Emergency Traffic / Emergency Alert Tones",
+  "cards": [
+    {
+      "id": "bfd-om-chapter-24-001",
+      "front": "What is the purpose of the Emergency Traffic / Emergency Alert Tones guideline?",
+      "back": "The purpose of the guideline is to establish a structured system for the rapid and effective notification of personnel on the fireground during emergencies requiring search, rescue, evacuation, or other critical actions."
+    },
+    {
+      "id": "bfd-om-chapter-24-002",
+      "front": "What types of incidents may require Emergency Traffic?",
+      "back": "Structural collapse, explosion, backdraft, a missing or trapped firefighter, strategic shifts, or other special hazards may require Emergency Traffic."
+    },
+    {
+      "id": "bfd-om-chapter-24-003",
+      "front": "What is the primary objective of Emergency Traffic procedures?",
+      "back": "The primary objective is safeguarding all individuals operating on the fireground."
+    },
+    {
+      "id": "bfd-om-chapter-24-004",
+      "front": "What is the purpose of an Emergency Traffic message?",
+      "back": "An Emergency Traffic message provides immediate notification to all personnel operating on the fireground about a significant hazard or emergency condition."
+    },
+    {
+      "id": "bfd-om-chapter-24-005",
+      "front": "When should Emergency Traffic be used?",
+      "back": "Emergency Traffic should only be used for true emergencies."
+    },
+    {
+      "id": "bfd-om-chapter-24-006",
+      "front": "Why should Emergency Traffic not be overused?",
+      "back": "Improper or excessive use can diminish its effectiveness and negatively impact operations."
+    },
+    {
+      "id": "bfd-om-chapter-24-007",
+      "front": "Who is the only person authorized to initiate an Emergency Traffic message?",
+      "back": "The Incident Commander is the only person authorized to initiate an Emergency Traffic message."
+    },
+    {
+      "id": "bfd-om-chapter-24-008",
+      "front": "What communication priority does Emergency Traffic receive?",
+      "back": "Emergency Traffic receives the highest communications priority."
+    },
+    {
+      "id": "bfd-om-chapter-24-009",
+      "front": "What radio discipline is required during Emergency Traffic?",
+      "back": "All units operating at the incident must maintain radio discipline until Command clears the Emergency Traffic."
+    },
+    {
+      "id": "bfd-om-chapter-24-010",
+      "front": "How does Command request Emergency Traffic?",
+      "back": "Command requests Emergency Traffic through Dispatch."
+    },
+    {
+      "id": "bfd-om-chapter-24-011",
+      "front": "What is Dispatch's first responsibility after receiving an Emergency Traffic request?",
+      "back": "Dispatch acknowledges the request."
+    },
+    {
+      "id": "bfd-om-chapter-24-012",
+      "front": "What does Dispatch do after acknowledging the Emergency Traffic request?",
+      "back": "Dispatch sounds the Emergency Alert Tones for ten seconds."
+    },
+    {
+      "id": "bfd-om-chapter-24-013",
+      "front": "How long are Emergency Alert Tones transmitted?",
+      "back": "Emergency Alert Tones are transmitted for ten seconds."
+    },
+    {
+      "id": "bfd-om-chapter-24-014",
+      "front": "What must Dispatch tell Command after the tones have been transmitted?",
+      "back": "Dispatch advises Command when Emergency Traffic is clear to be transmitted."
+    },
+    {
+      "id": "bfd-om-chapter-24-015",
+      "front": "What must all units operating on the incident do after Emergency Traffic is transmitted?",
+      "back": "They must acknowledge receipt of the Emergency Traffic message."
+    },
+    {
+      "id": "bfd-om-chapter-24-016",
+      "front": "What example hazard is used in the guideline's Emergency Traffic example?",
+      "back": "A power line that has fallen on a fence."
+    },
+    {
+      "id": "bfd-om-chapter-24-017",
+      "front": "What should Command do once the condition causing Emergency Traffic has been mitigated?",
+      "back": "Command should clear the Emergency Traffic with a brief status update."
+    },
+    {
+      "id": "bfd-om-chapter-24-018",
+      "front": "What information should be included when clearing Emergency Traffic?",
+      "back": "A brief update on the situation, current strategy, and instructions for returning to routine radio traffic."
+    },
+    {
+      "id": "bfd-om-chapter-24-019",
+      "front": "In the example provided, what strategy remained in place after Emergency Traffic was cleared?",
+      "back": "The offensive strategy remained in place."
+    },
+    {
+      "id": "bfd-om-chapter-24-020",
+      "front": "What are Emergency Alert Tones?",
+      "back": "Emergency Alert Tones are automated tones transmitted over the designated tactical channel to ensure they are heard by all personnel on the incident scene."
+    },
+    {
+      "id": "bfd-om-chapter-24-021",
+      "front": "Why are Emergency Alert Tones used?",
+      "back": "They are used to gain the attention of all personnel before transmitting critical emergency information."
+    },
+    {
+      "id": "bfd-om-chapter-24-022",
+      "front": "Who transmits the Emergency Alert Tones?",
+      "back": "Dispatch transmits the Emergency Alert Tones."
+    },
+    {
+      "id": "bfd-om-chapter-24-023",
+      "front": "On what channel are Emergency Alert Tones transmitted?",
+      "back": "They are transmitted over the designated tactical channel."
+    },
+    {
+      "id": "bfd-om-chapter-24-024",
+      "front": "What is the relationship between Emergency Traffic and Emergency Alert Tones?",
+      "back": "Emergency Alert Tones are sounded immediately before the Emergency Traffic message is transmitted."
+    },
+    {
+      "id": "bfd-om-chapter-24-025",
+      "front": "What is the overall goal of Emergency Alert Tones and Emergency Traffic procedures?",
+      "back": "The overall goal is to quickly notify personnel of hazards, improve coordination, and enhance firefighter safety during critical incidents."
+    }
+  ]
+}

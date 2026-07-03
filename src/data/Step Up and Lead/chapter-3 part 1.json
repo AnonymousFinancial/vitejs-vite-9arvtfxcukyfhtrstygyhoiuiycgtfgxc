@@ -1,0 +1,758 @@
+{
+  "id": "step-up-and-lead-chapter-3-part-1",
+  "title": "Chapter 3 - Leadership Skills (Part 1)",
+  "bookTitle": "Step Up and Lead",
+  "chapterTitle": "Chapter 3 - Leadership Skills (Part 1)",
+  "cards": [
+    {
+      "id": "sul-c3p1-001",
+      "front": "What largely determines a leader's effectiveness?",
+      "back": "His or her ability to motivate others."
+    },
+    {
+      "id": "sul-c3p1-002",
+      "front": "Why do some leaders have respect while others do not?",
+      "back": "The respected leader has skills with and respect for people."
+    },
+    {
+      "id": "sul-c3p1-003",
+      "front": "What does showing effort as a leader cause?",
+      "back": "People take notice and things begin to change for the better."
+    },
+    {
+      "id": "sul-c3p1-004",
+      "front": "What does Chapter 3 focus on?",
+      "back": "The skills a fire service leader must possess."
+    },
+    {
+      "id": "sul-c3p1-005",
+      "front": "What are the three things everybody has?",
+      "back": "Talents, skills, and abilities."
+    },
+    {
+      "id": "sul-c3p1-006",
+      "front": "What mistake do many leaders make regarding team members?",
+      "back": "Failing to learn what people around them are good at."
+    },
+    {
+      "id": "sul-c3p1-007",
+      "front": "What do smart leaders seek out?",
+      "back": "Smarter and more talented people."
+    },
+    {
+      "id": "sul-c3p1-008",
+      "front": "How do positional leaders often react to talented people?",
+      "back": "They feel threatened and may sabotage others."
+    },
+    {
+      "id": "sul-c3p1-009",
+      "front": "What should leaders do instead of taking credit?",
+      "back": "Utilize the talents of their team."
+    },
+    {
+      "id": "sul-c3p1-010",
+      "front": "Why should leaders match people to their strengths?",
+      "back": "People have unique talents and skill sets."
+    },
+    {
+      "id": "sul-c3p1-011",
+      "front": "What is a true leader's role regarding team talents?",
+      "back": "Know the talents of team members and utilize them."
+    },
+    {
+      "id": "sul-c3p1-012",
+      "front": "What do engine and ladder company duties require?",
+      "back": "Different talents, skills, and abilities."
+    },
+    {
+      "id": "sul-c3p1-013",
+      "front": "What should leaders identify in team members?",
+      "back": "Their gifts, strengths, and weaknesses."
+    },
+    {
+      "id": "sul-c3p1-014",
+      "front": "What does the Fireproof Tip say about superior team members?",
+      "back": "Strong leaders surround themselves with people who are superior in some ways."
+    },
+    {
+      "id": "sul-c3p1-015",
+      "front": "What is delegation one of the most important aspects of?",
+      "back": "Time management."
+    },
+    {
+      "id": "sul-c3p1-016",
+      "front": "Why is delegation necessary?",
+      "back": "No leader can effectively do everything alone."
+    },
+    {
+      "id": "sul-c3p1-017",
+      "front": "What happens when tasks are divided?",
+      "back": "Chances of success multiply."
+    },
+    {
+      "id": "sul-c3p1-018",
+      "front": "What happens when leaders fail to delegate?",
+      "back": "They fail to adequately develop their team."
+    },
+    {
+      "id": "sul-c3p1-019",
+      "front": "What does effective delegation prevent?",
+      "back": "Burnout and excessive responsibility on one person."
+    },
+    {
+      "id": "sul-c3p1-020",
+      "front": "What should delegation demonstrate to team members?",
+      "back": "Faith and confidence in them."
+    },
+    {
+      "id": "sul-c3p1-021",
+      "front": "When delegating, what should leaders provide?",
+      "back": "Authority necessary to complete the task."
+    },
+    {
+      "id": "sul-c3p1-022",
+      "front": "What should leaders avoid after delegating?",
+      "back": "Constantly looking over shoulders and micromanaging."
+    },
+    {
+      "id": "sul-c3p1-023",
+      "front": "What is delegation NOT?",
+      "back": "Passing the buck."
+    },
+    {
+      "id": "sul-c3p1-024",
+      "front": "What is Step 1 of delegation?",
+      "back": "Establish and maintain an environment favorable to delegating."
+    },
+    {
+      "id": "sul-c3p1-025",
+      "front": "What begins a favorable delegation environment?",
+      "back": "Creating team spirit."
+    },
+    {
+      "id": "sul-c3p1-026",
+      "front": "Before delegating, what must a leader understand?",
+      "back": "The task, resources, and timeline."
+    },
+    {
+      "id": "sul-c3p1-027",
+      "front": "Does delegating remove responsibility from the leader?",
+      "back": "No, the leader remains responsible."
+    },
+    {
+      "id": "sul-c3p1-028",
+      "front": "What is Step 2 of delegation?",
+      "back": "Select the right person for the job."
+    },
+    {
+      "id": "sul-c3p1-029",
+      "front": "What skills helped one chief choose delegates?",
+      "back": "Learning firefighters' backgrounds and abilities."
+    },
+    {
+      "id": "sul-c3p1-030",
+      "front": "What should be considered when selecting a delegate?",
+      "back": "Talent, skills, ability, knowledge, enthusiasm, and time."
+    },
+    {
+      "id": "sul-c3p1-031",
+      "front": "Question: Who is best equipped to handle this job?",
+      "back": "A delegation selection question."
+    },
+    {
+      "id": "sul-c3p1-032",
+      "front": "Question: Who accepts challenges and rises to the occasion?",
+      "back": "A delegation selection question."
+    },
+    {
+      "id": "sul-c3p1-033",
+      "front": "Question: Does the task require previous experience?",
+      "back": "A delegation selection question."
+    },
+    {
+      "id": "sul-c3p1-034",
+      "front": "Question: Who would learn the most from the responsibility?",
+      "back": "A delegation selection question."
+    },
+    {
+      "id": "sul-c3p1-035",
+      "front": "Question: Who can I trust to do the job?",
+      "back": "A delegation selection question."
+    },
+    {
+      "id": "sul-c3p1-036",
+      "front": "What is Step 3 of delegation?",
+      "back": "Assure the person understands the assignment."
+    },
+    {
+      "id": "sul-c3p1-037",
+      "front": "What should delegates be encouraged to do?",
+      "back": "Ask questions."
+    },
+    {
+      "id": "sul-c3p1-038",
+      "front": "Why should authority levels be explained?",
+      "back": "To eliminate confusion."
+    },
+    {
+      "id": "sul-c3p1-039",
+      "front": "What should the delegate clearly understand?",
+      "back": "The desired outcome and expectations."
+    },
+    {
+      "id": "sul-c3p1-040",
+      "front": "What is Step 4 of delegation?",
+      "back": "Keep an open-door policy."
+    },
+    {
+      "id": "sul-c3p1-041",
+      "front": "What should communication lines remain?",
+      "back": "Open."
+    },
+    {
+      "id": "sul-c3p1-042",
+      "front": "What should occur on long projects?",
+      "back": "Regular progress meetings."
+    },
+    {
+      "id": "sul-c3p1-043",
+      "front": "What is the main focus of follow-up meetings?",
+      "back": "Progress, obstacles, and future actions."
+    },
+    {
+      "id": "sul-c3p1-044",
+      "front": "What is Step 5 of delegation?",
+      "back": "Accept and deal with consequences if expectations are not met."
+    },
+    {
+      "id": "sul-c3p1-045",
+      "front": "What should leaders do when honest mistakes occur?",
+      "back": "Provide guidance and support."
+    },
+    {
+      "id": "sul-c3p1-046",
+      "front": "What does giving someone the benefit of the doubt require?",
+      "back": "Trust in the person delegated."
+    },
+    {
+      "id": "sul-c3p1-047",
+      "front": "What is Step 6 of delegation?",
+      "back": "Always reward performance."
+    },
+    {
+      "id": "sul-c3p1-048",
+      "front": "Why is recognition important?",
+      "back": "People appreciate appreciation."
+    },
+    {
+      "id": "sul-c3p1-049",
+      "front": "What increases team morale?",
+      "back": "Sincere recognition."
+    },
+    {
+      "id": "sul-c3p1-050",
+      "front": "What should leaders avoid when rewarding high performers?",
+      "back": "Overloading them with all the work."
+    },
+    {
+      "id": "sul-c3p1-051",
+      "front": "What is the purpose of delegation?",
+      "back": "Team success and development."
+    },
+    {
+      "id": "sul-c3p1-052",
+      "front": "What is the 3U Method used for?",
+      "back": "Dealing with subordinate problems."
+    },
+    {
+      "id": "sul-c3p1-053",
+      "front": "Why should problems be addressed quickly?",
+      "back": "To prevent them from becoming major issues."
+    },
+    {
+      "id": "sul-c3p1-054",
+      "front": "What is a subordinate?",
+      "back": "Someone lower in rank or subject to authority."
+    },
+    {
+      "id": "sul-c3p1-055",
+      "front": "What is insubordinate?",
+      "back": "Disobedient to authority."
+    },
+    {
+      "id": "sul-c3p1-056",
+      "front": "What is the purpose of a subordinate interview?",
+      "back": "Fact-finding and problem resolution."
+    },
+    {
+      "id": "sul-c3p1-057",
+      "front": "Step 1 of subordinate interview?",
+      "back": "Gather facts."
+    },
+    {
+      "id": "sul-c3p1-058",
+      "front": "Step 2 of subordinate interview?",
+      "back": "Get it in writing."
+    },
+    {
+      "id": "sul-c3p1-059",
+      "front": "Step 3 of subordinate interview?",
+      "back": "Schedule a meeting."
+    },
+    {
+      "id": "sul-c3p1-060",
+      "front": "Step 4 of subordinate interview?",
+      "back": "Conduct the meeting."
+    },
+    {
+      "id": "sul-c3p1-061",
+      "front": "Step 5 of subordinate interview?",
+      "back": "Get the individual's side of the story."
+    },
+    {
+      "id": "sul-c3p1-062",
+      "front": "Step 6 of subordinate interview?",
+      "back": "Look for an underlying problem."
+    },
+    {
+      "id": "sul-c3p1-063",
+      "front": "Step 7 of subordinate interview?",
+      "back": "Determine which of the 3Us applies."
+    },
+    {
+      "id": "sul-c3p1-064",
+      "front": "Step 8 of subordinate interview?",
+      "back": "Discuss progressive discipline."
+    },
+    {
+      "id": "sul-c3p1-065",
+      "front": "What are the five levels of progressive discipline?",
+      "back": "Verbal reprimand, written reprimand, suspension, fines, termination."
+    },
+    {
+      "id": "sul-c3p1-066",
+      "front": "Step 9 of subordinate interview?",
+      "back": "Develop and implement a solution together."
+    },
+    {
+      "id": "sul-c3p1-067",
+      "front": "Step 10 of subordinate interview?",
+      "back": "Summarize key points."
+    },
+    {
+      "id": "sul-c3p1-068",
+      "front": "Step 11 of subordinate interview?",
+      "back": "Set a follow-up meeting."
+    },
+    {
+      "id": "sul-c3p1-069",
+      "front": "Step 12 of subordinate interview?",
+      "back": "Inform the individual of the appeal process."
+    },
+    {
+      "id": "sul-c3p1-070",
+      "front": "Step 13 of subordinate interview?",
+      "back": "Close on a positive note."
+    },
+    {
+      "id": "sul-c3p1-071",
+      "front": "Step 14 of subordinate interview?",
+      "back": "Document and report."
+    },
+    {
+      "id": "sul-c3p1-072",
+      "front": "Step 15 of subordinate interview?",
+      "back": "Monitor and evaluate progress."
+    },
+    {
+      "id": "sul-c3p1-073",
+      "front": "What is the main reason for a subordinate interview?",
+      "back": "Determine which of the 3Us applies."
+    },
+    {
+      "id": "sul-c3p1-074",
+      "front": "What does Unaware mean?",
+      "back": "Not aware or conscious of what is going on."
+    },
+    {
+      "id": "sul-c3p1-075",
+      "front": "What does Unable mean?",
+      "back": "Lacking capability or efficiency; incompetent."
+    },
+    {
+      "id": "sul-c3p1-076",
+      "front": "What does Unwilling mean?",
+      "back": "Resisting authority; insubordinate."
+    },
+    {
+      "id": "sul-c3p1-077",
+      "front": "What is the key word when dealing with an unaware employee?",
+      "back": "Awareness."
+    },
+    {
+      "id": "sul-c3p1-078",
+      "front": "What should occur if an employee is unable?",
+      "back": "Additional intervention and documentation."
+    },
+    {
+      "id": "sul-c3p1-079",
+      "front": "What should occur if an employee is unwilling?",
+      "back": "Immediate corrective measures and discipline."
+    },
+    {
+      "id": "sul-c3p1-080",
+      "front": "What is wrong when addressing employee problems?",
+      "back": "Assuming deliberate wrongdoing immediately."
+    },
+    {
+      "id": "sul-c3p1-081",
+      "front": "What should leaders do first?",
+      "back": "Determine if the issue is unaware, unable, or unwilling."
+    },
+    {
+      "id": "sul-c3p1-082",
+      "front": "What is constructive criticism?",
+      "back": "Criticism intended to improve performance."
+    },
+    {
+      "id": "sul-c3p1-083",
+      "front": "When should individual criticism occur?",
+      "back": "In private."
+    },
+    {
+      "id": "sul-c3p1-084",
+      "front": "What is Step 1 of critiquing others?",
+      "back": "Begin on a positive."
+    },
+    {
+      "id": "sul-c3p1-085",
+      "front": "What is Step 2 of critiquing others?",
+      "back": "Criticize the act, not the person."
+    },
+    {
+      "id": "sul-c3p1-086",
+      "front": "What is Step 3 of critiquing others?",
+      "back": "Clearly explain expectations."
+    },
+    {
+      "id": "sul-c3p1-087",
+      "front": "What is Step 4 of critiquing others?",
+      "back": "Develop a solution together."
+    },
+    {
+      "id": "sul-c3p1-088",
+      "front": "What is Step 5 of critiquing others?",
+      "back": "End on a positive note."
+    },
+    {
+      "id": "sul-c3p1-089",
+      "front": "What is the sandwich technique?",
+      "back": "Positive comment, criticism, positive comment."
+    },
+    {
+      "id": "sul-c3p1-090",
+      "front": "What is freelancing?",
+      "back": "Acting outside the established action plan."
+    },
+    {
+      "id": "sul-c3p1-091",
+      "front": "Why is freelancing dangerous?",
+      "back": "It compromises the mission and creates safety risks."
+    },
+    {
+      "id": "sul-c3p1-092",
+      "front": "What happens when a firefighter freelances?",
+      "back": "The entire team mission is compromised."
+    },
+    {
+      "id": "sul-c3p1-093",
+      "front": "What caused problems in the Dave example?",
+      "back": "Leaving his assignment and freelancing."
+    },
+    {
+      "id": "sul-c3p1-094",
+      "front": "What often causes freelancing?",
+      "back": "Poor communication."
+    },
+    {
+      "id": "sul-c3p1-095",
+      "front": "What is one negative result of repeated freelancing?",
+      "back": "Being viewed as unreliable or cowardly."
+    },
+    {
+      "id": "sul-c3p1-096",
+      "front": "What must leaders determine before preventing freelancing?",
+      "back": "Why it occurred."
+    },
+    {
+      "id": "sul-c3p1-097",
+      "front": "Questions to ask about freelancing?",
+      "back": "Is it common, addressed, and who is accountable?"
+    },
+    {
+      "id": "sul-c3p1-098",
+      "front": "Who is responsible for organizational freelancing problems?",
+      "back": "The organization and its leaders."
+    },
+    {
+      "id": "sul-c3p1-099",
+      "front": "What does the book say about problem finders?",
+      "back": "The world has too many problem finders and needs more problem solvers."
+    },
+    {
+      "id": "sul-c3p1-100",
+      "front": "What method helps determine why freelancing occurs?",
+      "back": "The 3U Method."
+    },
+    {
+      "id": "sul-c3p1-101",
+      "front": "How can freelancing be prevented?",
+      "back": "Training, follow-up, clear directions, accountability, and communication."
+    },
+    {
+      "id": "sul-c3p1-102",
+      "front": "Why is training important?",
+      "back": "It removes guesswork and misunderstandings."
+    },
+    {
+      "id": "sul-c3p1-103",
+      "front": "Why is follow-up in writing important?",
+      "back": "People better understand and follow assignments."
+    },
+    {
+      "id": "sul-c3p1-104",
+      "front": "Why must directions be clear?",
+      "back": "Clarity prevents misunderstanding."
+    },
+    {
+      "id": "sul-c3p1-105",
+      "front": "Why openly delegate tasks?",
+      "back": "Everyone knows assignments and responsibilities."
+    },
+    {
+      "id": "sul-c3p1-106",
+      "front": "Why track personnel?",
+      "back": "To know assignments, locations, and resources."
+    },
+    {
+      "id": "sul-c3p1-107",
+      "front": "Why hold people accountable?",
+      "back": "Failure to do so permits poor behavior."
+    },
+    {
+      "id": "sul-c3p1-108",
+      "front": "Why communicate expectations regularly?",
+      "back": "To keep people focused and on track."
+    },
+    {
+      "id": "sul-c3p1-109",
+      "front": "What is the Fireproof Tip about freelancing?",
+      "back": "Many freelancing issues result from poor communication; clarity is everything."
+    },
+    {
+      "id": "sul-c3p1-110",
+      "front": "What are positional leaders?",
+      "back": "Positional leaders are those who simply have a title, rank, or position of authority."
+    },
+    {
+      "id": "sul-c3p1-111",
+      "front": "What do smart leaders want on their team?",
+      "back": "Smarter and more talented people on their team."
+    },
+    {
+      "id": "sul-c3p1-112",
+      "front": "What is the sandwich technique?",
+      "back": "Placing the performance issue between two compliments."
+    },
+    {
+      "id": "sul-c3p1-113",
+      "front": "According to the author, where should training begin when preventing freelancing?",
+      "back": "By reviewing your organization's policies and procedures (or standard operating procedures) and other related documents."
+    },
+    {
+      "id": "sul-c3p1-114",
+      "front": "What should occur after reviewing policies and procedures when preventing freelancing?",
+      "back": "Practice daily."
+    },
+    {
+      "id": "sul-c3p1-115",
+      "front": "According to the author, training is fantastic, but what is just as important?",
+      "back": "Follow-up."
+    },
+    {
+      "id": "sul-c3p1-116",
+      "front": "What is the key to motivation?",
+      "back": "Desire."
+    },
+    {
+      "id": "sul-c3p1-117",
+      "front": "What is the key to change?",
+      "back": "Motivation."
+    },
+    {
+      "id": "sul-c3p1-118",
+      "front": "What must a prospective mentee be willing to do?",
+      "back": "Grow and change."
+    },
+    {
+      "id": "sul-c3p1-119",
+      "front": "Why are eager people easier to teach?",
+      "back": "Because they are humble enough to admit they do not have all the answers."
+    },
+    {
+      "id": "sul-c3p1-120",
+      "front": "What is the second characteristic to look for in a mentee?",
+      "back": "Willing to invest time."
+    },
+    {
+      "id": "sul-c3p1-121",
+      "front": "According to the author, who gets things done?",
+      "back": "Busy people."
+    },
+    {
+      "id": "sul-c3p1-122",
+      "front": "Who should mentors seek to mentor?",
+      "back": "People who value their time and act on the knowledge passed down to them."
+    },
+    {
+      "id": "sul-c3p1-123",
+      "front": "What is the third characteristic to look for in a mentee?",
+      "back": "A positive attitude."
+    },
+    {
+      "id": "sul-c3p1-124",
+      "front": "According to the author, what is the future of your organization?",
+      "back": "The attitude of the person who holds the job."
+    },
+    {
+      "id": "sul-c3p1-125",
+      "front": "What is the fourth characteristic to look for in a mentee?",
+      "back": "Respectful."
+    },
+    {
+      "id": "sul-c3p1-126",
+      "front": "Why should a mentee be respectful?",
+      "back": "Successful people appreciate when others see promise in them."
+    },
+    {
+      "id": "sul-c3p1-127",
+      "front": "What is the fifth characteristic to look for in a mentee?",
+      "back": "Purposeful."
+    },
+    {
+      "id": "sul-c3p1-128",
+      "front": "What is a purposeful mentee?",
+      "back": "A person who has a specific intent to apply what he or she receives from mentoring."
+    },
+    {
+      "id": "sul-c3p1-129",
+      "front": "What is the sixth characteristic to look for in a mentee?",
+      "back": "Confident."
+    },
+    {
+      "id": "sul-c3p1-130",
+      "front": "Why is confidence important in a mentee?",
+      "back": "People are naturally attracted to someone who is confident and in control."
+    },
+    {
+      "id": "sul-c3p1-131",
+      "front": "What is the seventh characteristic to look for in a mentee?",
+      "back": "Loyal."
+    },
+    {
+      "id": "sul-c3p1-132",
+      "front": "According to the author, what could happen if you invest time and effort into someone who has not displayed loyalty?",
+      "back": "It could come back to bite you in the end."
+    },
+    {
+      "id": "sul-c3p1-133",
+      "front": "According to the author, loyalty is not only a requirement for those who join your department, but also what?",
+      "back": "A requirement for success in general."
+    },
+    {
+      "id": "sul-c3p1-134",
+      "front": "According to Zig Ziglar, what is the number one key to success?",
+      "back": "Loyalty."
+    },
+    {
+      "id": "sul-c3p1-135",
+      "front": "What is the eighth characteristic to look for in a mentee?",
+      "back": "Willing to be accountable."
+    },
+    {
+      "id": "sul-c3p1-136",
+      "front": "What is accountability the best way to measure?",
+      "back": "A mentor's work progress."
+    },
+    {
+      "id": "sul-c3p1-137",
+      "front": "What is accountability the modern-day form of?",
+      "back": "A progress report."
+    },
+    {
+      "id": "sul-c3p1-138",
+      "front": "How often should mentors and protégés communicate?",
+      "back": "Regularly."
+    },
+    {
+      "id": "sul-c3p1-139",
+      "front": "What should mentors remember when choosing individuals to mentor?",
+      "back": "These people are future leaders and their success will provide a win-win scenario for both the individual and the organization."
+    },
+    {
+      "id": "sul-c3p1-140",
+      "front": "According to the author, when do people rarely improve?",
+      "back": "When they only have themselves to copy."
+    },
+    {
+      "id": "sul-c3p1-141",
+      "front": "Who should you surround yourself with to increase your chances of success?",
+      "back": "People who are smarter, more talented, and just as driven."
+    },
+    {
+      "id": "sul-c3p1-142",
+      "front": "According to the author, what will profoundly increase your chances of success?",
+      "back": "Surrounding yourself with people who are smarter, more talented, and just as driven."
+    },
+    {
+      "id": "sul-c3p1-143",
+      "front": "According to the author, what should you never believe at any point in your career?",
+      "back": "That you don't need a mentor of your own."
+    },
+    {
+      "id": "sul-c3p1-144",
+      "front": "What should you remind yourself every day?",
+      "back": "That you will not learn anything new by talking more than listening."
+    },
+    {
+      "id": "sul-c3p1-145",
+      "front": "If you are going to learn anything at all, what must you do?",
+      "back": "Listen."
+    },
+    {
+      "id": "sul-c3p1-146",
+      "front": "According to the author, what must a leader do to solve morale problems in the workplace?",
+      "back": "Step up and begin to develop an action plan."
+    },
+    {
+      "id": "sul-c3p1-147",
+      "front": "According to the author, who is responsible for morale in the workplace?",
+      "back": "Every firefighter is responsible for his or her actions, and every individual's actions are part of the overall level of morale around the workplace."
+    },
+    {
+      "id": "sul-c3p1-148",
+      "front": "According to the author, what is one cause of low morale in the workplace?",
+      "back": "People who \"drag around dead weight,\" otherwise known as lazy coworkers who will not discipline themselves."
+    },
+    {
+      "id": "sul-c3p1-149",
+      "front": "According to the author, what causes more resentment than anything else?",
+      "back": "Gossip and rumor."
+    },
+    {
+      "id": "sul-c3p1-150",
+      "front": "According to the author, what should you do instead of letting individual concerns linger?",
+      "back": "Have an open-door policy and listen to the concerns of your coworkers."
+    }
+  ]
+}

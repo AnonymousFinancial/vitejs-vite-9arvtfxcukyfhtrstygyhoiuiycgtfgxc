@@ -1,0 +1,308 @@
+{
+  "id": "chapter-14",
+  "title": "Chapter 14",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 14 - Pumping Apparatus Testing",
+  "cards": [
+    {
+      "id": "c14-1",
+      "front": "What NFPA standard governs the testing, maintenance, and retirement of fire apparatus?",
+      "back": "NFPA 1910."
+    },
+    {
+      "id": "c14-2",
+      "front": "What standards are followed for pumping apparatus testing?",
+      "back": "NFPA 1900 and NFPA 1910."
+    },
+    {
+      "id": "c14-3",
+      "front": "What does NFPA 1900 provide for pumping fire apparatus?",
+      "back": "Requirements for assembling a pumping fire apparatus and information on preservice tests."
+    },
+    {
+      "id": "c14-4",
+      "front": "When is the road test for fire apparatus conducted?",
+      "back": "When the vehicle is loaded to the approximate weight it will be at in service."
+    },
+    {
+      "id": "c14-5",
+      "front": "What is the acceleration requirement during a road test?",
+      "back": "The apparatus must accelerate to 35 mph (56 km/h) from a standstill within 25 seconds."
+    },
+    {
+      "id": "c14-6",
+      "front": "What grade must the apparatus be able to achieve during a road test?",
+      "back": "A top speed of 50 mph (80 km/h)."
+    },
+    {
+      "id": "c14-7",
+      "front": "What is the braking requirement during a road test?",
+      "back": "The apparatus must come to a full stop from 20 mph (30 km/h) within 35 feet (10.5 m)."
+    },
+    {
+      "id": "c14-8",
+      "front": "What is required in the first hydrostatic test for fire apparatus pumps?",
+      "back": "The pump casing and associated piping must withstand 500 psi (3,500 kPa) for 10 minutes."
+    },
+    {
+      "id": "c14-9",
+      "front": "What is required in the second (manufacturer’s predelivery) hydrostatic test?",
+      "back": "The pump and intake piping system must withstand 250 psi (1,750 kPa) for 3 minutes."
+    },
+    {
+      "id": "c14-10",
+      "front": "Where must the pump panel test label be located according to NFPA 1900?",
+      "back": "Affixed to the pump operator’s panel."
+    },
+    {
+      "id": "c14-11",
+      "front": "What information is included on the pump panel test label?",
+      "back": "Rated pressures and discharges, pump position, and governed engine speed."
+    },
+    {
+      "id": "c14-12",
+      "front": "What determines the governed engine speed on the pump panel label?",
+      "back": "The engine manufacturer."
+    },
+    {
+      "id": "c14-13",
+      "front": "What is the pumping capacity range that requires certification testing under NFPA 1900?",
+      "back": "750 to 3,000 gpm."
+    },
+    {
+      "id": "c14-14",
+      "front": "What tests are required for apparatus pumping system certification?",
+      "back": "Engine speed check, pumping engine overload test, priming system test, water tank-to-pump test, gauge and flowmeter test, pumping test, pressure control system test, vacuum test, and engine speed advancement interlock test."
+    },
+    {
+      "id": "c14-15",
+      "front": "What does NFPA 1910 provide requirements for regarding fire pumps?",
+      "back": "Fire department in-service testing."
+    },
+    {
+      "id": "c14-16",
+      "front": "What is the purpose of performance testing of fire pumps?",
+      "back": "To ensure the pump performs as designed and to identify any defects or deficiencies."
+    },
+    {
+      "id": "c14-17",
+      "front": "How often must fire pump performance testing be conducted according to NFPA 1910?",
+      "back": "At least annually."
+    },
+    {
+      "id": "c14-18",
+      "front": "What are the minimum performance tests required by NFPA 1910 for fire pumps?",
+      "back": "Engine speed check, pump engine control interlock, vacuum test, overload test, intake relief valve system test, tank-to-pump flow rate, pump shift indicator, priming system test, pumping test, pressure control test, gauge test, and flowmeter test."
+    },
+    {
+      "id": "c14-19",
+      "front": "What is the purpose of minimum performance testing for fire pumps?",
+      "back": "To verify proper operation and performance of all pump system components."
+    },
+    {
+      "id": "c14-20",
+      "front": "What types of water sources can be used for pumper performance testing?",
+      "back": "A hydrant or a static water source."
+    },
+    {
+      "id": "c14-21",
+      "front": "What is the minimum water level required above the strainer when using a static water source?",
+      "back": "At least 4 feet (1.2 m)."
+    },
+    {
+      "id": "c14-22",
+      "front": "What determines how far above the water surface the pump intake can be located?",
+      "back": "The rated capacity of the pump."
+    },
+    {
+      "id": "c14-23",
+      "front": "What is the maximum lift for pumps rated at 1,500 gpm or less?",
+      "back": "10 feet (3 m)."
+    },
+    {
+      "id": "c14-24",
+      "front": "What is the maximum lift for pumps rated at 1,750 gpm?",
+      "back": "8 feet (2.5 m)."
+    },
+    {
+      "id": "c14-25",
+      "front": "What is the maximum lift for pumps rated at 2,000 gpm?",
+      "back": "6 feet (2 m)."
+    },
+    {
+      "id": "c14-26",
+      "front": "What is the acceptable air temperature range during pump testing?",
+      "back": "Between 0°F (−18°C) and 110°F (43°C)."
+    },
+    {
+      "id": "c14-27",
+      "front": "What is the acceptable water temperature range during pump testing?",
+      "back": "Between 45°F (2°C) and 90°F (32°C)."
+    },
+    {
+      "id": "c14-28",
+      "front": "What is the minimum barometric pressure required during testing (corrected to sea level)?",
+      "back": "At least 29 inches of mercury (Hg) (100 kPa)."
+    },
+    {
+      "id": "c14-29",
+      "front": "Up to what altitude are NFPA 1900 suction hose arrangement charts considered accurate?",
+      "back": "Up to 2,000 feet (600 m) above sea level."
+    },
+    {
+      "id": "c14-30",
+      "front": "How is hose serviceability monitored during pump testing?",
+      "back": "By marking the hose and checking that the mark does not move more than 3/8 inch (9 mm) from the coupling."
+    },
+    {
+      "id": "c14-31",
+      "front": "What is Net Pump Discharge Pressure (NPDP)?",
+      "back": "The difference between intake and discharge pressure."
+    },
+    {
+      "id": "c14-32",
+      "front": "What are the required NPDPs for pump performance testing?",
+      "back": "150 psi (100%), 165 psi (70%), 200 psi (50%), and 250 psi (draft)."
+    },
+    {
+      "id": "c14-33",
+      "front": "How often must gauges used for service testing be calibrated?",
+      "back": "At least annually or in accordance with ASME standards."
+    },
+    {
+      "id": "c14-34",
+      "front": "What is the required calibration range for pressure gauges used in pump testing?",
+      "back": "30 in Hg vacuum to 150 psi (compound gauge) or up to 400 psi (±0.5% accuracy)."
+    },
+    {
+      "id": "c14-35",
+      "front": "What does a flowmeter indicate and what is its accuracy?",
+      "back": "It indicates flow in gpm (L/min) within 5% accuracy and offers increased efficiency over a pitot tube and gauge when determining nozzle flow during a pump test."
+    },
+    {
+      "id": "c14-36",
+      "front": "What does a vacuum test evaluate in fire apparatus?",
+      "back": "The priming device, pump, and intake hose for air leaks."
+    },
+    {
+      "id": "c14-37",
+      "front": "What vacuum level must a pump reach during a vacuum test?",
+      "back": "22 inches of mercury (in Hg) (75 kPa)."
+    },
+    {
+      "id": "c14-38",
+      "front": "According to NFPA 1910, how quickly must pumpers be primed based on rating?",
+      "back": "A pumper rated at 1,250 gpm must be primed within 30 seconds, and a pumper rated at 1,500 gpm must be primed within 45 seconds."
+    },
+    {
+      "id": "c14-39",
+      "front": "What is the purpose of an overload test for fire pumps?",
+      "back": "To help determine wear on the pump."
+    },
+    {
+      "id": "c14-40",
+      "front": "How is an overload test performed on a fire pump?",
+      "back": "By pumping 100% rated capacity at 165 psi NPDP for at least 5 minutes immediately after the rated capacity test at 150 psi."
+    },
+    {
+      "id": "c14-41",
+      "front": "What is the acceptable difference between flowmeter and pitot gauge readings during testing?",
+      "back": "They must not differ by more than 10%."
+    },
+    {
+      "id": "c14-42",
+      "front": "What is the purpose of the tank-to-pump flow test?",
+      "back": "To verify the piping between the onboard tank and pump can supply the minimum required flow."
+    },
+    {
+      "id": "c14-43",
+      "front": "What are the NFPA 1900 minimum tank-to-pump flow requirements?",
+      "back": "Pumps with tanks under 500 gallons must supply 250 gpm, and tanks of 500 gallons or more must supply at least 500 gpm."
+    },
+    {
+      "id": "c14-44",
+      "front": "What does preservice testing ensure?",
+      "back": "That the apparatus meets required standards before being placed into service."
+    },
+    {
+      "id": "c14-45",
+      "front": "What minimum standards must apparatus meet during a road test?",
+      "back": "Acceleration, top speed, and braking requirements."
+    },
+    {
+      "id": "c14-46",
+      "front": "What role does UL Solutions play in preservice testing?",
+      "back": "It certifies that apparatus meets required standards and specifications."
+    },
+    {
+      "id": "c14-47",
+      "front": "When must a pumper be performance tested according to NFPA 1910?",
+      "back": "At least annually."
+    },
+    {
+      "id": "c14-48",
+      "front": "What is required for a performance test on fire department pumpers?",
+      "back": "Proper equipment, calibrated gauges, and adherence to NFPA testing procedures."
+    },
+    {
+      "id": "c14-49",
+      "front": "What safety measures must be followed during service testing?",
+      "back": "All applicable safety protocols and procedures."
+    },
+    {
+      "id": "c14-50",
+      "front": "How is the tank-to-pump flow test performed?",
+      "back": "By verifying the onboard tank can supply the required minimum flow rate to the pump."
+    },
+    {
+      "id": "c14-51",
+      "front": "What is acceptance testing?",
+      "back": "Preservice testing performed at the factory or after delivery to ensure apparatus meets specifications."
+    },
+    {
+      "id": "c14-52",
+      "front": "What is an apparatus pump system certification test?",
+      "back": "A test performed by an independent organization to ensure proper pump operation."
+    },
+    {
+      "id": "c14-53",
+      "front": "What is a bid specification?",
+      "back": "A document used by fire departments as a guide for apparatus purchasing."
+    },
+    {
+      "id": "c14-54",
+      "front": "What is a flow test?",
+      "back": "A test used to determine water supply capacity, including flow rates and pressures."
+    },
+    {
+      "id": "c14-55",
+      "front": "What is hydrostatic testing?",
+      "back": "Testing that uses water under pressure to check the integrity of pressure vessels."
+    },
+    {
+      "id": "c14-56",
+      "front": "What is in-service testing?",
+      "back": "Performance testing conducted after apparatus has been placed into service."
+    },
+    {
+      "id": "c14-57",
+      "front": "What is a manufacturer’s test?",
+      "back": "Testing performed by the manufacturer before delivery of the apparatus."
+    },
+    {
+      "id": "c14-58",
+      "front": "What is a performance requirement?",
+      "back": "A written list of expected capabilities for new apparatus."
+    },
+    {
+      "id": "c14-59",
+      "front": "What is a road test?",
+      "back": "A maneuverability test to determine the road-worthiness of a new apparatus."
+    },
+    {
+      "id": "c14-60",
+      "front": "What is a tachometer?",
+      "back": "An instrument that indicates shaft speed in revolutions per minute (rpm)."
+    }
+  ]
+}

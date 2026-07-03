@@ -1,0 +1,548 @@
+{
+  "id": "bfd-operations-manual-chapter-19",
+  "title": "Chapter 19 - Radio Procedures",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 19 - Radio Procedures",
+  "cards": [
+    {
+      "id": "bfd-om-c19-001",
+      "front": "What is the purpose of the Radio Procedures guideline?",
+      "back": "The purpose of the Radio Procedures guideline is to ensure safe, coordinated, and efficient emergency operations by requiring clear and reliable communication between Dispatch, responding units, and on-scene companies."
+    },
+    {
+      "id": "bfd-om-c19-002",
+      "front": "Why are radio communications considered a critical fire department function?",
+      "back": "Radio communications are critical because they maintain situational awareness, coordinate tactical actions, safeguard personnel, reduce confusion, reduce response times, and improve command and control at emergency scenes."
+    },
+    {
+      "id": "bfd-om-c19-003",
+      "front": "What radio communication standard does Bryan Fire Department follow?",
+      "back": "Bryan Fire Department uses radio communication procedures consistent with the National Incident Management System, which identifies plain language or clear text as the accepted standard."
+    },
+    {
+      "id": "bfd-om-c19-004",
+      "front": "What number series has Bryan Fire Department been assigned within the county?",
+      "back": "Bryan Fire Department has been assigned the 600 numbers within the county and uses those numbers for identification."
+    },
+    {
+      "id": "bfd-om-c19-005",
+      "front": "What model is used for radio communications related to tasks, orders, or assignments?",
+      "back": "Radio communications related to tasks, orders, or assignments use the Standard Order Model."
+    },
+    {
+      "id": "bfd-om-c19-006",
+      "front": "What is the first step of the Standard Order Model?",
+      "back": "The sender contacts the receiver to determine readiness using the 'Hey you, this is me' communication model."
+    },
+    {
+      "id": "bfd-om-c19-007",
+      "front": "What must the receiver do when a task or order is received?",
+      "back": "The receiver must repeat the task or order back as they understand it so the sender can confirm the assignment was received correctly."
+    },
+    {
+      "id": "bfd-om-c19-008",
+      "front": "What is the preferred form of communication for task and tactical levels of an incident?",
+      "back": "Face-to-face communication is the most effective and preferred form of communication for task and tactical levels of an incident when it is practical and safe."
+    },
+    {
+      "id": "bfd-om-c19-009",
+      "front": "What is the primary goal of the local dispatch center?",
+      "back": "The primary goal of Dispatch is to send the closest appropriate amount and type of resources to the emergency scene immediately after receiving the appropriate information."
+    },
+    {
+      "id": "bfd-om-c19-010",
+      "front": "How is the response level determined by Dispatch?",
+      "back": "The response level is based on predetermined dispatch packages, although Command has the authority to adjust the response based on incident needs."
+    },
+    {
+      "id": "bfd-om-c19-011",
+      "front": "What radio traffic does Dispatch monitor?",
+      "back": "Dispatch monitors routine radio traffic and radio traffic on significant incidents."
+    },
+    {
+      "id": "bfd-om-c19-012",
+      "front": "What is Bryan Fire 1 used for?",
+      "back": "Bryan Fire 1 is the primary talk group, and all emergency incidents are dispatched on BRY FD1."
+    },
+    {
+      "id": "bfd-om-c19-013",
+      "front": "What is Bryan Fire 2 used for?",
+      "back": "Bryan Fire 2 is used for calls with two or fewer units."
+    },
+    {
+      "id": "bfd-om-c19-014",
+      "front": "What are Bryan Fire TAC 3 through TAC 6 used for?",
+      "back": "Bryan Fire TAC 3 through TAC 6 are tactical channels assigned to incidents involving multiple units, meaning three or more units."
+    },
+    {
+      "id": "bfd-om-c19-015",
+      "front": "What is BRY FD NEO used for?",
+      "back": "BRY FD NEO is used for non-emergency communication between companies and is monitored by Dispatch."
+    },
+    {
+      "id": "bfd-om-c19-016",
+      "front": "What is BRY PD1 used for by Bryan Fire Department?",
+      "back": "BRY PD1 is used only for situational awareness."
+    },
+    {
+      "id": "bfd-om-c19-017",
+      "front": "Which Bryan Police talk group is used by Bryan Fire Department to communicate with police officers?",
+      "back": "BRY PD2 is the only Bryan Police talk group used by Bryan Fire Department to talk to police officers."
+    },
+    {
+      "id": "bfd-om-c19-018",
+      "front": "What is BRY FD FM used for?",
+      "back": "BRY FD FM is the Fire Marshal's talk group."
+    },
+    {
+      "id": "bfd-om-c19-019",
+      "front": "What is BRY FD ADM used for?",
+      "back": "BRY FD ADM is used for Fire Administration radio communications."
+    },
+    {
+      "id": "bfd-om-c19-020",
+      "front": "What is BRY FD TRN used for?",
+      "back": "BRY FD TRN is used for company and department training."
+    },
+    {
+      "id": "bfd-om-c19-021",
+      "front": "What is BRY FD EMS used for?",
+      "back": "BRY FD EMS is used for EMS-specific events."
+    },
+    {
+      "id": "bfd-om-c19-022",
+      "front": "What is BRY FD FGND used for?",
+      "back": "BRY FD FGND, or Fireground Simplex, is used when duplex talk groups are unable to operate effectively."
+    },
+    {
+      "id": "bfd-om-c19-023",
+      "front": "What major limitation exists on BRY FD FGND?",
+      "back": "Dispatch cannot monitor BRY FD FGND, and activation of the emergency button on that channel will not generate an alarm."
+    },
+    {
+      "id": "bfd-om-c19-024",
+      "front": "What must units do when responding to College Station?",
+      "back": "Units responding to College Station must notify BFD Dispatch on BRY FD1 and then use the assigned College Station Fire Department talk group in Bank B for incident communications."
+    },
+    {
+      "id": "bfd-om-c19-025",
+      "front": "What radio channels are used for Brazos County incidents?",
+      "back": "Units responding to Brazos County are dispatched on BRV FD1 in Bank C and should respond on the assigned County Tac channel, BRV FD2 through BRV FD4."
+    },
+    {
+      "id": "bfd-om-c19-026",
+      "front": "What must responding personnel do with portable and mobile radios?",
+      "back": "Responding personnel must change both portable and mobile radios to the assigned incident channel."
+    },
+    {
+      "id": "bfd-om-c19-027",
+      "front": "What happens if two separate working incidents occur at the same time with three or more units each?",
+      "back": "Dispatch assigns a different tactical channel to each working incident so radio traffic remains separated and organized."
+    },
+    {
+      "id": "bfd-om-c19-028",
+      "front": "What happens if Command requests a tactical channel during an incident?",
+      "back": "Dispatch is notified, and Dispatch announces that all units need to switch to the assigned tactical channel."
+    },
+    {
+      "id": "bfd-om-c19-029",
+      "front": "Where is additional critical incident information transmitted after a tactical channel is assigned?",
+      "back": "Additional critical information is transmitted on the assigned tactical channel."
+    },
+    {
+      "id": "bfd-om-c19-030",
+      "front": "How should units acknowledge they are responding?",
+      "back": "Units should acknowledge that they are responding by using the en route button on the Mobile Data Computer or by radio on the appropriate tactical channel."
+    },
+    {
+      "id": "bfd-om-c19-031",
+      "front": "What happens if Dispatch does not receive acknowledgement within 90 seconds?",
+      "back": "If acknowledgement is not received within 90 seconds, Dispatch will request acknowledgement by radio on all channels, beginning with the assigned tactical channel."
+    },
+    {
+      "id": "bfd-om-c19-032",
+      "front": "What happens if there is no unit acknowledgement within two minutes?",
+      "back": "If there is no acknowledgement within two minutes, Dispatch will send a cover assignment, place the unit unavailable, and notify the on-duty Battalion Chief."
+    },
+    {
+      "id": "bfd-om-c19-033",
+      "front": "When may a company self-dispatch to an incident?",
+      "back": "A company that is in service and may be closer to a reported incident may dispatch itself to the incident."
+    },
+    {
+      "id": "bfd-om-c19-034",
+      "front": "What must a company do when self-dispatching?",
+      "back": "A self-dispatching company must inform Dispatch on the appropriate channel that it is taking the call."
+    },
+    {
+      "id": "bfd-om-c19-035",
+      "front": "What information must a company provide if it witnesses an emergency during non-emergency movement?",
+      "back": "The company must inform Dispatch of the nature of the incident, the incident location, and the resources needed."
+    },
+    {
+      "id": "bfd-om-c19-036",
+      "front": "What should the reporting company do before giving an initial radio report after witnessing an emergency?",
+      "back": "The reporting company should wait until the requested units are en route before transmitting an initial radio report or other pertinent information."
+    },
+    {
+      "id": "bfd-om-c19-037",
+      "front": "How are Bryan Fire Department apparatus identifiers designated?",
+      "back": "Apparatus identifiers are based on apparatus type and station number, such as Battalion 1, Engine 1, or Medic 1."
+    },
+    {
+      "id": "bfd-om-c19-038",
+      "front": "How are engine crew members individually designated?",
+      "back": "Engine crew members are designated by position or rank and station number, such as L1, L2, Operator 3, or Firefighter 4."
+    },
+    {
+      "id": "bfd-om-c19-039",
+      "front": "How may firefighters be identified over the radio?",
+      "back": "Firefighters may be identified by unit number and seat position or by last name."
+    },
+    {
+      "id": "bfd-om-c19-040",
+      "front": "What are the seat position designations for firefighters?",
+      "back": "Seat position A is the lieutenant's side, seat position B is the operator's side, and seat position C is the third firefighter position."
+    },
+    {
+      "id": "bfd-om-c19-041",
+      "front": "How are medic crew members identified?",
+      "back": "Medic crew members are identified by unit designation with A, B, or C suffixes corresponding to their assigned handheld radio labels."
+    },
+    {
+      "id": "bfd-om-c19-042",
+      "front": "How are truck crew members identified?",
+      "back": "Truck crew members are identified by unit designation and seat position, such as Truck 1 Officer, Truck 1 Firefighter, Truck 1 Operator 1, or Truck 1 Operator 2."
+    },
+    {
+      "id": "bfd-om-c19-043",
+      "front": "What incidents require an on-scene size-up by the first arriving officer?",
+      "back": "All incidents other than medical emergencies require an on-scene size-up by the first arriving officer."
+    },
+    {
+      "id": "bfd-om-c19-044",
+      "front": "What should a general on-scene size-up include?",
+      "back": "A general on-scene size-up should include a description of the scene, the actions being taken, and the establishment of Command when appropriate."
+    },
+    {
+      "id": "bfd-om-c19-045",
+      "front": "When are standardized radio traffic reports designed to be used?",
+      "back": "Standardized radio traffic reports are designed for incidents involving IDLH conditions, but they may also be used at other emergency responses where structured radio communication improves situational awareness, Command decision-making, and crew safety."
+    },
+    {
+      "id": "bfd-om-c19-046",
+      "front": "What is the purpose of the Initial Radio Report?",
+      "back": "The Initial Radio Report provides all responding units with a size-up of conditions observed from the initial command post."
+    },
+    {
+      "id": "bfd-om-c19-047",
+      "front": "What must be included in the Initial Radio Report?",
+      "back": "The Initial Radio Report must include arrival on scene, building description, description of the problem, declaration of strategy, actions being taken, resource determination, and assuming and naming Command."
+    },
+    {
+      "id": "bfd-om-c19-048",
+      "front": "What is the purpose of the Follow-Up Report or 360 report?",
+      "back": "The Follow-Up Report provides updates to the Initial Radio Report and communicates the initial Incident Action Plan."
+    },
+    {
+      "id": "bfd-om-c19-049",
+      "front": "What should the Follow-Up Report include regarding the 360?",
+      "back": "The Follow-Up Report should verify whether the 360 was completed or not."
+    },
+    {
+      "id": "bfd-om-c19-050",
+      "front": "What building information should be included in the Follow-Up Report?",
+      "back": "The Follow-Up Report should verify the number of stories on the Charlie side and whether a basement is present."
+    },
+    {
+      "id": "bfd-om-c19-051",
+      "front": "What strategy information should be included in the Follow-Up Report?",
+      "back": "The Follow-Up Report should confirm the initial strategy and report any changes from the Initial Radio Report."
+    },
+    {
+      "id": "bfd-om-c19-052",
+      "front": "What critical-factor information should be included in the Follow-Up Report?",
+      "back": "The Follow-Up Report should include additional information about critical factors observed during the 360 or updated size-up."
+    },
+    {
+      "id": "bfd-om-c19-053",
+      "front": "What accountability information should be included in the Follow-Up Report?",
+      "back": "The Follow-Up Report should identify the accountability location."
+    },
+    {
+      "id": "bfd-om-c19-054",
+      "front": "How do Level I units announce their arrival?",
+      "back": "When subsequent units arrive at Level I locations, they simply announce that they are Level I, such as 'Engine 2, Level I.'"
+    },
+    {
+      "id": "bfd-om-c19-055",
+      "front": "What does Command do after Level I units announce their location?",
+      "back": "Command acknowledges Level I units on the tactical channel and then assigns them to the incident based on the Incident Action Plan."
+    },
+    {
+      "id": "bfd-om-c19-056",
+      "front": "What is a Command Transfer report?",
+      "back": "A Command Transfer report is given when Command is passed from the existing Incident Commander to the new Incident Commander, typically the first arriving Battalion Chief."
+    },
+    {
+      "id": "bfd-om-c19-057",
+      "front": "What must a Command Transfer report include at minimum?",
+      "back": "A Command Transfer report must include a review of all units on scene, their assignments and locations, and the current operational strategy."
+    },
+    {
+      "id": "bfd-om-c19-058",
+      "front": "What is a CAN report?",
+      "back": "A CAN report is a standardized method for crews to communicate conditions, actions taken, and operational needs to Command."
+    },
+    {
+      "id": "bfd-om-c19-059",
+      "front": "Why are CAN reports important?",
+      "back": "CAN reports promote clear, concise radio traffic and give Command timely information to evaluate progress, maintain situational awareness, and adjust the incident strategy or Incident Action Plan."
+    },
+    {
+      "id": "bfd-om-c19-060",
+      "front": "When should CAN reports be used?",
+      "back": "CAN reports are the standard format for tactical radio communications and are used for benchmarks, Personnel Accountability Reports, and Mayday transmissions."
+    },
+    {
+      "id": "bfd-om-c19-061",
+      "front": "What does the CAN acronym stand for?",
+      "back": "CAN stands for Conditions, Actions, and Needs."
+    },
+    {
+      "id": "bfd-om-c19-062",
+      "front": "What is a Status Change report?",
+      "back": "A Status Change report informs Command of a benchmark or requests movement from an assigned work location to another location or exiting the structure to recycle or rehab."
+    },
+    {
+      "id": "bfd-om-c19-063",
+      "front": "What is a Roof Report?",
+      "back": "A Roof Report is given to Command after a visual size-up of the roof has been completed."
+    },
+    {
+      "id": "bfd-om-c19-064",
+      "front": "What should a Roof Report include?",
+      "back": "A Roof Report should include the roof type, roof stability, fire and smoke conditions and location, firewalls, unusual heavy roof loads, attic conditions, and a basic blueprint of the structure."
+    },
+    {
+      "id": "bfd-om-c19-065",
+      "front": "What is Priority Traffic?",
+      "back": "Priority Traffic is a report of a red-flag situation that must be communicated to Command immediately because it may drastically change the Incident Action Plan."
+    },
+    {
+      "id": "bfd-om-c19-066",
+      "front": "What are examples of Priority Traffic?",
+      "back": "Priority Traffic includes inability to complete a critical task, urgent need for reinforcement, victims encountered, concealed fires not easily controlled, dangerous roof report findings, flashover, backdraft, collapse, or other sudden significant incident events."
+    },
+    {
+      "id": "bfd-om-c19-067",
+      "front": "What is a Personnel Accountability Report?",
+      "back": "A Personnel Accountability Report is an accountability tool used by Command to verify personnel status and location during an incident."
+    },
+    {
+      "id": "bfd-om-c19-068",
+      "front": "What does Command request when conducting a PAR?",
+      "back": "When conducting a PAR, Command requests a 'PAR and location' from assigned companies."
+    },
+    {
+      "id": "bfd-om-c19-069",
+      "front": "What is a Mayday?",
+      "back": "A Mayday is declared anytime a firefighter cannot safely exit a hazard zone."
+    },
+    {
+      "id": "bfd-om-c19-070",
+      "front": "When else will a Mayday be declared under the radio procedure?",
+      "back": "A Mayday will also be declared for any unit operating inside a hazard zone that does not answer its portable radio after three attempts."
+    },
+    {
+      "id": "bfd-om-c19-071",
+      "front": "What communication priority does Emergency Traffic or an Emergency Alert Tone receive?",
+      "back": "Emergency Traffic and Emergency Alert Tones receive the highest communication priority."
+    },
+    {
+      "id": "bfd-om-c19-072",
+      "front": "What radio discipline is required during Emergency Traffic?",
+      "back": "All units operating at the incident must maintain radio discipline until Command clears the Emergency Traffic."
+    },
+    {
+      "id": "bfd-om-c19-073",
+      "front": "Who can initiate an Emergency Traffic report?",
+      "back": "Command is the only person who can initiate an Emergency Traffic report."
+    },
+    {
+      "id": "bfd-om-c19-074",
+      "front": "Who can release companies from an incident?",
+      "back": "Only Command can release companies from an incident."
+    },
+    {
+      "id": "bfd-om-c19-075",
+      "front": "What must Command tell Dispatch when returning companies?",
+      "back": "Command must tell Dispatch which companies are released and which companies are still on scene or holding."
+    },
+    {
+      "id": "bfd-om-c19-076",
+      "front": "What must Command tell the released companies?",
+      "back": "Command must notify the companies that they are released and can return."
+    },
+    {
+      "id": "bfd-om-c19-077",
+      "front": "What must released companies report to Dispatch?",
+      "back": "Released companies must report to Dispatch whether they are available or unavailable."
+    },
+    {
+      "id": "bfd-om-c19-078",
+      "front": "What radio procedures must medic units follow?",
+      "back": "Medic units must follow all standard radio procedures."
+    },
+    {
+      "id": "bfd-om-c19-079",
+      "front": "What must medics radio when en route to a facility?",
+      "back": "Medics must radio 'En route to [facility]' with Code 1 or Code 3 and starting mileage to the nearest 0.1 mile."
+    },
+    {
+      "id": "bfd-om-c19-080",
+      "front": "What patient information must medics radio during transport?",
+      "back": "Medics must radio the number of patients being transported."
+    },
+    {
+      "id": "bfd-om-c19-081",
+      "front": "What must medics radio upon arrival at the destination facility?",
+      "back": "Medics must radio 'Out at [facility]' with ending mileage to the nearest 0.1 mile."
+    },
+    {
+      "id": "bfd-om-c19-082",
+      "front": "What must medics do after transport?",
+      "back": "After transport, medics must notify Dispatch when they are available for new calls."
+    },
+    {
+      "id": "bfd-om-c19-083",
+      "front": "When may medics cancel response to vehicle accidents?",
+      "back": "Medics shall not cancel response unless Dispatch is notified by a proper on-scene authority, such as a peace officer, off-duty firefighter, or volunteer firefighter, that no response is needed."
+    },
+    {
+      "id": "bfd-om-c19-084",
+      "front": "What are emergency buttons used for?",
+      "back": "Emergency buttons are used only when BFD personnel are in a life-threatening situation and need immediate assistance."
+    },
+    {
+      "id": "bfd-om-c19-085",
+      "front": "What should personnel do if they can speak after activating or needing emergency assistance?",
+      "back": "If able to speak, personnel should clearly state the emergency to Dispatch."
+    },
+    {
+      "id": "bfd-om-c19-086",
+      "front": "What should personnel do if speaking is dangerous during a life-threatening emergency?",
+      "back": "If speaking is dangerous, personnel should silently activate the emergency button, and Dispatch will send help according to guideline."
+    },
+    {
+      "id": "bfd-om-c19-087",
+      "front": "When are emergency buttons tested?",
+      "back": "Emergency buttons are tested twice each year in March and September."
+    },
+    {
+      "id": "bfd-om-c19-088",
+      "front": "Who coordinates emergency button testing?",
+      "back": "Emergency button testing is coordinated by Administration, Battalion Chiefs, Information Technology, and Dispatch."
+    },
+    {
+      "id": "bfd-om-c19-089",
+      "front": "How does Bryan Police Department respond to assistance requests?",
+      "back": "Bryan Police Department responds by priority level."
+    },
+    {
+      "id": "bfd-om-c19-090",
+      "front": "What should fire department personnel expect on Priority 2 or lower police responses?",
+      "back": "For Priority 2 or lower police responses, fire department personnel may have to wait for law enforcement response."
+    },
+    {
+      "id": "bfd-om-c19-091",
+      "front": "When may a police response be upgraded to Priority 1?",
+      "back": "If life-threatening injuries are reported, fire department personnel or Dispatch may upgrade the police response to Priority 1."
+    },
+    {
+      "id": "bfd-om-c19-092",
+      "front": "When may fire department personnel request a Code 3 police response?",
+      "back": "If fire department personnel are in imminent danger, they may request a Code 3 response for emergency law enforcement assistance."
+    },
+    {
+      "id": "bfd-om-c19-093",
+      "front": "What documentation is required for Priority 1 and Code 3 police requests?",
+      "back": "All Priority 1 and Code 3 requests must be documented with a reason."
+    },
+    {
+      "id": "bfd-om-c19-094",
+      "front": "What is personnel designation 601?",
+      "back": "Personnel designation 601 is the Fire Chief."
+    },
+    {
+      "id": "bfd-om-c19-095",
+      "front": "What is personnel designation 602?",
+      "back": "Personnel designation 602 is the Deputy Fire Chief."
+    },
+    {
+      "id": "bfd-om-c19-096",
+      "front": "What is personnel designation 603?",
+      "back": "Personnel designation 603 is the Assistant Chief of EMS."
+    },
+    {
+      "id": "bfd-om-c19-097",
+      "front": "What is personnel designation 604?",
+      "back": "Personnel designation 604 is the Assistant Chief of Support Services."
+    },
+    {
+      "id": "bfd-om-c19-098",
+      "front": "What is personnel designation 605?",
+      "back": "Personnel designation 605 is the Assistant Chief of Training."
+    },
+    {
+      "id": "bfd-om-c19-099",
+      "front": "What is personnel designation 606?",
+      "back": "Personnel designation 606 is the Emergency Management Coordinator."
+    },
+    {
+      "id": "bfd-om-c19-100",
+      "front": "What is personnel designation 607?",
+      "back": "Personnel designation 607 is the Supply Technician or Quartermaster."
+    },
+    {
+      "id": "bfd-om-c19-101",
+      "front": "What is personnel designation 608?",
+      "back": "Personnel designation 608 is the Training Lieutenant."
+    },
+    {
+      "id": "bfd-om-c19-102",
+      "front": "What is personnel designation 609?",
+      "back": "Personnel designation 609 is the Chaplain."
+    },
+    {
+      "id": "bfd-om-c19-103",
+      "front": "What are the Battalion Chief shift designations?",
+      "back": "610 is Battalion Chief C Shift, 611 is Battalion Chief B Shift, and 612 is Battalion Chief A Shift."
+    },
+    {
+      "id": "bfd-om-c19-104",
+      "front": "What is personnel designation 670?",
+      "back": "Personnel designation 670 is the Community Paramedic."
+    },
+    {
+      "id": "bfd-om-c19-105",
+      "front": "What is personnel designation 680?",
+      "back": "Personnel designation 680 is the Fire Marshal."
+    },
+    {
+      "id": "bfd-om-c19-106",
+      "front": "What are personnel designations 681 through 684?",
+      "back": "681 is Battalion Chief Fire Marshal, and 682, 683, and 684 are Deputy Fire Marshals."
+    },
+    {
+      "id": "bfd-om-c19-107",
+      "front": "What is personnel designation 685?",
+      "back": "Personnel designation 685 is the Fire Inspector."
+    },
+    {
+      "id": "bfd-om-c19-108",
+      "front": "What is MD1?",
+      "back": "MD1 is the Medical Director."
+    }
+  ]
+}

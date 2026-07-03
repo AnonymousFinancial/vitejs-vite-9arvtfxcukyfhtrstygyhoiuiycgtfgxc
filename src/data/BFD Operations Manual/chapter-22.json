@@ -1,0 +1,208 @@
+{
+  "id": "bfd-operations-manual-chapter-22",
+  "title": "Chapter 22 - On-Deck & Rapid Intervention Team (RIT)",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 22 - On-Deck & Rapid Intervention Team (RIT)",
+  "cards": [
+    {
+      "id": "bfd-om-chapter-22-001",
+      "front": "What is the purpose of the On-Deck and Rapid Intervention Team guideline?",
+      "back": "The purpose of the guideline is to establish standardized methods and procedures to ensure the rapid intervention and rescue of firefighters during life-threatening situations."
+    },
+    {
+      "id": "bfd-om-chapter-22-002",
+      "front": "What situations is the guideline designed to address?",
+      "back": "Firefighter entrapment, disorientation, equipment failure, rapid changes in incident conditions, and other operational complications."
+    },
+    {
+      "id": "bfd-om-chapter-22-003",
+      "front": "At what incidents must the guideline be implemented?",
+      "back": "All working structure fires that have progressed beyond the incipient stage and any incident presenting IDLH conditions."
+    },
+    {
+      "id": "bfd-om-chapter-22-004",
+      "front": "What does IDLH stand for?",
+      "back": "Immediately Dangerous to Life and Health."
+    },
+    {
+      "id": "bfd-om-chapter-22-005",
+      "front": "During offensive interior operations, what must Command assign as a priority?",
+      "back": "An On-Deck company."
+    },
+    {
+      "id": "bfd-om-chapter-22-006",
+      "front": "What is the default role of the On-Deck company?",
+      "back": "The On-Deck company serves as the default Rapid Intervention Team (RIT)."
+    },
+    {
+      "id": "bfd-om-chapter-22-007",
+      "front": "How must the On-Deck company be maintained?",
+      "back": "It must be positioned, equipped, and prepared for immediate deployment for firefighter rescue."
+    },
+    {
+      "id": "bfd-om-chapter-22-008",
+      "front": "How long does the On-Deck company maintain its function?",
+      "back": "Until reassigned by Command."
+    },
+    {
+      "id": "bfd-om-chapter-22-009",
+      "front": "What must Command do if the On-Deck company is reassigned?",
+      "back": "Designate another company as On-Deck to maintain continuous firefighter rescue capability."
+    },
+    {
+      "id": "bfd-om-chapter-22-010",
+      "front": "When may Command assign a dedicated Rapid Intervention Team?",
+      "back": "Based on incident complexity, risk assessment, or operational need."
+    },
+    {
+      "id": "bfd-om-chapter-22-011",
+      "front": "Can a dedicated RIT be reassigned to routine fireground operations?",
+      "back": "No, unless released by Command."
+    },
+    {
+      "id": "bfd-om-chapter-22-012",
+      "front": "What state of readiness must an On-Deck company maintain?",
+      "back": "A constant state of readiness."
+    },
+    {
+      "id": "bfd-om-chapter-22-013",
+      "front": "What must the On-Deck company continuously monitor?",
+      "back": "The assigned tactical radio channel."
+    },
+    {
+      "id": "bfd-om-chapter-22-014",
+      "front": "What PPE requirement exists for On-Deck crews?",
+      "back": "All crew members must be dressed in full personal protective equipment."
+    },
+    {
+      "id": "bfd-om-chapter-22-015",
+      "front": "What minimum equipment must an On-Deck company carry?",
+      "back": "A RIT bag, spare air bottles, forcible entry tools, and a thermal imaging camera."
+    },
+    {
+      "id": "bfd-om-chapter-22-016",
+      "front": "What does TIC stand for?",
+      "back": "Thermal Imaging Camera."
+    },
+    {
+      "id": "bfd-om-chapter-22-017",
+      "front": "When conditions permit, what size-up should the On-Deck company perform?",
+      "back": "A 360-degree size-up of the structure."
+    },
+    {
+      "id": "bfd-om-chapter-22-018",
+      "front": "Why should the On-Deck company perform a 360?",
+      "back": "To identify fire location, hazards, and potential alternate means of egress."
+    },
+    {
+      "id": "bfd-om-chapter-22-019",
+      "front": "What ladder consideration should the On-Deck company evaluate?",
+      "back": "Pre-positioning ground ladders to support emergency egress or rescue."
+    },
+    {
+      "id": "bfd-om-chapter-22-020",
+      "front": "What must be done with significant findings discovered by the On-Deck company?",
+      "back": "They must be immediately communicated to Command."
+    },
+    {
+      "id": "bfd-om-chapter-22-021",
+      "front": "What types of assignments may Command give an On-Deck company?",
+      "back": "Reinforcing tactical positions, relieving operating crews, or supporting other tactical objectives."
+    },
+    {
+      "id": "bfd-om-chapter-22-022",
+      "front": "When may multiple On-Deck companies be assigned?",
+      "back": "At incidents spanning large geographical areas."
+    },
+    {
+      "id": "bfd-om-chapter-22-023",
+      "front": "Why may multiple On-Deck companies be needed?",
+      "back": "To maintain adequate coverage and operational flexibility."
+    },
+    {
+      "id": "bfd-om-chapter-22-024",
+      "front": "How may On-Deck companies be used at high-rise incidents?",
+      "back": "They may be assigned to multiple interior staging locations."
+    },
+    {
+      "id": "bfd-om-chapter-22-025",
+      "front": "What minimum On-Deck requirement exists for high-rise incidents?",
+      "back": "At least one On-Deck company shall be assigned to the Interior Division."
+    },
+    {
+      "id": "bfd-om-chapter-22-026",
+      "front": "What additional equipment consideration exists for interior high-rise On-Deck companies?",
+      "back": "They must carry standard On-Deck equipment plus tools specific to high-rise operations."
+    },
+    {
+      "id": "bfd-om-chapter-22-027",
+      "front": "How many personnel are required for a dedicated RIT?",
+      "back": "A minimum of three operations personnel."
+    },
+    {
+      "id": "bfd-om-chapter-22-028",
+      "front": "What officer requirement exists for a dedicated RIT?",
+      "back": "At least one Officer or acting Officer must be assigned."
+    },
+    {
+      "id": "bfd-om-chapter-22-029",
+      "front": "Must a dedicated RIT remain intact?",
+      "back": "Yes, the team shall remain intact."
+    },
+    {
+      "id": "bfd-om-chapter-22-030",
+      "front": "What equipment must a dedicated RIT carry?",
+      "back": "All equipment required of an On-Deck company plus specialized tools appropriate to the incident hazards."
+    },
+    {
+      "id": "bfd-om-chapter-22-031",
+      "front": "When may additional personnel be assigned to the RIT?",
+      "back": "Based on incident complexity, building construction, or operational needs."
+    },
+    {
+      "id": "bfd-om-chapter-22-032",
+      "front": "Why might additional RIT personnel be needed?",
+      "back": "To address increased hazards or rescue complexity."
+    },
+    {
+      "id": "bfd-om-chapter-22-033",
+      "front": "How are RIT crews identified on the radio?",
+      "back": "By company designation using the RIT identifier."
+    },
+    {
+      "id": "bfd-om-chapter-22-034",
+      "front": "How would Engine 3 be identified if assigned as the Rapid Intervention Team?",
+      "back": "RIT-3."
+    },
+    {
+      "id": "bfd-om-chapter-22-035",
+      "front": "What is the primary mission of the On-Deck company?",
+      "back": "To remain immediately available for firefighter rescue and emergency deployment."
+    },
+    {
+      "id": "bfd-om-chapter-22-036",
+      "front": "What is the primary mission of a dedicated RIT?",
+      "back": "To provide firefighter rescue capability throughout the incident."
+    },
+    {
+      "id": "bfd-om-chapter-22-037",
+      "front": "Why must continuous firefighter rescue capability be maintained?",
+      "back": "To ensure rapid intervention is available whenever firefighters become endangered."
+    },
+    {
+      "id": "bfd-om-chapter-22-038",
+      "front": "What factors influence Command's decision to establish a dedicated RIT?",
+      "back": "Incident complexity, risk assessment, and operational needs."
+    },
+    {
+      "id": "bfd-om-chapter-22-039",
+      "front": "Why must the On-Deck company remain together?",
+      "back": "To ensure immediate readiness and crew integrity for emergency deployment."
+    },
+    {
+      "id": "bfd-om-chapter-22-040",
+      "front": "What communication responsibility exists for On-Deck companies?",
+      "back": "They must continuously monitor the tactical channel and report significant findings to Command."
+    }
+  ]
+}

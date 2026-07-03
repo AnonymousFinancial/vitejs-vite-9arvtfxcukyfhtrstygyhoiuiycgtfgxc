@@ -1,0 +1,413 @@
+{
+  "id": "step-up-and-lead-chapter-5",
+  "title": "Chapter 5 - Call to Action",
+  "bookTitle": "Step Up and Lead",
+  "chapterTitle": "Chapter 5 - Call to Action",
+  "cards": [
+    {
+      "id": "sul-c5-001",
+      "front": "What is the title of Chapter 5?",
+      "back": "Call to Action."
+    },
+    {
+      "id": "sul-c5-002",
+      "front": "What is the difference between a problem and an opportunity?",
+      "back": "Attitude and perspective."
+    },
+    {
+      "id": "sul-c5-003",
+      "front": "Opportunities are often disguised as what?",
+      "back": "Challenges or problems."
+    },
+    {
+      "id": "sul-c5-004",
+      "front": "Leadership is about overcoming what?",
+      "back": "Obstacles."
+    },
+    {
+      "id": "sul-c5-005",
+      "front": "Success is proportional to what?",
+      "back": "Your ability to adapt and overcome."
+    },
+    {
+      "id": "sul-c5-006",
+      "front": "What is a leader's job regarding adversity?",
+      "back": "Prepare for success and become the solution."
+    },
+    {
+      "id": "sul-c5-007",
+      "front": "What reveals character?",
+      "back": "Crisis."
+    },
+    {
+      "id": "sul-c5-008",
+      "front": "How do successful people view failure?",
+      "back": "As a learning opportunity."
+    },
+    {
+      "id": "sul-c5-009",
+      "front": "What are the five components of high-pressure decision making?",
+      "back": "Situational awareness, set a goal, risk vs reward, input from others, take action."
+    },
+    {
+      "id": "sul-c5-010",
+      "front": "What is situational awareness?",
+      "back": "Gathering all available facts and assessing the situation."
+    },
+    {
+      "id": "sul-c5-011",
+      "front": "Why must leaders set a goal?",
+      "back": "You cannot hit a target you cannot see."
+    },
+    {
+      "id": "sul-c5-012",
+      "front": "What is risk versus reward?",
+      "back": "Weighing pros and cons based on knowledge and experience."
+    },
+    {
+      "id": "sul-c5-013",
+      "front": "Why seek input from others?",
+      "back": "Multiple perspectives improve decisions."
+    },
+    {
+      "id": "sul-c5-014",
+      "front": "After gathering information, what must a leader do?",
+      "back": "Take action."
+    },
+    {
+      "id": "sul-c5-015",
+      "front": "What does getting comfortable being uncomfortable mean?",
+      "back": "Accepting discomfort as necessary for growth."
+    },
+    {
+      "id": "sul-c5-016",
+      "front": "Who are the critical few?",
+      "back": "Influential people who impact others."
+    },
+    {
+      "id": "sul-c5-017",
+      "front": "What six traits characterize mature team players?",
+      "back": "Thankful, humble, edifying, patient, skillful, and strong people skills."
+    },
+    {
+      "id": "sul-c5-018",
+      "front": "What does edifying mean?",
+      "back": "Encouraging and building up others."
+    },
+    {
+      "id": "sul-c5-019",
+      "front": "What is delayed gratification?",
+      "back": "Working now for rewards later."
+    },
+    {
+      "id": "sul-c5-020",
+      "front": "Why keep mature people close?",
+      "back": "They become part of your critical few."
+    },
+    {
+      "id": "sul-c5-021",
+      "front": "What is the brotherhood of the fire service based on?",
+      "back": "Reliance on one another during difficult times."
+    },
+    {
+      "id": "sul-c5-022",
+      "front": "What lesson did Chief Mike Terpak teach?",
+      "back": "Seek input from others and involve people in solutions."
+    },
+    {
+      "id": "sul-c5-023",
+      "front": "What was Terpak's biggest enemy?",
+      "back": "Not utilizing collective intelligence."
+    },
+    {
+      "id": "sul-c5-024",
+      "front": "What happens when people participate?",
+      "back": "They become invested in the outcome."
+    },
+    {
+      "id": "sul-c5-025",
+      "front": "What is a dominant thought?",
+      "back": "The thought you think about most."
+    },
+    {
+      "id": "sul-c5-026",
+      "front": "What determines leadership success?",
+      "back": "Your dominant thought."
+    },
+    {
+      "id": "sul-c5-027",
+      "front": "What do dominant thoughts create?",
+      "back": "Your future."
+    },
+    {
+      "id": "sul-c5-028",
+      "front": "What happens when you focus on a goal?",
+      "back": "Your mind begins solving problems to reach it."
+    },
+    {
+      "id": "sul-c5-029",
+      "front": "What are we the sum total of?",
+      "back": "Our thoughts."
+    },
+    {
+      "id": "sul-c5-030",
+      "front": "Why are goals important?",
+      "back": "They provide direction and focus."
+    },
+    {
+      "id": "sul-c5-031",
+      "front": "What is vision?",
+      "back": "Long-range goals."
+    },
+    {
+      "id": "sul-c5-032",
+      "front": "What is more important than knowing how?",
+      "back": "Knowing why."
+    },
+    {
+      "id": "sul-c5-033",
+      "front": "What fuels a team?",
+      "back": "The why."
+    },
+    {
+      "id": "sul-c5-034",
+      "front": "What are the three constant fireground goals?",
+      "back": "Protect life, stabilize the incident, conserve property."
+    },
+    {
+      "id": "sul-c5-035",
+      "front": "What should leaders do before starting projects?",
+      "back": "Establish goals."
+    },
+    {
+      "id": "sul-c5-036",
+      "front": "What is a dream?",
+      "back": "The desired destination."
+    },
+    {
+      "id": "sul-c5-037",
+      "front": "What is a goal?",
+      "back": "The process that gets you to the dream."
+    },
+    {
+      "id": "sul-c5-038",
+      "front": "Goals are dreams with what?",
+      "back": "Deadlines."
+    },
+    {
+      "id": "sul-c5-039",
+      "front": "How many goals should be pursued at once?",
+      "back": "Two to five."
+    },
+    {
+      "id": "sul-c5-040",
+      "front": "For goals to be effective they must be what?",
+      "back": "Attainable and measurable."
+    },
+    {
+      "id": "sul-c5-041",
+      "front": "What is an attainable goal?",
+      "back": "A realistic goal that can be achieved in a timeframe."
+    },
+    {
+      "id": "sul-c5-042",
+      "front": "What is a measurable goal?",
+      "back": "A goal with criteria to track progress."
+    },
+    {
+      "id": "sul-c5-043",
+      "front": "What happens when goals are not measurable?",
+      "back": "They become frustrating and difficult to achieve."
+    },
+    {
+      "id": "sul-c5-044",
+      "front": "What are short-range goals?",
+      "back": "Goals completed within 30 days."
+    },
+    {
+      "id": "sul-c5-045",
+      "front": "What are mid-range goals?",
+      "back": "Goals completed between 30 days and one year."
+    },
+    {
+      "id": "sul-c5-046",
+      "front": "What are long-range goals?",
+      "back": "Big-picture goals extending beyond one year."
+    },
+    {
+      "id": "sul-c5-047",
+      "front": "What do short-range goals support?",
+      "back": "Long-range goals."
+    },
+    {
+      "id": "sul-c5-048",
+      "front": "Goal-setting tip #1?",
+      "back": "Be decisive."
+    },
+    {
+      "id": "sul-c5-049",
+      "front": "Goal-setting tip #2?",
+      "back": "Stay focused."
+    },
+    {
+      "id": "sul-c5-050",
+      "front": "Goal-setting tip #3?",
+      "back": "Put it on paper."
+    },
+    {
+      "id": "sul-c5-051",
+      "front": "Goal-setting tip #4?",
+      "back": "Plan as a team."
+    },
+    {
+      "id": "sul-c5-052",
+      "front": "Goal-setting tip #5?",
+      "back": "Take action with specific intent."
+    },
+    {
+      "id": "sul-c5-053",
+      "front": "Goal-setting tip #6?",
+      "back": "Be encouraging."
+    },
+    {
+      "id": "sul-c5-054",
+      "front": "Goal-setting tip #7?",
+      "back": "Uphold integrity."
+    },
+    {
+      "id": "sul-c5-055",
+      "front": "Goal-setting tip #8?",
+      "back": "Suspend reality."
+    },
+    {
+      "id": "sul-c5-056",
+      "front": "Goal-setting tip #9?",
+      "back": "Reward your team."
+    },
+    {
+      "id": "sul-c5-057",
+      "front": "Goal-setting tip #10?",
+      "back": "Repeat the process."
+    },
+    {
+      "id": "sul-c5-058",
+      "front": "What should be included when writing goals?",
+      "back": "Goal priority and how success will be measured."
+    },
+    {
+      "id": "sul-c5-059",
+      "front": "If a goal isn't working, what should be adjusted?",
+      "back": "Action steps, not necessarily the goal."
+    },
+    {
+      "id": "sul-c5-060",
+      "front": "Why is encouragement important?",
+      "back": "It sustains motivation."
+    },
+    {
+      "id": "sul-c5-061",
+      "front": "What does upholding integrity mean?",
+      "back": "Aligning goals with values."
+    },
+    {
+      "id": "sul-c5-062",
+      "front": "What does suspend reality mean?",
+      "back": "Think beyond limitations."
+    },
+    {
+      "id": "sul-c5-063",
+      "front": "What are the 3 Cs of communication?",
+      "back": "Clear, Confident, Consistent."
+    },
+    {
+      "id": "sul-c5-064",
+      "front": "What is the biggest communication mistake?",
+      "back": "Lack of clarity."
+    },
+    {
+      "id": "sul-c5-065",
+      "front": "What creates stagnation?",
+      "back": "Confusion."
+    },
+    {
+      "id": "sul-c5-066",
+      "front": "In what areas should leaders set goals?",
+      "back": "Business, financial, physical, mental, lifestyle, spiritual, family, and relationships."
+    },
+    {
+      "id": "sul-c5-067",
+      "front": "Why is balance important?",
+      "back": "Success should not come at the expense of other life areas."
+    },
+    {
+      "id": "sul-c5-068",
+      "front": "What is the foundation of trust?",
+      "back": "Being true to your word."
+    },
+    {
+      "id": "sul-c5-069",
+      "front": "Can a team become great without trust and loyalty?",
+      "back": "No."
+    },
+    {
+      "id": "sul-c5-070",
+      "front": "Name trust breakers.",
+      "back": "Lying, breaking promises, spreading gossip, being critical, selfishness, over-promising and under-delivering."
+    },
+    {
+      "id": "sul-c5-071",
+      "front": "Name trust builders.",
+      "back": "Telling the truth, keeping your word, under-promising and over-delivering, being dependable, avoiding negative talk."
+    },
+    {
+      "id": "sul-c5-072",
+      "front": "How is trust built?",
+      "back": "Through actions."
+    },
+    {
+      "id": "sul-c5-073",
+      "front": "Trust is a learned what?",
+      "back": "Behavior."
+    },
+    {
+      "id": "sul-c5-074",
+      "front": "What happens when leaders challenge the status quo?",
+      "back": "They face resistance."
+    },
+    {
+      "id": "sul-c5-075",
+      "front": "What should leaders focus on instead of critics?",
+      "back": "Those they are reaching and influencing."
+    },
+    {
+      "id": "sul-c5-076",
+      "front": "What must followers see from leaders?",
+      "back": "Commitment through action."
+    },
+    {
+      "id": "sul-c5-077",
+      "front": "What is the final call of the chapter?",
+      "back": "Step up and lead."
+    },
+    {
+      "id": "sul-c5-078",
+      "front": "According to the author, what do successful people look at when they are in a room full of their peers?",
+      "back": "Those who have failed the most."
+    },
+    {
+      "id": "sul-c5-079",
+      "front": "According to the author, what do successful people look at when they are looking at a person who has failed the most?",
+      "back": "Success."
+    },
+    {
+      "id": "sul-c5-080",
+      "front": "What do successful people look at when they are looking at failures?",
+      "back": "Future success."
+    },
+    {
+      "id": "sul-c5-081",
+      "front": "According to the author, what develops character?",
+      "back": "Crisis."
+    }
+  ]
+}

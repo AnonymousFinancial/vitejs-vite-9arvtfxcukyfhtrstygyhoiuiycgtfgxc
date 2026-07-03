@@ -1,0 +1,273 @@
+{
+  "id": "chapter-5",
+  "title": "Chapter 5",
+  "bookTitle": "Driver/Operator",
+  "chapterTitle": "Chapter 5 - Hose Nozzles and Flow Rates",
+  "cards": [
+    {
+      "id": "c5-1",
+      "front": "What are the three types of nozzles used to produce basic fire streams?",
+      "back": "Solid, fog, and broken stream nozzles."
+    },
+    {
+      "id": "c5-2",
+      "front": "How are handline flows and master streams generally classified by flow rate?",
+      "back": "Flows less than 350 gpm are used with handlines, while greater flows are considered master streams."
+    },
+    {
+      "id": "c5-3",
+      "front": "Smooth bore tips provide better reach because…",
+      "back": "they produce streams with little shower or spray, allowing them to better reach the seat of a fire."
+    },
+    {
+      "id": "c5-4",
+      "front": "What is the typical nozzle pressure for solid stream nozzles on handlines?",
+      "back": "Approximately 50 psi (350 kPa) at the nozzle."
+    },
+    {
+      "id": "c5-5",
+      "front": "What is the typical nozzle pressure for master stream applications?",
+      "back": "Approximately 80 psi (560 kPa) at the nozzle."
+    },
+    {
+      "id": "c5-6",
+      "front": "What formula is used to calculate the approximate horizontal reach of a smooth bore nozzle, and what do the variables represent?",
+      "back": "R = ½P + 26, where R = reach (feet) and P = pressure (psi)."
+    },
+    {
+      "id": "c5-7",
+      "front": "A ¾ inch smooth bore tip operating at 50 psi has an approximate reach of how many feet?",
+      "back": "R = ½P + 26\nR = ½(50) + 26\nR = 25 + 26\nR = 51 feet"
+    },
+    {
+      "id": "c5-8",
+      "front": "How is the horizontal reach formula adjusted for smooth bore tips larger than ¾ inch?",
+      "back": "Add 5 feet to 26 for each additional ⅛ inch increase in tip size."
+    },
+    {
+      "id": "c5-9",
+      "front": "A 1 inch smooth bore tip operating at 50 psi has an approximate reach of how many feet?",
+      "back": "R = ½P + 26 + 5 + 5\nR = ½(50) + 26 + 5 + 5\nR = 25 + 26 + 5 + 5\nR = 61 feet"
+    },
+    {
+      "id": "c5-10",
+      "front": "What is the formula for calculating discharge rate (GPM) for a smooth bore nozzle, and what do the variables represent?",
+      "back": "GPM = 29.7 × d² × √NP, where GPM = discharge rate, d = diameter of the orifice (in inches), NP = nozzle pressure (psi), and 29.7 is a constant."
+    },
+    {
+      "id": "c5-11",
+      "front": "Determine the water flow from a 1 inch smooth bore tip operating at 50 psi.",
+      "back": "GPM = (29.7)(d²)(√NP)\nGPM = (29.7)(1²)(√50)\nGPM = 210.01 (approx. 210 gpm)"
+    },
+    {
+      "id": "c5-12",
+      "front": "What is another name for a fog nozzle?",
+      "back": "A spray nozzle."
+    },
+    {
+      "id": "c5-13",
+      "front": "What are the three methods used to produce a fog stream?",
+      "back": "Deflection, impinging jets, or a combination of both."
+    },
+    {
+      "id": "c5-14",
+      "front": "What is required to break water into fine droplets for a fog stream?",
+      "back": "Water must be driven against an obstruction or itself with sufficient force."
+    },
+    {
+      "id": "c5-15",
+      "front": "In a periphery-deflected nozzle, what determines the forward velocity of the fog stream?",
+      "back": "The angle of deflection of the obstruction’s surface."
+    },
+    {
+      "id": "c5-16",
+      "front": "What is a straight stream?",
+      "back": "The fire stream from a fog nozzle at its narrowest pattern."
+    },
+    {
+      "id": "c5-17",
+      "front": "What is a constant flow fog nozzle?",
+      "back": "A nozzle that delivers a specific volume of water on all stream patterns at a specified nozzle discharge pressure."
+    },
+    {
+      "id": "c5-18",
+      "front": "What are common features of constant flow fog nozzles?",
+      "back": "A periphery-deflected stream and an adjustable pattern range."
+    },
+    {
+      "id": "c5-19",
+      "front": "At what nozzle pressures do most constant flow fog nozzles operate?",
+      "back": "Most operate at 100 psi (700 kPa), but some operate at 50 psi (350 kPa) or 75 psi (525 kPa)."
+    },
+    {
+      "id": "c5-20",
+      "front": "What are selectable gallonage nozzles?",
+      "back": "Nozzles that allow firefighters to adjust the discharge rate by selecting settings."
+    },
+    {
+      "id": "c5-21",
+      "front": "How does a selectable gallonage nozzle behave if the required pressure is not supplied?",
+      "back": "It will not supply the selected flow rate."
+    },
+    {
+      "id": "c5-22",
+      "front": "At what pressure do many selectable gallonage nozzles flow their indicated rate?",
+      "back": "100 psi (700 kPa), though some models operate at lower pressures."
+    },
+    {
+      "id": "c5-23",
+      "front": "What is an automatic fog nozzle?",
+      "back": "A variable flow nozzle that can change flow while maintaining a constant nozzle pressure."
+    },
+    {
+      "id": "c5-24",
+      "front": "How does an automatic fog nozzle respond when flow increases?",
+      "back": "It adjusts to maintain the same nozzle pressure and consistent pattern."
+    },
+    {
+      "id": "c5-25",
+      "front": "What is one of the reasons low-pressure fog nozzles are used?",
+      "back": "Elevation pressures do not affect their operation flows. This may be a consideration in a high-rise fire."
+    },
+    {
+      "id": "c5-26",
+      "front": "How does an automatic nozzle maintain constant operating pressure as pump pressure increases?",
+      "back": "The nozzle opening enlarges within a specific range to compensate for the increased flow."
+    },
+    {
+      "id": "c5-27",
+      "front": "At what pressure do high-pressure fog nozzles operate, and what are they designed to do?",
+      "back": "They operate at pressures up to 800 psi (5,600 kPa) and are designed to create a relatively low volume of water delivery."
+    },
+    {
+      "id": "c5-28",
+      "front": "What type of stream do high-pressure fog nozzles produce and where are they effective?",
+      "back": "A fast-moving, fine spray produced using an impinging stream, and they work well for wildland fires."
+    },
+    {
+      "id": "c5-29",
+      "front": "What are master stream nozzles designed to deliver and how must they be operated?",
+      "back": "They deliver water flows in excess of 350 gpm (1,400 L/min) and must be properly secured for safe operation."
+    },
+    {
+      "id": "c5-30",
+      "front": "When are master stream appliances generally used instead of handlines?",
+      "back": "When conditions require a defensive posture."
+    },
+    {
+      "id": "c5-31",
+      "front": "What are the typical operating pressures for master stream appliances?",
+      "back": "Smooth bore streams generally operate at 80 psi (560 kPa), while fog applications may operate at higher pressures."
+    },
+    {
+      "id": "c5-32",
+      "front": "What are the three types of master stream devices and how are they used?",
+      "back": "Fixed (mounted on the apparatus, e.g., deck guns/monitors), combination (can be mounted or removed for remote use), and portable (stored on the apparatus for deployment)."
+    },
+    {
+      "id": "c5-33",
+      "front": "What is NFPA 1900?",
+      "back": "Standard for Automotive Fire Apparatus, Wildland Fire Apparatus, and Automotive Ambulances."
+    },
+    {
+      "id": "c5-34",
+      "front": "What are cellar nozzles and how do they operate?",
+      "back": "Nozzles with a rotating head spun by discharged water through miniature outlets resembling fog nozzles, generally flowing at 100 psi (700 kPa)."
+    },
+    {
+      "id": "c5-35",
+      "front": "What are distributor nozzles and how do they differ from cellar nozzles?",
+      "back": "They have a rotating head but discharge through miniature smooth bore tips rather than pierced outlets, and function at 50 psi (350 kPa)."
+    },
+    {
+      "id": "c5-36",
+      "front": "What are piercing nozzles also called?",
+      "back": "Penetrating nozzles."
+    },
+    {
+      "id": "c5-37",
+      "front": "What are piercing nozzles used for?",
+      "back": "Applying water to voids, attics, or other areas inaccessible to standard fire streams."
+    },
+    {
+      "id": "c5-38",
+      "front": "What are the typical dimensions of a piercing nozzle?",
+      "back": "A 3–6 ft long hollow steel rod about ½ inch (13 mm) in diameter with a hardened steel tip."
+    },
+    {
+      "id": "c5-39",
+      "front": "What type of stream does an impinging jet section just below the tip of a piercing nozzle produce, and at what flow and pressure?",
+      "back": "A broken stream flowing approximately 125 gpm (500 L/min) at 100 psi (700 kPa)."
+    },
+    {
+      "id": "c5-40",
+      "front": "How can a piercing nozzle be driven through obstructions?",
+      "back": "By striking the surface with a sledgehammer or maul axe."
+    },
+    {
+      "id": "c5-41",
+      "front": "What are chimney nozzles designed for?",
+      "back": "Suppressing fires in chimney flues."
+    },
+    {
+      "id": "c5-42",
+      "front": "At what flow rate and pressure do chimney nozzles operate?",
+      "back": "1.5 to 3 gpm (6 to 12 L/min) at a nozzle pressure of 100 psi (700 kPa)."
+    },
+    {
+      "id": "c5-43",
+      "front": "How does a chimney nozzle extinguish fires?",
+      "back": "Impinging holes produce a fine mist that turns to steam inside the chimney flue."
+    },
+    {
+      "id": "c5-44",
+      "front": "What formula is used to calculate nozzle reaction for solid stream nozzles, and what do the variables represent?",
+      "back": "NR = 1.57 × d² × NP, where NR = nozzle reaction (lb), d = nozzle diameter (inches), NP = nozzle pressure (psi), and 1.57 is a constant."
+    },
+    {
+      "id": "c5-45",
+      "front": "What is nozzle reaction?",
+      "back": "The force in pounds (lb) created by water flowing through a nozzle."
+    },
+    {
+      "id": "c5-46",
+      "front": "Determine the nozzle reaction from a hoseline with a 1¼ inch tip operating at 50 psi.",
+      "back": "NR = (1.57)(d²)(NP)\nNR = (1.57)(1.25²)(50)\nNR = 122.66 lb (approx. 120 lb)"
+    },
+    {
+      "id": "c5-47",
+      "front": "What formula is used to calculate nozzle reaction for fog stream nozzles, and what do the variables represent?",
+      "back": "NR = 0.0505 × Q × √NP, where NR = nozzle reaction (lb), Q = total flow (gpm), NP = nozzle pressure (psi), and 0.0505 is a constant."
+    },
+    {
+      "id": "c5-48",
+      "front": "Find the nozzle reaction of a hoseline with a high-rise fog nozzle flowing 200 gpm at 100 psi.",
+      "back": "NR = (0.0505)(Q)(√NP)\nNR = (0.0505)(200)(√100)\nNR = (0.0505)(200)(10)\nNR = 101 lb (approx. 100 lb)"
+    },
+    {
+      "id": "c5-49",
+      "front": "What are the general characteristics of handline nozzles?",
+      "back": "They produce solid, fog, or broken streams and are typically used on hoselines 3 inches or smaller with flows less than 350 gpm."
+    },
+    {
+      "id": "c5-50",
+      "front": "What are the general characteristics of fog stream nozzles?",
+      "back": "They produce fine droplets using deflection or impingement and can operate in various patterns."
+    },
+    {
+      "id": "c5-51",
+      "front": "What are the general characteristics of master stream nozzles?",
+      "back": "They deliver flows greater than 350 gpm and must be securely supported due to high reaction forces."
+    },
+    {
+      "id": "c5-52",
+      "front": "What are the differences and similarities between cellar and distributor nozzles?",
+      "back": "Both have rotating heads, but cellar nozzles use miniature outlets while distributor nozzles use miniature smooth bore tips and operate at lower pressure."
+    },
+    {
+      "id": "c5-53",
+      "front": "How can the D/O calculate nozzle reaction for solid and fog fire streams?",
+      "back": "By using the appropriate formulas for solid stream and fog stream nozzle reaction."
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "id": "bfd-operations-manual-chapter-23",
+  "title": "Chapter 23 - Mayday Operations",
+  "bookTitle": "Bryan Fire Operations Manual",
+  "chapterTitle": "Chapter 23 - Mayday Operations",
+  "cards": [
+    {
+      "id": "bfd-om-chapter-23-001",
+      "front": "What is the purpose of the Mayday Operations guideline?",
+      "back": "The purpose of the guideline is to establish operational procedures for managing Mayday incidents and firefighter self-rescue in IDLH environments while maximizing survivability, maintaining accountability, and ensuring disciplined Command and control."
+    },
+    {
+      "id": "bfd-om-chapter-23-002",
+      "front": "To whom does the Mayday Operations guideline apply?",
+      "back": "It applies to all Bryan Fire Department personnel operating in IDLH hazard zones at structure fires, technical rescues, or other emergency incidents."
+    },
+    {
+      "id": "bfd-om-chapter-23-003",
+      "front": "What model is integrated into the Mayday guideline?",
+      "back": "The Help Order model is integrated into the Mayday guideline."
+    },
+    {
+      "id": "bfd-om-chapter-23-004",
+      "front": "What should a firefighter do if they become lost, trapped, injured, disoriented, or low on air?",
+      "back": "They shall immediately declare a Mayday."
+    },
+    {
+      "id": "bfd-om-chapter-23-005",
+      "front": "May a firefighter declare a Mayday for another firefighter?",
+      "back": "Yes, any member may declare a Mayday for themselves or on behalf of another firefighter or crew."
+    },
+    {
+      "id": "bfd-om-chapter-23-006",
+      "front": "What are common causes for a Mayday declaration?",
+      "back": "Falls, collapse, low-air emergencies, entanglement, disorientation, separation from crew, injury, or any condition that prevents safe exit from an IDLH environment."
+    },
+    {
+      "id": "bfd-om-chapter-23-007",
+      "front": "How many unanswered radio attempts trigger a Mayday for a unit operating in an IDLH environment?",
+      "back": "Three unanswered portable radio attempts."
+    },
+    {
+      "id": "bfd-om-chapter-23-008",
+      "front": "What is the first strategic objective during a Mayday?",
+      "back": "Rapidly locate, support, and remove endangered firefighters while prioritizing rescuer safety."
+    },
+    {
+      "id": "bfd-om-chapter-23-009",
+      "front": "What is the fire control and tenability objective during a Mayday?",
+      "back": "Maintain or reestablish fire control to preserve interior tenability and protect rescue operations."
+    },
+    {
+      "id": "bfd-om-chapter-23-010",
+      "front": "What is the coordinated incident control objective?",
+      "back": "Balance firefighter rescue operations with suppression and ventilation efforts to prevent escalation."
+    },
+    {
+      "id": "bfd-om-chapter-23-011",
+      "front": "What communications objective must be maintained during a Mayday?",
+      "back": "Strict radio discipline, clear communications, and continuous resource tracking."
+    },
+    {
+      "id": "bfd-om-chapter-23-012",
+      "front": "What rescue framework is used during a Mayday?",
+      "back": "The Help Order Model."
+    },
+    {
+      "id": "bfd-om-chapter-23-013",
+      "front": "Why should additional alarms be requested early during a Mayday?",
+      "back": "To support sustained rescue and suppression operations."
+    },
+    {
+      "id": "bfd-om-chapter-23-014",
+      "front": "What is the purpose of the Help Order Model?",
+      "back": "To provide a structured and prioritized sequence for firefighter rescue operations."
+    },
+    {
+      "id": "bfd-om-chapter-23-015",
+      "front": "Who is the first level of assistance in the Help Order Model?",
+      "back": "The downed firefighter through self-rescue efforts."
+    },
+    {
+      "id": "bfd-om-chapter-23-016",
+      "front": "What self-rescue instructions may be given to a Mayday firefighter?",
+      "back": "Activate PASS, follow a hose line, seek openings, find refuge, and conserve air."
+    },
+    {
+      "id": "bfd-om-chapter-23-017",
+      "front": "Who is the second level of assistance in the Help Order Model?",
+      "back": "The firefighter's own company or crew."
+    },
+    {
+      "id": "bfd-om-chapter-23-018",
+      "front": "Who is the third level of assistance in the Help Order Model?",
+      "back": "Nearby interior companies already operating in the hazard zone."
+    },
+    {
+      "id": "bfd-om-chapter-23-019",
+      "front": "Who is the fourth level of assistance in the Help Order Model?",
+      "back": "The On-Deck company or dedicated Rapid Intervention Team."
+    },
+    {
+      "id": "bfd-om-chapter-23-020",
+      "front": "When must a Mayday be declared?",
+      "back": "Immediately when a member or unit determines they cannot safely exit the hazard zone."
+    },
+    {
+      "id": "bfd-om-chapter-23-021",
+      "front": "How should a Mayday transmission begin?",
+      "back": "By clearly announcing 'MAYDAY, MAYDAY, MAYDAY.'"
+    },
+    {
+      "id": "bfd-om-chapter-23-022",
+      "front": "What identification information must be transmitted during a Mayday?",
+      "back": "Who you are, including unit, riding position, or full name."
+    },
+    {
+      "id": "bfd-om-chapter-23-023",
+      "front": "What location information should be provided during a Mayday?",
+      "back": "Current location, search orientation, and surrounding conditions."
+    },
+    {
+      "id": "bfd-om-chapter-23-024",
+      "front": "What report format must be provided during a Mayday?",
+      "back": "A CAN Report."
+    },
+    {
+      "id": "bfd-om-chapter-23-025",
+      "front": "What does the 'Condition' portion of the CAN report include?",
+      "back": "The emergency causing the Mayday and current air pressure."
+    },
+    {
+      "id": "bfd-om-chapter-23-026",
+      "front": "What does the 'Actions' portion of the CAN report include?",
+      "back": "Actions being taken to survive or self-rescue."
+    },
+    {
+      "id": "bfd-om-chapter-23-027",
+      "front": "What does the 'Needs' portion of the CAN report include?",
+      "back": "Resources or assistance needed to resolve the emergency."
+    },
+    {
+      "id": "bfd-om-chapter-23-028",
+      "front": "After completing a CAN report, what should the firefighter do?",
+      "back": "Repeat the Mayday message to ensure acknowledgment."
+    },
+    {
+      "id": "bfd-om-chapter-23-029",
+      "front": "When should the PASS device be activated?",
+      "back": "After the Mayday transmission has been acknowledged."
+    },
+    {
+      "id": "bfd-om-chapter-23-030",
+      "front": "What is Command's first responsibility after a Mayday declaration?",
+      "back": "Immediately acknowledge the Mayday transmission."
+    },
+    {
+      "id": "bfd-om-chapter-23-031",
+      "front": "What instructions may Command provide to the Mayday firefighter?",
+      "back": "Conserve air, activate PASS, and attempt self-rescue."
+    },
+    {
+      "id": "bfd-om-chapter-23-032",
+      "front": "What type of radio announcement must Command initiate?",
+      "back": "Emergency Traffic."
+    },
+    {
+      "id": "bfd-om-chapter-23-033",
+      "front": "What Emergency Traffic announcement is used?",
+      "back": "'Emergency Traffic - All units on the fireground, we have a Mayday.'"
+    },
+    {
+      "id": "bfd-om-chapter-23-034",
+      "front": "What information should Command provide during Emergency Traffic?",
+      "back": "Who is involved, what occurred, and where it happened."
+    },
+    {
+      "id": "bfd-om-chapter-23-035",
+      "front": "What radio discipline must all units follow during Emergency Traffic?",
+      "back": "Maintain radio silence except for Mayday, priority traffic, or status updates."
+    },
+    {
+      "id": "bfd-om-chapter-23-036",
+      "front": "What additional resources should Command request during a Mayday?",
+      "back": "Additional alarms, specialized resources, or specific rescue resources."
+    },
+    {
+      "id": "bfd-om-chapter-23-037",
+      "front": "Who retains ultimate responsibility during a Mayday?",
+      "back": "Command."
+    },
+    {
+      "id": "bfd-om-chapter-23-038",
+      "front": "How is a Mayday managed when a Division or Group is already established?",
+      "back": "The Division/Group Supervisor manages rescue operations while Command manages the overall incident."
+    },
+    {
+      "id": "bfd-om-chapter-23-039",
+      "front": "What should Command do if no Division or Group exists when a Mayday occurs?",
+      "back": "Manage the Mayday directly until support personnel arrive."
+    },
+    {
+      "id": "bfd-om-chapter-23-040",
+      "front": "When should a dedicated Mayday division be established?",
+      "back": "As soon as sufficient support personnel become available."
+    },
+    {
+      "id": "bfd-om-chapter-23-041",
+      "front": "When should a Technical Rescue Group be established?",
+      "back": "For incidents involving collapse, entrapment, or specialized rescue needs."
+    },
+    {
+      "id": "bfd-om-chapter-23-042",
+      "front": "What channel assignment should a Technical Rescue Group receive?",
+      "back": "A separate tactical channel."
+    },
+    {
+      "id": "bfd-om-chapter-23-043",
+      "front": "What EMS consideration exists during a Mayday?",
+      "back": "Ensure adequate resources are available to treat and transport affected firefighters."
+    },
+    {
+      "id": "bfd-om-chapter-23-044",
+      "front": "When can Mayday operations be cleared?",
+      "back": "After the firefighter is rescued and adequate treatment is underway."
+    },
+    {
+      "id": "bfd-om-chapter-23-045",
+      "front": "What must Command do when terminating a Mayday?",
+      "back": "Clear emergency traffic and notify Dispatch."
+    },
+    {
+      "id": "bfd-om-chapter-23-046",
+      "front": "What information should be included when clearing a Mayday?",
+      "back": "A conclusion report, updated strategy, Incident Action Plan, and future resource needs."
+    },
+    {
+      "id": "bfd-om-chapter-23-047",
+      "front": "What caution should Command use after a Mayday?",
+      "back": "Exercise extreme caution when considering continued offensive operations."
+    },
+    {
+      "id": "bfd-om-chapter-23-048",
+      "front": "What is a confirmed Mayday?",
+      "back": "A Mayday with known firefighter identity, location, and emergency information."
+    },
+    {
+      "id": "bfd-om-chapter-23-049",
+      "front": "What accountability policy is used during a confirmed Mayday?",
+      "back": "A No-PAR policy."
+    },
+    {
+      "id": "bfd-om-chapter-23-050",
+      "front": "What is a No-PAR policy?",
+      "back": "Accountability information is not transmitted unless a crew cannot account for personnel."
+    },
+    {
+      "id": "bfd-om-chapter-23-051",
+      "front": "What is an unconfirmed Mayday?",
+      "back": "A sudden event where firefighter location or emergency details are unknown."
+    },
+    {
+      "id": "bfd-om-chapter-23-052",
+      "front": "What accountability action is required during an unconfirmed Mayday?",
+      "back": "A roll-call PAR."
+    },
+    {
+      "id": "bfd-om-chapter-23-053",
+      "front": "On what channel do hazard zone and Mayday operations remain?",
+      "back": "The same tactical channel."
+    },
+    {
+      "id": "bfd-om-chapter-23-054",
+      "front": "What radio traffic is permitted during a Mayday?",
+      "back": "Additional Maydays, priority traffic, and essential status reports."
+    },
+    {
+      "id": "bfd-om-chapter-23-055",
+      "front": "What must Dispatch do during a Mayday?",
+      "back": "Continuously monitor assigned fireground channels."
+    },
+    {
+      "id": "bfd-om-chapter-23-056",
+      "front": "What happens if a firefighter declares an emergency on another channel?",
+      "back": "Command must be redirected immediately to that channel."
+    },
+    {
+      "id": "bfd-om-chapter-23-057",
+      "front": "Why must suppression efforts continue during a Mayday?",
+      "back": "To maintain tenability and protect rescue operations."
+    },
+    {
+      "id": "bfd-om-chapter-23-058",
+      "front": "What does it mean to soften the structure?",
+      "back": "Unlocking or forcing doors and creating emergency escape routes when appropriate."
+    },
+    {
+      "id": "bfd-om-chapter-23-059",
+      "front": "What ventilation objective exists during a Mayday?",
+      "back": "Reduce smoke and improve interior conditions."
+    },
+    {
+      "id": "bfd-om-chapter-23-060",
+      "front": "Why should lighting be deployed early during a Mayday?",
+      "back": "To improve visibility for search and rescue operations."
+    },
+    {
+      "id": "bfd-om-chapter-23-061",
+      "front": "What is the highest search priority during a Mayday?",
+      "back": "Locating the downed firefighter."
+    },
+    {
+      "id": "bfd-om-chapter-23-062",
+      "front": "How should searches be conducted during a Mayday?",
+      "back": "They should be complete, coordinated, and controlled."
+    },
+    {
+      "id": "bfd-om-chapter-23-063",
+      "front": "Why should duplicate searches be avoided?",
+      "back": "Because they waste valuable rescue time."
+    },
+    {
+      "id": "bfd-om-chapter-23-064",
+      "front": "What structural safety concern must rescuers monitor?",
+      "back": "Signs of structural instability."
+    },
+    {
+      "id": "bfd-om-chapter-23-065",
+      "front": "When should Technical Rescue specialists be requested?",
+      "back": "When structural assessment or shoring may be required."
+    },
+    {
+      "id": "bfd-om-chapter-23-066",
+      "front": "What media consideration exists during a Mayday?",
+      "back": "Do not release firefighter identity or condition until next of kin are notified."
+    },
+    {
+      "id": "bfd-om-chapter-23-067",
+      "front": "Why may law enforcement assistance be requested during a Mayday?",
+      "back": "For traffic control, crowd management, and scene security."
+    },
+    {
+      "id": "bfd-om-chapter-23-068",
+      "front": "What wellness consideration exists after a Mayday?",
+      "back": "Company Officers and Command must evaluate mental and physical wellness before redeployment."
+    },
+    {
+      "id": "bfd-om-chapter-23-069",
+      "front": "What role may Peer Support Teams play after a Mayday?",
+      "back": "They may formally assess affected crews."
+    },
+    {
+      "id": "bfd-om-chapter-23-070",
+      "front": "What status applies to crews undergoing formal peer support evaluation?",
+      "back": "They are considered out of service until cleared."
+    },
+    {
+      "id": "bfd-om-chapter-23-071",
+      "front": "What is the first self-survival principle?",
+      "back": "Stay calm and conserve air."
+    },
+    {
+      "id": "bfd-om-chapter-23-072",
+      "front": "How should a firefighter conserve air?",
+      "back": "Control breathing and avoid unnecessary activity or talking."
+    },
+    {
+      "id": "bfd-om-chapter-23-073",
+      "front": "What PASS rule must be remembered during self-survival?",
+      "back": "Transmit the Mayday report before activating PASS."
+    },
+    {
+      "id": "bfd-om-chapter-23-074",
+      "front": "Should PASS remain activated during rescue operations?",
+      "back": "Yes, except when briefly silenced for critical radio traffic."
+    },
+    {
+      "id": "bfd-om-chapter-23-075",
+      "front": "Why is crew integrity important during a Mayday?",
+      "back": "Crews that remain together are more survivable and easier to rescue."
+    },
+    {
+      "id": "bfd-om-chapter-23-076",
+      "front": "How can hose lines help a lost firefighter?",
+      "back": "They can be followed to the exterior."
+    },
+    {
+      "id": "bfd-om-chapter-23-077",
+      "front": "How are hose couplings read toward the pump?",
+      "back": "Smooth, bump, bump - to the pump."
+    },
+    {
+      "id": "bfd-om-chapter-23-078",
+      "front": "What should a firefighter do if no exit can be found?",
+      "back": "Move to an exterior wall and search for light, windows, or openings."
+    },
+    {
+      "id": "bfd-om-chapter-23-079",
+      "front": "Where should a firefighter avoid collapsing?",
+      "back": "Open interior areas."
+    },
+    {
+      "id": "bfd-om-chapter-23-080",
+      "front": "What is a safe refuge?",
+      "back": "A protected room or floor away from the fire."
+    },
+    {
+      "id": "bfd-om-chapter-23-081",
+      "front": "What should a firefighter do after reaching refuge?",
+      "back": "Notify Command of the refuge location."
+    },
+    {
+      "id": "bfd-om-chapter-23-082",
+      "front": "What improvised filter may be used if out of air?",
+      "back": "A protective hood or gloved hand over the facepiece inhalation valve."
+    },
+    {
+      "id": "bfd-om-chapter-23-083",
+      "front": "What body position should be assumed during self-survival?",
+      "back": "A horizontal face-down position."
+    },
+    {
+      "id": "bfd-om-chapter-23-084",
+      "front": "Why is a horizontal position recommended?",
+      "back": "It improves PASS audibility, thermal protection, and discoverability."
+    },
+    {
+      "id": "bfd-om-chapter-23-085",
+      "front": "How can a flashlight assist rescuers?",
+      "back": "By aiming the beam toward the ceiling to improve visibility."
+    },
+    {
+      "id": "bfd-om-chapter-23-086",
+      "front": "How can noise signals help rescuers?",
+      "back": "Tapping with tools or equipment can help guide rescuers to the firefighter."
+    }
+  ]
+}
